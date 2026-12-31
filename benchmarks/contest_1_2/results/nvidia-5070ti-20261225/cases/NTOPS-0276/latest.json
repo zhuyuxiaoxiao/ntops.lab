@@ -1,0 +1,284 @@
+{
+  "case_id": "NTOPS-0276",
+  "operator": "rms_norm_relu",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (2048, 32)；#2 (32,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/rms_norm_relu.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/rms_norm_relu.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.rms_norm_relu",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/rms_norm_relu.py",
+  "source_row": 282,
+  "source_cells": {
+    "B": "NTOPS-0276",
+    "C": "fused/general",
+    "D": "rms_norm_relu",
+    "E": "六平台",
+    "F": "#1 (2048, 32)；#2 (32,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/rms_norm_relu.py"
+  },
+  "expected_input_shapes": [
+    [
+      2048,
+      32
+    ],
+    [
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 262272,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:44:12.820582+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              2048,
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 128,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              2048,
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "actual": [
+            [
+              2048,
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    },
+    {
+      "status": "mismatch",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              2048,
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 524288,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 256,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              2048,
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "actual": [
+            [
+              2048,
+              64
+            ],
+            [
+              64
+            ]
+          ],
+          "status": "mismatch",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          2048,
+          32
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          2048,
+          32
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          2048,
+          64
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          2048,
+          64
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 58632,
+  "process_group": 58632,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/fused/general/rms_norm_relu.py",
+  "spec_sha256": "80e17544ed671c082c9c3dd0fe2d26dc3de98312420a561de24e7fb0f51f9356",
+  "check_parameters": {
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "additional_spec_cases": 1,
+  "peak_allocated_bytes": 3670528,
+  "peak_reserved_bytes": 4194304,
+  "host_peak_rss_bytes": 1079304192,
+  "wall_seconds": 1.875133620998895,
+  "finished_at": "2026-12-25T13:44:14.695756+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0276/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.3182018640000024,
+  "timeout_seconds": 300
+}

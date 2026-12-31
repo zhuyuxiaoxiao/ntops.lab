@@ -1,0 +1,3 @@
+# Preserve original archive/tool bytes so SHA256 verification survives Git checkout.
+* -text
+*.csv whitespace=trailing-space,space-before-tab,cr-at-eol

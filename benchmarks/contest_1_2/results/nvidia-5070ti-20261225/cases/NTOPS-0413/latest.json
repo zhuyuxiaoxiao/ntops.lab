@@ -1,0 +1,193 @@
+{
+  "case_id": "NTOPS-0413",
+  "operator": "bmm_cube",
+  "category": "linear",
+  "platform": "六平台",
+  "input_shapes": "#1 (4, 32, 32)；#2 (4, 32, 32)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/bmm_cube.py",
+  "spec_file": "src/ntops_lab/testing/specs/linear/bmm_cube.py",
+  "spec_module": "ntops_lab.testing.specs.linear.bmm_cube",
+  "kernel_file": "src/ntops_lab/kernels/linear/bmm_cube.py",
+  "source_row": 419,
+  "source_cells": {
+    "B": "NTOPS-0413",
+    "C": "linear",
+    "D": "bmm_cube",
+    "E": "六平台",
+    "F": "#1 (4, 32, 32)；#2 (4, 32, 32)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/bmm_cube.py"
+  },
+  "expected_input_shapes": [
+    [
+      4,
+      32,
+      32
+    ],
+    [
+      4,
+      32,
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 16384,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:55:41.172316+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              1024,
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8192,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              1024,
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8192,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              4,
+              32,
+              32
+            ],
+            [
+              4,
+              32,
+              32
+            ]
+          ],
+          "actual": [
+            [
+              4,
+              32,
+              32
+            ],
+            [
+              4,
+              32,
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          4,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          4,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 68134,
+  "process_group": 68134,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/linear/bmm_cube.py",
+  "spec_sha256": "baa1cd16cffd506f051067f1d33856c9321f9ac4d71f17f883a1cb59ee32b8c8",
+  "check_parameters": {
+    "atol": 0.1,
+    "rtol": 0.1
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 33628160,
+  "peak_reserved_bytes": 35651584,
+  "host_peak_rss_bytes": 1263513600,
+  "wall_seconds": 3.8823282569992443,
+  "finished_at": "2026-12-25T13:55:45.054693+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0413/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 4.320101959001477,
+  "timeout_seconds": 300
+}

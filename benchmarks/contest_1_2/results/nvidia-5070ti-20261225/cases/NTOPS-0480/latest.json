@@ -1,0 +1,181 @@
+{
+  "case_id": "NTOPS-0480",
+  "operator": "mm_tanhshrink",
+  "category": "linear",
+  "platform": "六平台",
+  "input_shapes": "#1 (32, 32)；#2 (32, 32)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/mm_tanhshrink.py",
+  "spec_file": "src/ntops_lab/testing/specs/linear/mm_tanhshrink.py",
+  "spec_module": "ntops_lab.testing.specs.linear.mm_tanhshrink",
+  "kernel_file": "src/ntops_lab/kernels/linear/mm_tanhshrink.py",
+  "source_row": 486,
+  "source_cells": {
+    "B": "NTOPS-0480",
+    "C": "linear",
+    "D": "mm_tanhshrink",
+    "E": "六平台",
+    "F": "#1 (32, 32)；#2 (32, 32)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/mm_tanhshrink.py"
+  },
+  "expected_input_shapes": [
+    [
+      32,
+      32
+    ],
+    [
+      32,
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 4096,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T14:00:53.525848+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "actual": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 73103,
+  "process_group": 73103,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/linear/mm_tanhshrink.py",
+  "spec_sha256": "d6bbbef166c744524e350bee67712593e751e20a68dcd4d1657a875c03b878d5",
+  "check_parameters": {
+    "atol": 0.1,
+    "rtol": 0.1
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 33572864,
+  "peak_reserved_bytes": 35651584,
+  "host_peak_rss_bytes": 1275195392,
+  "wall_seconds": 4.020698859998447,
+  "finished_at": "2026-12-25T14:00:57.546585+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0480/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 4.470580350000091,
+  "timeout_seconds": 300
+}

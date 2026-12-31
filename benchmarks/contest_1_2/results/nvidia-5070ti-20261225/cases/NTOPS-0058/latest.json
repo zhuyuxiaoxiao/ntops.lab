@@ -1,0 +1,176 @@
+{
+  "case_id": "NTOPS-0058",
+  "operator": "binary_cross_entropy",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (1048576,)；#2 (1048576,)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 reduction='none'",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/binary_cross_entropy.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/binary_cross_entropy.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.binary_cross_entropy",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/binary_cross_entropy.py",
+  "source_row": 64,
+  "source_cells": {
+    "B": "NTOPS-0058",
+    "C": "fused/general",
+    "D": "binary_cross_entropy",
+    "E": "六平台",
+    "F": "#1 (1048576,)；#2 (1048576,)",
+    "G": "float32",
+    "H": "连续；参考参数 reduction='none'",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/binary_cross_entropy.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ],
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 8388608,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:32:41.262035+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.reduction",
+          "expected": "none",
+          "actual": "none",
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 44196,
+  "process_group": 44196,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/fused/general/binary_cross_entropy.py",
+  "spec_sha256": "d78813981d2e5594504bc97314b01b33170dc217ca6a2f31fd596d34cc04e10f",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 33554432,
+  "peak_reserved_bytes": 46137344,
+  "host_peak_rss_bytes": 1006641152,
+  "wall_seconds": 1.9766653709993989,
+  "finished_at": "2026-12-25T13:32:43.238745+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0058/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.368142624000029,
+  "timeout_seconds": 300
+}

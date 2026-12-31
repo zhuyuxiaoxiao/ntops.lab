@@ -1,0 +1,156 @@
+{
+  "case_id": "NTOPS-0346",
+  "operator": "pad3d_outer",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(4, 8, 16)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/pad3d_outer.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/pad3d_outer.py",
+  "spec_module": "ntops_lab.testing.specs.layout.pad3d_outer",
+  "kernel_file": "src/ntops_lab/kernels/layout/pad3d_outer.py",
+  "source_row": 352,
+  "source_cells": {
+    "B": "NTOPS-0346",
+    "C": "layout",
+    "D": "pad3d_outer",
+    "E": "六平台",
+    "F": "(4, 8, 16)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/pad3d_outer.py"
+  },
+  "expected_input_shapes": [
+    [
+      4,
+      8,
+      16
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 2048,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:51:08.211986+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              8,
+              16
+            ],
+            "dtype": "float32",
+            "stride": [
+              128,
+              16,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              4,
+              8,
+              16
+            ]
+          ],
+          "actual": [
+            [
+              4,
+              8,
+              16
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          6,
+          8,
+          16
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          6,
+          8,
+          16
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 63572,
+  "process_group": 63572,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/layout/pad3d_outer.py",
+  "spec_sha256": "e4ae1adfcf2e36b203ef3e49aff6f4b06b88145c6ca8d128ac3f12d8ea819967",
+  "check_parameters": {
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 14336,
+  "peak_reserved_bytes": 2097152,
+  "host_peak_rss_bytes": 956784640,
+  "wall_seconds": 2.4772317400002066,
+  "finished_at": "2026-12-25T13:51:10.689259+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0346/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.9178481829985685,
+  "timeout_seconds": 300
+}

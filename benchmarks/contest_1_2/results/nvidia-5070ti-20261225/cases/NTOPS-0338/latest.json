@@ -1,0 +1,156 @@
+{
+  "case_id": "NTOPS-0338",
+  "operator": "pad",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(512, 512)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 mode='constant'",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/pad.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/pad.py",
+  "spec_module": "ntops_lab.testing.specs.layout.pad",
+  "kernel_file": "src/ntops_lab/kernels/layout/pad.py",
+  "source_row": 344,
+  "source_cells": {
+    "B": "NTOPS-0338",
+    "C": "layout",
+    "D": "pad",
+    "E": "六平台",
+    "F": "(512, 512)",
+    "G": "float32",
+    "H": "连续；参考参数 mode='constant'",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/pad.py"
+  },
+  "expected_input_shapes": [
+    [
+      512,
+      512
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 1048576,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:50:46.197196+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              512,
+              512
+            ],
+            "dtype": "float32",
+            "stride": [
+              512,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 1048576,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              512,
+              512
+            ]
+          ],
+          "actual": [
+            [
+              512,
+              512
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.mode",
+          "expected": "constant",
+          "actual": "constant",
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          517,
+          517
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          517,
+          517
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 63062,
+  "process_group": 63062,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/layout/pad.py",
+  "spec_sha256": "c59816e42a957689ec8029f08241e7c97a9d98fd9c296890f853a9a25dfb64d8",
+  "check_parameters": {
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 5326848,
+  "peak_reserved_bytes": 23068672,
+  "host_peak_rss_bytes": 986624000,
+  "wall_seconds": 2.0409118149982532,
+  "finished_at": "2026-12-25T13:50:48.238148+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0338/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.4673741569986305,
+  "timeout_seconds": 300
+}

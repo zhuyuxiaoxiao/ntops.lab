@@ -1,0 +1,193 @@
+{
+  "case_id": "NTOPS-0419",
+  "operator": "bmm_leaky_relu",
+  "category": "linear",
+  "platform": "六平台",
+  "input_shapes": "#1 (4, 32, 32)；#2 (4, 32, 32)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/bmm_leaky_relu.py",
+  "spec_file": "src/ntops_lab/testing/specs/linear/bmm_leaky_relu.py",
+  "spec_module": "ntops_lab.testing.specs.linear.bmm_leaky_relu",
+  "kernel_file": "src/ntops_lab/kernels/linear/bmm_leaky_relu.py",
+  "source_row": 425,
+  "source_cells": {
+    "B": "NTOPS-0419",
+    "C": "linear",
+    "D": "bmm_leaky_relu",
+    "E": "六平台",
+    "F": "#1 (4, 32, 32)；#2 (4, 32, 32)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/bmm_leaky_relu.py"
+  },
+  "expected_input_shapes": [
+    [
+      4,
+      32,
+      32
+    ],
+    [
+      4,
+      32,
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 16384,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:56:08.428490+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              1024,
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8192,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              1024,
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8192,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              4,
+              32,
+              32
+            ],
+            [
+              4,
+              32,
+              32
+            ]
+          ],
+          "actual": [
+            [
+              4,
+              32,
+              32
+            ],
+            [
+              4,
+              32,
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          4,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          4,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 68539,
+  "process_group": 68539,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/linear/bmm_leaky_relu.py",
+  "spec_sha256": "88f31165e52d5390ea26174e9b9bbb283daeddad1553f8190b0ed1a4d4c4b7d1",
+  "check_parameters": {
+    "atol": 0.1,
+    "rtol": 0.1
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 33628160,
+  "peak_reserved_bytes": 35651584,
+  "host_peak_rss_bytes": 1269751808,
+  "wall_seconds": 4.035519871000361,
+  "finished_at": "2026-12-25T13:56:12.464061+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0419/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 4.471246484999938,
+  "timeout_seconds": 300
+}

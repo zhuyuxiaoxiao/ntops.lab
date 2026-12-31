@@ -1,0 +1,170 @@
+{
+  "case_id": "NTOPS-0306",
+  "operator": "avg_pool3d",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(1, 2, 5, 8, 8)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/avg_pool3d.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/avg_pool3d.py",
+  "spec_module": "ntops_lab.testing.specs.layout.avg_pool3d",
+  "kernel_file": "src/ntops_lab/kernels/layout/avg_pool3d.py",
+  "source_row": 312,
+  "source_cells": {
+    "B": "NTOPS-0306",
+    "C": "layout",
+    "D": "avg_pool3d",
+    "E": "六平台",
+    "F": "(1, 2, 5, 8, 8)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/avg_pool3d.py"
+  },
+  "expected_input_shapes": [
+    [
+      1,
+      2,
+      5,
+      8,
+      8
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 1280,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:46:46.036841+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1,
+              2,
+              5,
+              8,
+              8
+            ],
+            "dtype": "float16",
+            "stride": [
+              640,
+              320,
+              64,
+              8,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 1280,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1,
+              2,
+              5,
+              8,
+              8
+            ]
+          ],
+          "actual": [
+            [
+              1,
+              2,
+              5,
+              8,
+              8
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16"
+          ],
+          "actual": [
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1,
+          2,
+          4,
+          4,
+          4
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1,
+          2,
+          4,
+          4,
+          4
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 60717,
+  "process_group": 60717,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/layout/avg_pool3d.py",
+  "spec_sha256": "d9a19f443b86c508344f06dacd6604dd331eeedae0c548277ce1b877a728aaa1",
+  "check_parameters": {
+    "atol": 0.1,
+    "rtol": 0.1
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 6144,
+  "peak_reserved_bytes": 2097152,
+  "host_peak_rss_bytes": 1160904704,
+  "wall_seconds": 16.23315899699992,
+  "finished_at": "2026-12-25T13:47:02.270050+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0306/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 16.716354201000286,
+  "timeout_seconds": 300
+}

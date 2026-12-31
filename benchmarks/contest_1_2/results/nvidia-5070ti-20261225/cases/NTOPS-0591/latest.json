@@ -1,0 +1,163 @@
+{
+  "case_id": "NTOPS-0591",
+  "operator": "dropout2d",
+  "category": "pointwise",
+  "platform": "六平台",
+  "input_shapes": "(8, 16, 64, 64)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/dropout2d.py",
+  "spec_file": "src/ntops_lab/testing/specs/pointwise/dropout2d.py",
+  "spec_module": "ntops_lab.testing.specs.pointwise.dropout2d",
+  "kernel_file": "src/ntops_lab/kernels/pointwise/dropout2d.py",
+  "source_row": 597,
+  "source_cells": {
+    "B": "NTOPS-0591",
+    "C": "pointwise",
+    "D": "dropout2d",
+    "E": "六平台",
+    "F": "(8, 16, 64, 64)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/dropout2d.py"
+  },
+  "expected_input_shapes": [
+    [
+      8,
+      16,
+      64,
+      64
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 2097152,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T14:05:36.511985+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              8,
+              16,
+              64,
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              65536,
+              4096,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2097152,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              8,
+              16,
+              64,
+              64
+            ]
+          ],
+          "actual": [
+            [
+              8,
+              16,
+              64,
+              64
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          8,
+          16,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          8,
+          16,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 80268,
+  "process_group": 80268,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/pointwise/dropout2d.py",
+  "spec_sha256": "e6cbe2f85d578f3fd26a549edce8fa3c8a5362b5cabb4fa5b015b6285a3d04bf",
+  "check_parameters": {
+    "atol": 1e-06,
+    "rtol": 1e-06
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 12582912,
+  "peak_reserved_bytes": 23068672,
+  "host_peak_rss_bytes": 993181696,
+  "wall_seconds": 2.0777321600016876,
+  "finished_at": "2026-12-25T14:05:38.589765+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0591/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.5187798269998893,
+  "timeout_seconds": 300
+}

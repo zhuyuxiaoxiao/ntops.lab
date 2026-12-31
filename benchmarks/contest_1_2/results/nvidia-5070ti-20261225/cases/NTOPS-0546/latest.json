@@ -1,0 +1,169 @@
+{
+  "case_id": "NTOPS-0546",
+  "operator": "bitwise_right_shift",
+  "category": "pointwise",
+  "platform": "六平台",
+  "input_shapes": "#1 (1048576,)；#2 (1048576,)",
+  "dtypes": "int32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/bitwise_right_shift.py",
+  "spec_file": "src/ntops_lab/testing/specs/pointwise/bitwise_right_shift.py",
+  "spec_module": "ntops_lab.testing.specs.pointwise.bitwise_right_shift",
+  "kernel_file": "src/ntops_lab/kernels/pointwise/bitwise_right_shift.py",
+  "source_row": 552,
+  "source_cells": {
+    "B": "NTOPS-0546",
+    "C": "pointwise",
+    "D": "bitwise_right_shift",
+    "E": "六平台",
+    "F": "#1 (1048576,)；#2 (1048576,)",
+    "G": "int32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/bitwise_right_shift.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ],
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "int32",
+    "int32"
+  ],
+  "declared_input_tensor_bytes": 8388608,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T14:03:51.030327+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "int32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "int32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "int32",
+            "int32"
+          ],
+          "actual": [
+            "int32",
+            "int32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.int32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.int32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 77415,
+  "process_group": 77415,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/pointwise/bitwise_right_shift.py",
+  "spec_sha256": "f9782e19378e5df3b114179fe72587b938e165b7fd6d98816b88157624fe2444",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 37748736,
+  "peak_reserved_bytes": 46137344,
+  "host_peak_rss_bytes": 1039753216,
+  "wall_seconds": 2.102560249999442,
+  "finished_at": "2026-12-25T14:03:53.132932+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0546/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.517274013000133,
+  "timeout_seconds": 300
+}

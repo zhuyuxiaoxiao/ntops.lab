@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-12-25T14:29:34.541466+00:00",
+  "scope": "linked-spec correctness; no latency measurements",
+  "planned": 1124,
+  "recorded": 1124,
+  "remaining": 0,
+  "status_counts": {
+    "passed": 1124
+  },
+  "numeric_check_passed": 1124,
+  "configuration_matched": 1124,
+  "memory_scope": "PyTorch allocator peaks, not total device memory consumption"
+}

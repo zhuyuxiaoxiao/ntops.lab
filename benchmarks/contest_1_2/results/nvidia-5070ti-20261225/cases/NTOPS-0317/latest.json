@@ -1,0 +1,142 @@
+{
+  "case_id": "NTOPS-0317",
+  "operator": "copy",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(1048576,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/copy.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/copy.py",
+  "spec_module": "ntops_lab.testing.specs.layout.copy",
+  "kernel_file": "src/ntops_lab/kernels/layout/copy.py",
+  "source_row": 323,
+  "source_cells": {
+    "B": "NTOPS-0317",
+    "C": "layout",
+    "D": "copy",
+    "E": "六平台",
+    "F": "(1048576,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/copy.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 4194304,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:47:41.949385+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 61428,
+  "process_group": 61428,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/layout/copy.py",
+  "spec_sha256": "c8035c9b817af8d7043f9cdc33351c4e14f842a89340432cb51b69754b5fd138",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 29360128,
+  "peak_reserved_bytes": 46137344,
+  "host_peak_rss_bytes": 991064064,
+  "wall_seconds": 1.754858341999352,
+  "finished_at": "2026-12-25T13:47:43.704286+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0317/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.168405119000454,
+  "timeout_seconds": 300
+}

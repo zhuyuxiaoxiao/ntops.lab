@@ -1,0 +1,247 @@
+{
+  "case_id": "NTOPS-0061",
+  "operator": "flash_attention_causal",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (1, 2, 128, 64)；#2 (1, 2, 128, 64)；#3 (1, 2, 128, 64)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/flash_attention_causal.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/flash_attention_causal.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.flash_attention_causal",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/flash_attention_causal.py",
+  "source_row": 67,
+  "source_cells": {
+    "B": "NTOPS-0061",
+    "C": "fused/general",
+    "D": "flash_attention_causal",
+    "E": "六平台",
+    "F": "#1 (1, 2, 128, 64)；#2 (1, 2, 128, 64)；#3 (1, 2, 128, 64)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/flash_attention_causal.py"
+  },
+  "expected_input_shapes": [
+    [
+      1,
+      2,
+      128,
+      64
+    ],
+    [
+      1,
+      2,
+      128,
+      64
+    ],
+    [
+      1,
+      2,
+      128,
+      64
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 98304,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:32:55.017736+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1,
+              2,
+              128,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              16384,
+              8192,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 32768,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1,
+              2,
+              128,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              16384,
+              8192,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 32768,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1,
+              2,
+              128,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              16384,
+              8192,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 32768,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1,
+              2,
+              128,
+              64
+            ],
+            [
+              1,
+              2,
+              128,
+              64
+            ],
+            [
+              1,
+              2,
+              128,
+              64
+            ]
+          ],
+          "actual": [
+            [
+              1,
+              2,
+              128,
+              64
+            ],
+            [
+              1,
+              2,
+              128,
+              64
+            ],
+            [
+              1,
+              2,
+              128,
+              64
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1,
+          2,
+          128,
+          64
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1,
+          2,
+          128,
+          64
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 44407,
+  "process_group": 44407,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/fused/general/flash_attention_causal.py",
+  "spec_sha256": "228e40ca1ac79a303b832a479fcfcce05915ae83870d45e77373280ae1cf8029",
+  "check_parameters": {
+    "atol": 0.025,
+    "rtol": 0.025
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 327680,
+  "peak_reserved_bytes": 2097152,
+  "host_peak_rss_bytes": 1117577216,
+  "wall_seconds": 8.41969452900048,
+  "finished_at": "2026-12-25T13:33:03.437475+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0061/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 8.871284969000044,
+  "timeout_seconds": 300
+}

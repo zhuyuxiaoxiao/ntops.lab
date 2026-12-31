@@ -1,0 +1,176 @@
+{
+  "case_id": "NTOPS-0938",
+  "operator": "trunc_divide_out",
+  "category": "pointwise",
+  "platform": "六平台",
+  "input_shapes": "#1 (1048576,)；#2 (1048576,)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 rounding_mode='trunc'",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/trunc_divide_out.py",
+  "spec_file": "src/ntops_lab/testing/specs/pointwise/trunc_divide_out.py",
+  "spec_module": "ntops_lab.testing.specs.pointwise.trunc_divide_out",
+  "kernel_file": "src/ntops_lab/kernels/pointwise/trunc_divide_out.py",
+  "source_row": 944,
+  "source_cells": {
+    "B": "NTOPS-0938",
+    "C": "pointwise",
+    "D": "trunc_divide_out",
+    "E": "六平台",
+    "F": "#1 (1048576,)；#2 (1048576,)",
+    "G": "float32",
+    "H": "连续；参考参数 rounding_mode='trunc'",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/trunc_divide_out.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ],
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 8388608,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T14:22:47.179218+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.rounding_mode",
+          "expected": "trunc",
+          "actual": "trunc",
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 102228,
+  "process_group": 102228,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/pointwise/trunc_divide_out.py",
+  "spec_sha256": "0415e0ef63e58ec7856d0449ee13e07db41e8b8652b97bd7f161b440b0933984",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 33554432,
+  "peak_reserved_bytes": 46137344,
+  "host_peak_rss_bytes": 1023160320,
+  "wall_seconds": 2.0583036379994155,
+  "finished_at": "2026-12-25T14:22:49.237563+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0938/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 2.468091155998991,
+  "timeout_seconds": 300
+}

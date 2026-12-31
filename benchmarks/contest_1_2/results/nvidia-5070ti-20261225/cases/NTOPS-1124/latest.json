@@ -1,0 +1,154 @@
+{
+  "case_id": "NTOPS-1124",
+  "operator": "vector_norm",
+  "category": "reduction",
+  "platform": "六平台",
+  "input_shapes": "(65536, 32)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 dim=1",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/reduction/vector_norm.py",
+  "spec_file": "src/ntops_lab/testing/specs/reduction/vector_norm.py",
+  "spec_module": "ntops_lab.testing.specs.reduction.vector_norm",
+  "kernel_file": "src/ntops_lab/kernels/reduction/vector_norm.py",
+  "source_row": 1130,
+  "source_cells": {
+    "B": "NTOPS-1124",
+    "C": "reduction",
+    "D": "vector_norm",
+    "E": "六平台",
+    "F": "(65536, 32)",
+    "G": "float32",
+    "H": "连续；参考参数 dim=1",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/reduction/vector_norm.py"
+  },
+  "expected_input_shapes": [
+    [
+      65536,
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 8388608,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T14:29:30.318651+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              65536,
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8388608,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              65536,
+              32
+            ]
+          ],
+          "actual": [
+            [
+              65536,
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.dim",
+          "expected": 1,
+          "actual": 1,
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          65536
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          65536
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 113356,
+  "process_group": 113356,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/reduction/vector_norm.py",
+  "spec_sha256": "fbb10145843741a26d4cad67627ac2da2c4a9ccb3db279399bd344e1443b5271",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 9961472,
+  "peak_reserved_bytes": 23068672,
+  "host_peak_rss_bytes": 1079447552,
+  "wall_seconds": 3.720946179000748,
+  "finished_at": "2026-12-25T14:29:34.039641+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-1124/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 4.1715045439996175,
+  "timeout_seconds": 300
+}

@@ -1,0 +1,156 @@
+{
+  "case_id": "NTOPS-0348",
+  "operator": "permute_3d_102",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(4, 8, 16)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/permute_3d_102.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/permute_3d_102.py",
+  "spec_module": "ntops_lab.testing.specs.layout.permute_3d_102",
+  "kernel_file": "src/ntops_lab/kernels/layout/permute_3d_102.py",
+  "source_row": 354,
+  "source_cells": {
+    "B": "NTOPS-0348",
+    "C": "layout",
+    "D": "permute_3d_102",
+    "E": "六平台",
+    "F": "(4, 8, 16)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/permute_3d_102.py"
+  },
+  "expected_input_shapes": [
+    [
+      4,
+      8,
+      16
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 2048,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-25T13:51:14.104101+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              8,
+              16
+            ],
+            "dtype": "float32",
+            "stride": [
+              128,
+              16,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              4,
+              8,
+              16
+            ]
+          ],
+          "actual": [
+            [
+              4,
+              8,
+              16
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          8,
+          4,
+          16
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          8,
+          4,
+          16
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 63694,
+  "process_group": 63694,
+  "spec_path": "/data/ninetoothed/ntops.lab/src/ntops_lab/testing/specs/layout/permute_3d_102.py",
+  "spec_sha256": "d7710a7b2840673f4de13c3d8225182a9215cd9d3e32e1275a772c0c0d04c2c5",
+  "check_parameters": {
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 10240,
+  "peak_reserved_bytes": 2097152,
+  "host_peak_rss_bytes": 965685248,
+  "wall_seconds": 2.9380343680004444,
+  "finished_at": "2026-12-25T13:51:17.042174+00:00",
+  "log_file": "/data/ninetoothed/evaluation/results/rtx5070ti-baseline/cases/NTOPS-0348/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 3.368670011001086,
+  "timeout_seconds": 300
+}
