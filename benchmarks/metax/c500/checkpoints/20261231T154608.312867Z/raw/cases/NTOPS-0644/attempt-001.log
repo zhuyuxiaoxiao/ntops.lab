@@ -1,0 +1,2 @@
+Worker pid=375365 process_group=375365
+functional_hardsigmoid_out status= implemented_ninetoothed passed= True max_abs_error= 5.960464477539063e-08

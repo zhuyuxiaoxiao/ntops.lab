@@ -1,0 +1,2 @@
+Worker pid=51759 process_group=51759
+fused_addmm_bias_softshrink status= implemented_ninetoothed passed= True max_abs_error= 0.00390625

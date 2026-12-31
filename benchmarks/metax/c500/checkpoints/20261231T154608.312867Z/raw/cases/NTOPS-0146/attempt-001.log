@@ -1,0 +1,2 @@
+Worker pid=90030 process_group=90030
+gate_mish_add_mul status= implemented_ninetoothed passed= True max_abs_error= 2.682209014892578e-07

@@ -1,0 +1,142 @@
+{
+  "case_id": "NTOPS-0519",
+  "operator": "atan",
+  "category": "pointwise",
+  "platform": "六平台",
+  "input_shapes": "(1048576,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/atan.py",
+  "spec_file": "src/ntops_lab/testing/specs/pointwise/atan.py",
+  "spec_module": "ntops_lab.testing.specs.pointwise.atan",
+  "kernel_file": "src/ntops_lab/kernels/pointwise/atan.py",
+  "source_row": 525,
+  "source_cells": {
+    "B": "NTOPS-0519",
+    "C": "pointwise",
+    "D": "atan",
+    "E": "六平台",
+    "F": "(1048576,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/atan.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 4194304,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T10:42:03.523324+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 304832,
+  "process_group": 304832,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/pointwise/atan.py",
+  "spec_sha256": "db73dfcd34c26bfd926c11eb2844c7f3952c8f8bc5e1002154091142022486bb",
+  "check_parameters": {
+    "atol": 0.002,
+    "rtol": 0.002
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 29360128,
+  "peak_reserved_bytes": 48234496,
+  "host_peak_rss_bytes": 9388027904,
+  "wall_seconds": 17.602079693228006,
+  "finished_at": "2026-12-31T10:42:21.125465+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0519/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 27.267115086317062,
+  "timeout_seconds": 300
+}

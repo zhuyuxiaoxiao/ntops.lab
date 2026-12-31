@@ -1,0 +1,2 @@
+Worker pid=59690 process_group=59690
+fused_gemm_bias_hardsigmoid status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

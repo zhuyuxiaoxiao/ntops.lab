@@ -1,0 +1,244 @@
+{
+  "case_id": "NTOPS-1096",
+  "operator": "sum_exp_width16",
+  "category": "reduction",
+  "platform": "六平台",
+  "input_shapes": "(4096, 16)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 dim=1",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/reduction/sum_exp_width16.py",
+  "spec_file": "src/ntops_lab/testing/specs/reduction/sum_exp_width16.py",
+  "spec_module": "ntops_lab.testing.specs.reduction.sum_exp_width16",
+  "kernel_file": "src/ntops_lab/kernels/reduction/sum_exp_width16.py",
+  "source_row": 1102,
+  "source_cells": {
+    "B": "NTOPS-1096",
+    "C": "reduction",
+    "D": "sum_exp_width16",
+    "E": "六平台",
+    "F": "(4096, 16)",
+    "G": "float32",
+    "H": "连续；参考参数 dim=1",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/reduction/sum_exp_width16.py"
+  },
+  "expected_input_shapes": [
+    [
+      4096,
+      16
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 262144,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T15:23:07.202293+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              4096,
+              16
+            ],
+            "dtype": "float32",
+            "stride": [
+              16,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              4096,
+              16
+            ]
+          ],
+          "actual": [
+            [
+              4096,
+              16
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.dim",
+          "expected": 1,
+          "actual": 1,
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    },
+    {
+      "status": "mismatch",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              4096,
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 1048576,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              4096,
+              16
+            ]
+          ],
+          "actual": [
+            [
+              4096,
+              64
+            ]
+          ],
+          "status": "mismatch",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.dim",
+          "expected": 1,
+          "actual": 1,
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          4096
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          4096
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          4096
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          4096
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 133665,
+  "process_group": 133665,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/reduction/sum_exp_width16.py",
+  "spec_sha256": "d3a2d8128611529131e6ea3858739c0e587e46c082df32f1b85f78d3b1dd526c",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 1,
+  "peak_allocated_bytes": 2392064,
+  "peak_reserved_bytes": 4194304,
+  "host_peak_rss_bytes": 9386602496,
+  "wall_seconds": 16.77628444880247,
+  "finished_at": "2026-12-31T15:23:23.979018+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-1096/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 27.01695527229458,
+  "timeout_seconds": 300
+}

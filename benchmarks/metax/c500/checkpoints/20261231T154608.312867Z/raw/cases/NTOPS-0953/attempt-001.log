@@ -1,0 +1,3 @@
+Worker pid=98641 process_group=98641
+amax_width32 dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+amax_width32 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 0.0

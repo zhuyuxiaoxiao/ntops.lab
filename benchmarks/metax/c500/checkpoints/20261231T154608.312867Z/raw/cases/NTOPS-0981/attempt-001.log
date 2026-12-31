@@ -1,0 +1,3 @@
+Worker pid=106442 process_group=106442
+l2_norm_eps_width32 dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07
+l2_norm_eps_width32 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

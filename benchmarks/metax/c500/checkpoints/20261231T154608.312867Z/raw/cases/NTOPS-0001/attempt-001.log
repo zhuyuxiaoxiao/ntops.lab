@@ -1,0 +1,8 @@
+Worker pid=19375 process_group=19375
+affine_grid size= (16, 16) status= implemented_ninetoothed passed= False max_abs_error= 0.0004241466522216797
+Traceback (most recent call last):
+  File "/root/ntops-c500/c500-validation/run_validation.py", line 340, in worker
+    spec.check()
+  File "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/creation/affine_grid.py", line 39, in check
+    raise AssertionError(OP_NAME)
+AssertionError: affine_grid

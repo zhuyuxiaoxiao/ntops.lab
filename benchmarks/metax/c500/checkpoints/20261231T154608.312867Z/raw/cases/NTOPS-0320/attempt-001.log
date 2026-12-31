@@ -1,0 +1,3 @@
+Worker pid=174725 process_group=174725
+embedding_bag vocab= 64 dim= 16 bag= 4 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07
+embedding_bag vocab= 96 dim= 24 bag= 5 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

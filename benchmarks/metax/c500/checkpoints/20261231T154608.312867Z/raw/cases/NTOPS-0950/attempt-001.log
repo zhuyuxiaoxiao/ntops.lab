@@ -1,0 +1,3 @@
+Worker pid=96732 process_group=96732
+all_dims dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+all_dims dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 0.0

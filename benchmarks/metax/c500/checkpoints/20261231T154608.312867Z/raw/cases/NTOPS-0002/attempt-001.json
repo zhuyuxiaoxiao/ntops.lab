@@ -1,0 +1,149 @@
+{
+  "case_id": "NTOPS-0002",
+  "operator": "eye",
+  "category": "creation",
+  "platform": "六平台",
+  "input_shapes": "无输入张量（输出 512 × 512）",
+  "dtypes": "float32",
+  "parameters": "连续输出，n=512",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/creation/eye.py",
+  "spec_file": "src/ntops_lab/testing/specs/creation/eye.py",
+  "spec_module": "ntops_lab.testing.specs.creation.eye",
+  "kernel_file": "src/ntops_lab/kernels/creation/eye.py",
+  "source_row": 8,
+  "source_cells": {
+    "B": "NTOPS-0002",
+    "C": "creation",
+    "D": "eye",
+    "E": "六平台",
+    "F": "无输入张量（输出 512 × 512）",
+    "G": "float32",
+    "H": "连续输出，n=512",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/creation/eye.py"
+  },
+  "expected_input_shapes": [],
+  "expected_input_dtypes": [],
+  "declared_input_tensor_bytes": 0,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T06:15:04.316714+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [],
+  "creation_observations": [
+    {
+      "status": "matched",
+      "checks": [
+        {
+          "field": "creation_output",
+          "expected": {
+            "shape": [
+              512,
+              512
+            ],
+            "dtype": "float32",
+            "contiguous": true
+          },
+          "actual": {
+            "shape": [
+              512,
+              512
+            ],
+            "dtype": "float32",
+            "contiguous": true
+          },
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ]
+    },
+    {
+      "status": "mismatch",
+      "checks": [
+        {
+          "field": "creation_output",
+          "expected": {
+            "shape": [
+              512,
+              512
+            ],
+            "dtype": "float32",
+            "contiguous": true
+          },
+          "actual": {
+            "shape": [
+              257,
+              129
+            ],
+            "dtype": "float32",
+            "contiguous": true
+          },
+          "status": "mismatch",
+          "method": "runtime_metadata"
+        }
+      ]
+    }
+  ],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          257,
+          129
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          257,
+          129
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 19556,
+  "process_group": 19556,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/creation/eye.py",
+  "spec_sha256": "73bf55b6862cec473a7aa74ffb23d59c36609bf68c693f2431031a5b1c4c76ff",
+  "check_parameters": {
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "additional_spec_cases": 1,
+  "peak_allocated_bytes": 4194304,
+  "peak_reserved_bytes": 4194304,
+  "host_peak_rss_bytes": 9380315136,
+  "wall_seconds": 16.701868082396686,
+  "finished_at": "2026-12-31T06:15:21.018654+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0002/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 26.916515271179378,
+  "timeout_seconds": 300
+}

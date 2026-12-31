@@ -1,0 +1,263 @@
+{
+  "case_id": "NTOPS-0410",
+  "operator": "bilinear",
+  "category": "linear",
+  "platform": "六平台",
+  "input_shapes": "#1 (8192, 8)；#2 (8192, 8)；#3 (4, 8, 8)；#4 (4,)",
+  "dtypes": "float32",
+  "parameters": "连续；shape=(8192, 8, 8, 4)",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/bilinear.py",
+  "spec_file": "src/ntops_lab/testing/specs/linear/bilinear.py",
+  "spec_module": "ntops_lab.testing.specs.linear.bilinear",
+  "kernel_file": "src/ntops_lab/kernels/linear/bilinear.py",
+  "source_row": 416,
+  "source_cells": {
+    "B": "NTOPS-0410",
+    "C": "linear",
+    "D": "bilinear",
+    "E": "六平台",
+    "F": "#1 (8192, 8)；#2 (8192, 8)；#3 (4, 8, 8)；#4 (4,)",
+    "G": "float32",
+    "H": "连续；shape=(8192, 8, 8, 4)",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/bilinear.py"
+  },
+  "expected_input_shapes": [
+    [
+      8192,
+      8
+    ],
+    [
+      8192,
+      8
+    ],
+    [
+      4,
+      8,
+      8
+    ],
+    [
+      4
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32",
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 525328,
+  "status": "correctness_failed",
+  "stage": "check",
+  "started_at": "2026-12-31T09:43:42.236530+00:00",
+  "spec_check_passed": false,
+  "configuration_status": "not_observed",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              8192,
+              8
+            ],
+            "dtype": "float32",
+            "stride": [
+              8,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              8192,
+              8
+            ],
+            "dtype": "float32",
+            "stride": [
+              8,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              8,
+              8
+            ],
+            "dtype": "float32",
+            "stride": [
+              64,
+              8,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 1024,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              4
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 16,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              8192,
+              8
+            ],
+            [
+              8192,
+              8
+            ],
+            [
+              4,
+              8,
+              8
+            ],
+            [
+              4
+            ]
+          ],
+          "actual": [
+            [
+              8192,
+              8
+            ],
+            [
+              8192,
+              8
+            ],
+            [
+              4,
+              8,
+              8
+            ],
+            [
+              4
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "make_inputs.shape",
+          "expected": [
+            8192,
+            8,
+            8,
+            4
+          ],
+          "actual": [
+            8192,
+            8,
+            8,
+            4
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          8192,
+          4
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          8192,
+          4
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 229418,
+  "process_group": 229418,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/linear/bilinear.py",
+  "spec_sha256": "0db878304087f0414c18267e50ed0e027ce072fd47629a1bcf92835a1ef3f47a",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "error_type": "AssertionError",
+  "error": "bilinear",
+  "peak_allocated_bytes": 68421120,
+  "peak_reserved_bytes": 71303168,
+  "host_peak_rss_bytes": 10040827904,
+  "wall_seconds": 31.095211820676923,
+  "finished_at": "2026-12-31T09:44:13.331811+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0410/attempt-001.log",
+  "exit_code": 1,
+  "process_wall_seconds": 41.51649846415967,
+  "timeout_seconds": 300
+}

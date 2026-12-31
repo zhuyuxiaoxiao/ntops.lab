@@ -1,0 +1,2 @@
+Worker pid=109805 process_group=109805
+gate_tanhshrink_mul_add status= implemented_ninetoothed passed= True max_abs_error= 3.5762786865234375e-07

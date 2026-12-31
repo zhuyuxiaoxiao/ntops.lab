@@ -1,0 +1,2 @@
+Worker pid=257482 process_group=257482
+gemm_bias_silu status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

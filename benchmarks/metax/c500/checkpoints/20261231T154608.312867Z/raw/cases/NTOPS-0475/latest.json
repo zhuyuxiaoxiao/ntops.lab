@@ -1,0 +1,181 @@
+{
+  "case_id": "NTOPS-0475",
+  "operator": "mm_silu",
+  "category": "linear",
+  "platform": "六平台",
+  "input_shapes": "#1 (32, 32)；#2 (32, 32)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/mm_silu.py",
+  "spec_file": "src/ntops_lab/testing/specs/linear/mm_silu.py",
+  "spec_module": "ntops_lab.testing.specs.linear.mm_silu",
+  "kernel_file": "src/ntops_lab/kernels/linear/mm_silu.py",
+  "source_row": 481,
+  "source_cells": {
+    "B": "NTOPS-0475",
+    "C": "linear",
+    "D": "mm_silu",
+    "E": "六平台",
+    "F": "#1 (32, 32)；#2 (32, 32)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/mm_silu.py"
+  },
+  "expected_input_shapes": [
+    [
+      32,
+      32
+    ],
+    [
+      32,
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 4096,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T10:20:19.469930+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "actual": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 275779,
+  "process_group": 275779,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/linear/mm_silu.py",
+  "spec_sha256": "1a3d6db9e6e0dc5c00f20c09597bec5c20aff891fc4bae4bc964c0950b9398d7",
+  "check_parameters": {
+    "atol": 0.1,
+    "rtol": 0.1
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 67127296,
+  "peak_reserved_bytes": 71303168,
+  "host_peak_rss_bytes": 9991892992,
+  "wall_seconds": 23.250191933475435,
+  "finished_at": "2026-12-31T10:20:42.720185+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0475/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 34.02010511606932,
+  "timeout_seconds": 300
+}

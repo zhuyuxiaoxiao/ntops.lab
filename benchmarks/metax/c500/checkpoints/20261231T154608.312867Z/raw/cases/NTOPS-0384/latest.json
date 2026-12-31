@@ -1,0 +1,185 @@
+{
+  "case_id": "NTOPS-0384",
+  "operator": "upsample_nearest1d",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(4, 8, 128)",
+  "dtypes": "float16",
+  "parameters": "连续；参考参数 mode='nearest'",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/upsample_nearest1d.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/upsample_nearest1d.py",
+  "spec_module": "ntops_lab.testing.specs.layout.upsample_nearest1d",
+  "kernel_file": "src/ntops_lab/kernels/layout/upsample_nearest1d.py",
+  "source_row": 390,
+  "source_cells": {
+    "B": "NTOPS-0384",
+    "C": "layout",
+    "D": "upsample_nearest1d",
+    "E": "六平台",
+    "F": "(4, 8, 128)",
+    "G": "float16",
+    "H": "连续；参考参数 mode='nearest'",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/upsample_nearest1d.py"
+  },
+  "expected_input_shapes": [
+    [
+      4,
+      8,
+      128
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 8192,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T09:28:55.715582+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              8,
+              128
+            ],
+            "dtype": "float16",
+            "stride": [
+              1024,
+              128,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8192,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              4,
+              8,
+              128
+            ]
+          ],
+          "actual": [
+            [
+              4,
+              8,
+              128
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16"
+          ],
+          "actual": [
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.mode",
+          "expected": "nearest",
+          "actual": "nearest",
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          4,
+          8,
+          256
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          4,
+          8,
+          256
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          4,
+          8,
+          384
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          4,
+          8,
+          384
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 210450,
+  "process_group": 210450,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/layout/upsample_nearest1d.py",
+  "spec_sha256": "eecf64f503639d6e58c2be509bd1debbbcf41f86833c792b67103cf52096e5c4",
+  "check_parameters": {
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 106496,
+  "peak_reserved_bytes": 4194304,
+  "host_peak_rss_bytes": 9396699136,
+  "wall_seconds": 20.437352176755667,
+  "finished_at": "2026-12-31T09:29:16.152992+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0384/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 30.114708533510566,
+  "timeout_seconds": 300
+}

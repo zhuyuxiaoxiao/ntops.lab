@@ -1,0 +1,142 @@
+{
+  "case_id": "NTOPS-0881",
+  "operator": "sinh_out",
+  "category": "pointwise",
+  "platform": "六平台",
+  "input_shapes": "(1048576,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/sinh_out.py",
+  "spec_file": "src/ntops_lab/testing/specs/pointwise/sinh_out.py",
+  "spec_module": "ntops_lab.testing.specs.pointwise.sinh_out",
+  "kernel_file": "src/ntops_lab/kernels/pointwise/sinh_out.py",
+  "source_row": 887,
+  "source_cells": {
+    "B": "NTOPS-0881",
+    "C": "pointwise",
+    "D": "sinh_out",
+    "E": "六平台",
+    "F": "(1048576,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/sinh_out.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 4194304,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T13:44:45.836613+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 58639,
+  "process_group": 58639,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/pointwise/sinh_out.py",
+  "spec_sha256": "b422f090bdcebc54594a4a0dff5655ac202c1ce2e816578877d064eb88c5ca3b",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 29360128,
+  "peak_reserved_bytes": 48234496,
+  "host_peak_rss_bytes": 9387704320,
+  "wall_seconds": 17.392760251648724,
+  "finished_at": "2026-12-31T13:45:03.229435+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0881/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 27.56740696169436,
+  "timeout_seconds": 300
+}

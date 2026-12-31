@@ -1,0 +1,425 @@
+{
+  "case_id": "NTOPS-0214",
+  "operator": "multi_head_attention_forward",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (128, 1, 64)；#2 (128, 1, 64)；#3 (128, 1, 64)；#4 (192, 64)；#5 (192,)；#6 (64, 64)；#7 (64,)",
+  "dtypes": "float16",
+  "parameters": "连续；参数4=64，参数5=2，参数8=None，参数9=None，参数10=False，参数11=0.0",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/multi_head_attention_forward.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/multi_head_attention_forward.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.multi_head_attention_forward",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/multi_head_attention_forward.py",
+  "source_row": 220,
+  "source_cells": {
+    "B": "NTOPS-0214",
+    "C": "fused/general",
+    "D": "multi_head_attention_forward",
+    "E": "六平台",
+    "F": "#1 (128, 1, 64)；#2 (128, 1, 64)；#3 (128, 1, 64)；#4 (192, 64)；#5 (192,)；#6 (64, 64)；#7 (64,)",
+    "G": "float16",
+    "H": "连续；参数4=64，参数5=2，参数8=None，参数9=None，参数10=False，参数11=0.0",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/multi_head_attention_forward.py"
+  },
+  "expected_input_shapes": [
+    [
+      128,
+      1,
+      64
+    ],
+    [
+      128,
+      1,
+      64
+    ],
+    [
+      128,
+      1,
+      64
+    ],
+    [
+      192,
+      64
+    ],
+    [
+      192
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      64
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16",
+    "float16",
+    "float16",
+    "float16",
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 82432,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T08:00:00.321523+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              128,
+              1,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              64,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 16384,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              128,
+              1,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              64,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 16384,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              128,
+              1,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              64,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 16384,
+            "device": "cuda:0"
+          },
+          {
+            "type": "int",
+            "value": 64
+          },
+          {
+            "type": "int",
+            "value": 2
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              192,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 24576,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              192
+            ],
+            "dtype": "float16",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 384,
+            "device": "cuda:0"
+          },
+          {
+            "type": "NoneType",
+            "value": null
+          },
+          {
+            "type": "NoneType",
+            "value": null
+          },
+          {
+            "type": "bool",
+            "value": false
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              64,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8192,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 128,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              128,
+              1,
+              64
+            ],
+            [
+              128,
+              1,
+              64
+            ],
+            [
+              128,
+              1,
+              64
+            ],
+            [
+              192,
+              64
+            ],
+            [
+              192
+            ],
+            [
+              64,
+              64
+            ],
+            [
+              64
+            ]
+          ],
+          "actual": [
+            [
+              128,
+              1,
+              64
+            ],
+            [
+              128,
+              1,
+              64
+            ],
+            [
+              128,
+              1,
+              64
+            ],
+            [
+              192,
+              64
+            ],
+            [
+              192
+            ],
+            [
+              64,
+              64
+            ],
+            [
+              64
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16",
+            "float16",
+            "float16",
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16",
+            "float16",
+            "float16",
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "argument.参数4",
+          "expected": 64,
+          "actual": 64,
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "argument.参数5",
+          "expected": 2,
+          "actual": 2,
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "argument.参数8",
+          "expected": null,
+          "actual": null,
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "argument.参数9",
+          "expected": null,
+          "actual": null,
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "argument.参数10",
+          "expected": false,
+          "actual": false,
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "argument.参数11",
+          "expected": 0.0,
+          "actual": 0.0,
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": [
+        {
+          "shape": [
+            128,
+            1,
+            64
+          ],
+          "dtype": "torch.float16"
+        },
+        {
+          "python_type": "NoneType"
+        }
+      ]
+    },
+    {
+      "kind": "expected",
+      "signature": [
+        {
+          "shape": [
+            128,
+            1,
+            64
+          ],
+          "dtype": "torch.float16"
+        },
+        {
+          "python_type": "NoneType"
+        }
+      ]
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 121285,
+  "process_group": 121285,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/fused/general/multi_head_attention_forward.py",
+  "spec_sha256": "f922451ad83241d84bf67b767a6d0ce7750e2a72a1c24322f45fa1ed3dc74fe8",
+  "check_parameters": {
+    "atol": 0.2,
+    "rtol": 0.2
+  },
+  "output_signature_scope": "first output, as in the linked validator",
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 135352320,
+  "peak_reserved_bytes": 138412032,
+  "host_peak_rss_bytes": 10068590592,
+  "wall_seconds": 39.915053681470454,
+  "finished_at": "2026-12-31T08:00:40.236667+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0214/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 50.46579882223159,
+  "timeout_seconds": 300
+}

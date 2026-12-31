@@ -1,0 +1,2 @@
+Worker pid=99067 process_group=99067
+gate_silu_mul status= implemented_ninetoothed passed= True max_abs_error= 2.384185791015625e-07

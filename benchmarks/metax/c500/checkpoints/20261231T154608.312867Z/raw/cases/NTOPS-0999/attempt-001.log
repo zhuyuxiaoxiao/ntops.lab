@@ -1,0 +1,3 @@
+Worker pid=110694 process_group=110694
+logsumexp_width32 dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07
+logsumexp_width32 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 9.5367431640625e-07

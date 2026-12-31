@@ -1,0 +1,2 @@
+Worker pid=258200 process_group=258200
+gemm_bias_softplus status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

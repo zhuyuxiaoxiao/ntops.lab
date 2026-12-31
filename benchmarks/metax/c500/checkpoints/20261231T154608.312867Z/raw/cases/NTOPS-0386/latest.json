@@ -1,0 +1,203 @@
+{
+  "case_id": "NTOPS-0386",
+  "operator": "upsample_nearest3d",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(1, 4, 16, 32, 48)",
+  "dtypes": "float16",
+  "parameters": "连续；参考参数 mode='nearest'",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/upsample_nearest3d.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/upsample_nearest3d.py",
+  "spec_module": "ntops_lab.testing.specs.layout.upsample_nearest3d",
+  "kernel_file": "src/ntops_lab/kernels/layout/upsample_nearest3d.py",
+  "source_row": 392,
+  "source_cells": {
+    "B": "NTOPS-0386",
+    "C": "layout",
+    "D": "upsample_nearest3d",
+    "E": "六平台",
+    "F": "(1, 4, 16, 32, 48)",
+    "G": "float16",
+    "H": "连续；参考参数 mode='nearest'",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/upsample_nearest3d.py"
+  },
+  "expected_input_shapes": [
+    [
+      1,
+      4,
+      16,
+      32,
+      48
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 196608,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T09:29:59.582996+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1,
+              4,
+              16,
+              32,
+              48
+            ],
+            "dtype": "float16",
+            "stride": [
+              98304,
+              24576,
+              1536,
+              48,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 196608,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1,
+              4,
+              16,
+              32,
+              48
+            ]
+          ],
+          "actual": [
+            [
+              1,
+              4,
+              16,
+              32,
+              48
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16"
+          ],
+          "actual": [
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.mode",
+          "expected": "nearest",
+          "actual": "nearest",
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1,
+          4,
+          32,
+          64,
+          96
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1,
+          4,
+          32,
+          64,
+          96
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1,
+          4,
+          32,
+          64,
+          144
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1,
+          4,
+          32,
+          64,
+          144
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 212249,
+  "process_group": 212249,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/layout/upsample_nearest3d.py",
+  "spec_sha256": "e1d402d1c1b1151ec578eb8f87d231698b69a378d89c10f21f29fffa612b1681",
+  "check_parameters": {
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 10420224,
+  "peak_reserved_bytes": 25165824,
+  "host_peak_rss_bytes": 9496440832,
+  "wall_seconds": 34.773584517650306,
+  "finished_at": "2026-12-31T09:30:34.356650+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0386/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 44.57011987734586,
+  "timeout_seconds": 300
+}

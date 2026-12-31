@@ -1,0 +1,3 @@
+Worker pid=28730 process_group=28730
+add_layer_norm_softsign hidden= 32 status= implemented_ninetoothed passed= True max_abs_error= 1.4901161193847656e-07
+add_layer_norm_softsign hidden= 64 status= implemented_ninetoothed passed= True max_abs_error= 1.9371509552001953e-07

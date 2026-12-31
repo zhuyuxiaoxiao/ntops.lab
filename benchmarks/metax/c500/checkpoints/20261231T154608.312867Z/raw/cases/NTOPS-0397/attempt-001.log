@@ -1,0 +1,2 @@
+Worker pid=220375 process_group=220375
+addmm_logsigmoid status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

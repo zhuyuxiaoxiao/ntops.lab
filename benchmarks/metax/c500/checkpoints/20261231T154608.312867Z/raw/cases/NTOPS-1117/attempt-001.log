@@ -1,0 +1,3 @@
+Worker pid=138473 process_group=138473
+triplet_margin_with_distance_loss dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+triplet_margin_with_distance_loss dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 0.0

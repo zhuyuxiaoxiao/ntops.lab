@@ -1,0 +1,3 @@
+Worker pid=99558 process_group=99558
+amin_width32 dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+amin_width32 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 0.0

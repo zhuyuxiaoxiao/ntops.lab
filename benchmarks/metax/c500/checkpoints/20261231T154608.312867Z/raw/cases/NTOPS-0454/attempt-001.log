@@ -1,0 +1,2 @@
+Worker pid=261091 process_group=261091
+gemm_bias_tanhshrink status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

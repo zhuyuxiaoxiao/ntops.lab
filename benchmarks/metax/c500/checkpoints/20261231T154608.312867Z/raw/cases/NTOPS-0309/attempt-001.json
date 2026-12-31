@@ -1,0 +1,239 @@
+{
+  "case_id": "NTOPS-0309",
+  "operator": "conv_depthwise2d",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "#1 (1, 4, 8, 8)；#2 (4, 1, 3, 3)；#3 (4,)",
+  "dtypes": "float16",
+  "parameters": "连续；参考参数 padding=1",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/conv_depthwise2d.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/conv_depthwise2d.py",
+  "spec_module": "ntops_lab.testing.specs.layout.conv_depthwise2d",
+  "kernel_file": "src/ntops_lab/kernels/layout/conv_depthwise2d.py",
+  "source_row": 315,
+  "source_cells": {
+    "B": "NTOPS-0309",
+    "C": "layout",
+    "D": "conv_depthwise2d",
+    "E": "六平台",
+    "F": "#1 (1, 4, 8, 8)；#2 (4, 1, 3, 3)；#3 (4,)",
+    "G": "float16",
+    "H": "连续；参考参数 padding=1",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/conv_depthwise2d.py"
+  },
+  "expected_input_shapes": [
+    [
+      1,
+      4,
+      8,
+      8
+    ],
+    [
+      4,
+      1,
+      3,
+      3
+    ],
+    [
+      4
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 592,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T08:48:04.866115+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1,
+              4,
+              8,
+              8
+            ],
+            "dtype": "float16",
+            "stride": [
+              256,
+              64,
+              8,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 512,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              4,
+              1,
+              3,
+              3
+            ],
+            "dtype": "float16",
+            "stride": [
+              9,
+              9,
+              3,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 72,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              4
+            ],
+            "dtype": "float16",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 8,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1,
+              4,
+              8,
+              8
+            ],
+            [
+              4,
+              1,
+              3,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "actual": [
+            [
+              1,
+              4,
+              8,
+              8
+            ],
+            [
+              4,
+              1,
+              3,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.padding",
+          "expected": 1,
+          "actual": 1,
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1,
+          4,
+          8,
+          8
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1,
+          4,
+          8,
+          8
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 172045,
+  "process_group": 172045,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/layout/conv_depthwise2d.py",
+  "spec_sha256": "525162c21c1e8050d4bc7b25213b8cf5f7e399f874dfd5744d873c4bbcb8e0c3",
+  "check_parameters": {
+    "atol": 0.1,
+    "rtol": 0.1
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 7168,
+  "peak_reserved_bytes": 2097152,
+  "host_peak_rss_bytes": 9426522112,
+  "wall_seconds": 21.943127979524434,
+  "finished_at": "2026-12-31T08:48:26.809301+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0309/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 32.31783295515925,
+  "timeout_seconds": 300
+}

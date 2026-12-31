@@ -1,0 +1,2 @@
+Worker pid=162213 process_group=162213
+adaptive_avg_pool3d status= implemented_ninetoothed passed= True max_abs_error= 4.470348358154297e-08

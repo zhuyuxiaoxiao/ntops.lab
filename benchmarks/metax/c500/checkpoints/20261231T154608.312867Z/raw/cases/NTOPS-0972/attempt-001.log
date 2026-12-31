@@ -1,0 +1,3 @@
+Worker pid=104368 process_group=104368
+l1_l2_ratio_width16 dim= 16 status= implemented_ninetoothed passed= True max_abs_error= 9.5367431640625e-07
+l1_l2_ratio_width16 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 1.9073486328125e-06

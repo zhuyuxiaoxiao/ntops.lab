@@ -1,0 +1,2 @@
+Worker pid=221101 process_group=221101
+addmm_neg status= implemented_ninetoothed passed= True max_abs_error= 0.00390625

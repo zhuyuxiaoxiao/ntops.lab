@@ -1,0 +1,156 @@
+{
+  "case_id": "NTOPS-1075",
+  "operator": "scaled_softmax",
+  "category": "reduction",
+  "platform": "六平台",
+  "input_shapes": "(32768, 32)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 dim=1",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/reduction/scaled_softmax.py",
+  "spec_file": "src/ntops_lab/testing/specs/reduction/scaled_softmax.py",
+  "spec_module": "ntops_lab.testing.specs.reduction.scaled_softmax",
+  "kernel_file": "src/ntops_lab/kernels/reduction/scaled_softmax.py",
+  "source_row": 1081,
+  "source_cells": {
+    "B": "NTOPS-1075",
+    "C": "reduction",
+    "D": "scaled_softmax",
+    "E": "六平台",
+    "F": "(32768, 32)",
+    "G": "float32",
+    "H": "连续；参考参数 dim=1",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/reduction/scaled_softmax.py"
+  },
+  "expected_input_shapes": [
+    [
+      32768,
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 4194304,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T15:13:38.271985+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              32768,
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              32768,
+              32
+            ]
+          ],
+          "actual": [
+            [
+              32768,
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.dim",
+          "expected": 1,
+          "actual": 1,
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          32768,
+          32
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          32768,
+          32
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 128661,
+  "process_group": 128661,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/reduction/scaled_softmax.py",
+  "spec_sha256": "978a87145abd5d5ae90e42339c098a392dab7d679c88868d00da0ee3bcc8edb9",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 29360128,
+  "peak_reserved_bytes": 46137344,
+  "host_peak_rss_bytes": 9387679744,
+  "wall_seconds": 16.840473626740277,
+  "finished_at": "2026-12-31T15:13:55.112517+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-1075/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 26.416803017258644,
+  "timeout_seconds": 300
+}

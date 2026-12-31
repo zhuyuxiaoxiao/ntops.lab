@@ -1,0 +1,2 @@
+Worker pid=50304 process_group=50304
+fused_addmm_bias_silu status= implemented_ninetoothed passed= True max_abs_error= 0.00390625

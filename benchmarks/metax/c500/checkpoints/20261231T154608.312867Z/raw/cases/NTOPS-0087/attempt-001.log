@@ -1,0 +1,2 @@
+Worker pid=52478 process_group=52478
+fused_addmm_bias_softsign status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

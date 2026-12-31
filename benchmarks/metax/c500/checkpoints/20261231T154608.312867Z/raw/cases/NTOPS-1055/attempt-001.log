@@ -1,0 +1,3 @@
+Worker pid=124055 process_group=124055
+nll_loss classes= 4 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+nll_loss classes= 7 status= implemented_ninetoothed passed= True max_abs_error= 0.0

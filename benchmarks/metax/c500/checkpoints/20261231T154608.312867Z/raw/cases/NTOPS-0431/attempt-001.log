@@ -1,0 +1,2 @@
+Worker pid=244854 process_group=244854
+chain_matmul status= implemented_torch_top_batch1 passed= True max_abs_error= 0.125

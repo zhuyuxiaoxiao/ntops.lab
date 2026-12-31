@@ -1,0 +1,142 @@
+{
+  "case_id": "NTOPS-0339",
+  "operator": "pad1d_left",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(64,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/pad1d_left.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/pad1d_left.py",
+  "spec_module": "ntops_lab.testing.specs.layout.pad1d_left",
+  "kernel_file": "src/ntops_lab/kernels/layout/pad1d_left.py",
+  "source_row": 345,
+  "source_cells": {
+    "B": "NTOPS-0339",
+    "C": "layout",
+    "D": "pad1d_left",
+    "E": "六平台",
+    "F": "(64,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/pad1d_left.py"
+  },
+  "expected_input_shapes": [
+    [
+      64
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 256,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T09:07:18.247741+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 256,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              64
+            ]
+          ],
+          "actual": [
+            [
+              64
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          68
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          68
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 186337,
+  "process_group": 186337,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/layout/pad1d_left.py",
+  "spec_sha256": "ae7d53a205cd24b0168d9f7a1f4869dc7b1931ce791ff274e82b31a4d0f13452",
+  "check_parameters": {
+    "atol": 0.0,
+    "rtol": 0.0
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 2560,
+  "peak_reserved_bytes": 4194304,
+  "host_peak_rss_bytes": 9388113920,
+  "wall_seconds": 17.463861777447164,
+  "finished_at": "2026-12-31T09:07:35.711669+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0339/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 27.116917919367552,
+  "timeout_seconds": 300
+}

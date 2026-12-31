@@ -1,0 +1,2 @@
+Worker pid=226144 process_group=226144
+addmm_tanh status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

@@ -1,0 +1,207 @@
+{
+  "case_id": "NTOPS-0375",
+  "operator": "unfold",
+  "category": "layout",
+  "platform": "六平台",
+  "input_shapes": "(8, 3, 32, 32)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 kernel_size=(3, 3)，dilation=1，padding=(1, 1)，stride=(1, 1)",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/unfold.py",
+  "spec_file": "src/ntops_lab/testing/specs/layout/unfold.py",
+  "spec_module": "ntops_lab.testing.specs.layout.unfold",
+  "kernel_file": "src/ntops_lab/kernels/layout/unfold.py",
+  "source_row": 381,
+  "source_cells": {
+    "B": "NTOPS-0375",
+    "C": "layout",
+    "D": "unfold",
+    "E": "六平台",
+    "F": "(8, 3, 32, 32)",
+    "G": "float32",
+    "H": "连续；参考参数 kernel_size=(3, 3)，dilation=1，padding=(1, 1)，stride=(1, 1)",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/layout/unfold.py"
+  },
+  "expected_input_shapes": [
+    [
+      8,
+      3,
+      32,
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 98304,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T09:24:28.218841+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              8,
+              3,
+              32,
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              3072,
+              1024,
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 98304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              8,
+              3,
+              32,
+              32
+            ]
+          ],
+          "actual": [
+            [
+              8,
+              3,
+              32,
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32"
+          ],
+          "actual": [
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.kernel_size",
+          "expected": [
+            3,
+            3
+          ],
+          "actual": [
+            3,
+            3
+          ],
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        },
+        {
+          "field": "reference.dilation",
+          "expected": 1,
+          "actual": 1,
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        },
+        {
+          "field": "reference.padding",
+          "expected": [
+            1,
+            1
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        },
+        {
+          "field": "reference.stride",
+          "expected": [
+            1,
+            1
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          8,
+          27,
+          1024
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          8,
+          27,
+          1024
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 206833,
+  "process_group": 206833,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/layout/unfold.py",
+  "spec_sha256": "143ea54509ba15cbdb7ed6a200847a44a916a3a23eff48d595d70bdbe8da8e34",
+  "check_parameters": {
+    "atol": 1e-06,
+    "rtol": 1e-06
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 5406720,
+  "peak_reserved_bytes": 8388608,
+  "host_peak_rss_bytes": 9434193920,
+  "wall_seconds": 23.156656426377594,
+  "finished_at": "2026-12-31T09:24:51.375559+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0375/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 32.86800972931087,
+  "timeout_seconds": 300
+}

@@ -1,0 +1,2 @@
+Worker pid=2224 process_group=2224
+logsigmoid status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

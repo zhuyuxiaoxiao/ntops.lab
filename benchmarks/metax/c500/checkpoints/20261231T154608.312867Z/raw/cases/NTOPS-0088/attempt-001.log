@@ -1,0 +1,2 @@
+Worker pid=53196 process_group=53196
+fused_addmm_bias_square status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

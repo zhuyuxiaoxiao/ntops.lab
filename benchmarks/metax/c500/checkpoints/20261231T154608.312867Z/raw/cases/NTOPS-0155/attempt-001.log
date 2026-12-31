@@ -1,0 +1,2 @@
+Worker pid=95123 process_group=95123
+gate_relu6_add_mul status= implemented_ninetoothed passed= True max_abs_error= 0.0

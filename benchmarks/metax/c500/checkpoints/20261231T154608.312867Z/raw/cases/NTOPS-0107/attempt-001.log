@@ -1,0 +1,2 @@
+Worker pid=66906 process_group=66906
+fused_gemm_bias_softplus status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

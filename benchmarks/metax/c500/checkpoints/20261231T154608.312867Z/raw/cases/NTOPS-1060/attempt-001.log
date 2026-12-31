@@ -1,0 +1,3 @@
+Worker pid=125246 process_group=125246
+normalize_l2_width8 dim= 8 status= implemented_ninetoothed passed= True max_abs_error= 1.1920928955078125e-07
+normalize_l2_width8 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 8.940696716308594e-08

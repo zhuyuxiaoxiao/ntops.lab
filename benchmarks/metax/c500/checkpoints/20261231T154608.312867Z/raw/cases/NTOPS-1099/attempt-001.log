@@ -1,0 +1,3 @@
+Worker pid=134352 process_group=134352
+sum_exp_width8 dim= 8 status= implemented_ninetoothed passed= True max_abs_error= 1.9073486328125e-06
+sum_exp_width8 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 1.52587890625e-05

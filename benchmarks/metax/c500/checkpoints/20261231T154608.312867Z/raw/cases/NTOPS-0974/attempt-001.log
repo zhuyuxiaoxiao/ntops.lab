@@ -1,0 +1,3 @@
+Worker pid=104831 process_group=104831
+l1_l2_ratio_width64 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 1.9073486328125e-06
+l1_l2_ratio_width64 dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 9.5367431640625e-07

@@ -1,0 +1,3 @@
+Worker pid=130732 process_group=130732
+softmax_width8 dim= 8 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+softmax_width8 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 0.0

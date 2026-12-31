@@ -1,0 +1,239 @@
+{
+  "case_id": "NTOPS-0286",
+  "operator": "rotary_embedding",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (65536,)；#2 (65536,)；#3 (65536,)；#4 (65536,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/rotary_embedding.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/rotary_embedding.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.rotary_embedding",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/rotary_embedding.py",
+  "source_row": 292,
+  "source_cells": {
+    "B": "NTOPS-0286",
+    "C": "fused/general",
+    "D": "rotary_embedding",
+    "E": "六平台",
+    "F": "#1 (65536,)；#2 (65536,)；#3 (65536,)；#4 (65536,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/rotary_embedding.py"
+  },
+  "expected_input_shapes": [
+    [
+      65536
+    ],
+    [
+      65536
+    ],
+    [
+      65536
+    ],
+    [
+      65536
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32",
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 1048576,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T08:33:38.952828+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              65536
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              65536
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              65536
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              65536
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              65536
+            ],
+            [
+              65536
+            ],
+            [
+              65536
+            ],
+            [
+              65536
+            ]
+          ],
+          "actual": [
+            [
+              65536
+            ],
+            [
+              65536
+            ],
+            [
+              65536
+            ],
+            [
+              65536
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": [
+        {
+          "shape": [
+            65536
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            65536
+          ],
+          "dtype": "torch.float32"
+        }
+      ]
+    },
+    {
+      "kind": "expected",
+      "signature": [
+        {
+          "shape": [
+            65536
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            65536
+          ],
+          "dtype": "torch.float32"
+        }
+      ]
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 155108,
+  "process_group": 155108,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/fused/general/rotary_embedding.py",
+  "spec_sha256": "c8164345e0d5cc44f9c766f3623f2fb7168d5b95c8a590cf1a46bd583ed95e98",
+  "check_parameters": {
+    "atol": 1e-06,
+    "rtol": 1e-06
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 3145728,
+  "peak_reserved_bytes": 4194304,
+  "host_peak_rss_bytes": 9385480192,
+  "wall_seconds": 16.78729456011206,
+  "finished_at": "2026-12-31T08:33:55.740181+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0286/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 26.265989570878446,
+  "timeout_seconds": 300
+}

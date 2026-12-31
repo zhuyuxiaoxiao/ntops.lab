@@ -1,0 +1,2 @@
+Worker pid=111506 process_group=111506
+gelu_and_mul status= implemented_ninetoothed passed= True max_abs_error= 1.9073486328125e-06

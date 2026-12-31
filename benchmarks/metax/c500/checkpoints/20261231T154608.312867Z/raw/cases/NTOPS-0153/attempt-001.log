@@ -1,0 +1,2 @@
+Worker pid=93996 process_group=93996
+gate_relu_mul status= implemented_ninetoothed passed= True max_abs_error= 0.0

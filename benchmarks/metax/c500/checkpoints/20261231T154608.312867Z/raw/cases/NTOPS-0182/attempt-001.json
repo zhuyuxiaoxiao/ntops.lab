@@ -1,0 +1,203 @@
+{
+  "case_id": "NTOPS-0182",
+  "operator": "gaussian_nll_loss",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (1048576,)；#2 (1048576,)；#3 (1048576,)",
+  "dtypes": "float32",
+  "parameters": "连续；参考参数 reduction='none'",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/gaussian_nll_loss.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/gaussian_nll_loss.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.gaussian_nll_loss",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/gaussian_nll_loss.py",
+  "source_row": 188,
+  "source_cells": {
+    "B": "NTOPS-0182",
+    "C": "fused/general",
+    "D": "gaussian_nll_loss",
+    "E": "六平台",
+    "F": "#1 (1048576,)；#2 (1048576,)；#3 (1048576,)",
+    "G": "float32",
+    "H": "连续；参考参数 reduction='none'",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/gaussian_nll_loss.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ],
+    [
+      1048576
+    ],
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 12582912,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T07:44:58.536887+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "reference.reduction",
+          "expected": "none",
+          "actual": "none",
+          "status": "matched",
+          "method": "run_pytorch_source_literal"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 110370,
+  "process_group": 110370,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/fused/general/gaussian_nll_loss.py",
+  "spec_sha256": "4136b6b5cca3a18adeeab3bf46606c799430cd835607b4d93dc67482b7a1f164",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 37748736,
+  "peak_reserved_bytes": 48234496,
+  "host_peak_rss_bytes": 9391058944,
+  "wall_seconds": 17.88323336467147,
+  "finished_at": "2026-12-31T07:45:16.420207+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0182/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 27.568738033995032,
+  "timeout_seconds": 300
+}

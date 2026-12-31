@@ -1,0 +1,14 @@
+{
+  "scope": "partial linked-spec correctness checkpoint; no latency measurements",
+  "planned": 1124,
+  "recorded": 1124,
+  "remaining": 0,
+  "status_counts": {
+    "correctness_failed": 2,
+    "passed": 1122
+  },
+  "numeric_check_passed": 1122,
+  "configuration_matched": 1122,
+  "partial": false,
+  "original_summary_matches_derived_counts": true
+}

@@ -1,0 +1,2 @@
+Worker pid=172862 process_group=172862
+conv_transpose3d status= implemented_ninetoothed passed= True max_abs_error= 0.00390625

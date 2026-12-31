@@ -1,0 +1,3 @@
+Worker pid=139678 process_group=139678
+variance_width64 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 8.940696716308594e-08
+variance_width64 dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 5.960464477539063e-08

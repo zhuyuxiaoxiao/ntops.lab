@@ -1,0 +1,3 @@
+Worker pid=108753 process_group=108753
+log_mean_exp_width8 dim= 8 status= implemented_ninetoothed passed= True max_abs_error= 2.980232238769531e-07
+log_mean_exp_width8 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

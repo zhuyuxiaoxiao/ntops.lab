@@ -1,0 +1,2 @@
+Worker pid=83244 process_group=83244
+gate_hardswish_add_mul status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

@@ -1,0 +1,2 @@
+Worker pid=260369 process_group=260369
+gemm_bias_tanh status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

@@ -1,0 +1,3 @@
+Worker pid=114752 process_group=114752
+mean dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 5.960464477539063e-08
+mean dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 5.960464477539063e-08

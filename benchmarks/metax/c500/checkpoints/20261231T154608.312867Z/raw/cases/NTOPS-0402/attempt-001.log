@@ -1,0 +1,2 @@
+Worker pid=223984 process_group=223984
+addmm_silu status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

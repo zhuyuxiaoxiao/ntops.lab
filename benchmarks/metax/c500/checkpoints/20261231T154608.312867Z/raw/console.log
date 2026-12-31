@@ -1,0 +1,2475 @@
+Plan verified: 1124 cases; selected 1124. Both baseline worktrees clean.
+GPU: MetaX C500; PyTorch 2.10.0+metax3.8.4.1; Triton 3.6.0
+[1/1124] NTOPS-0001 affine_grid
+  NTOPS-0001 still running (30s)
+  correctness_failed | recorded 1/1124
+[2/1124] NTOPS-0002 eye
+  passed | recorded 2/1124
+[3/1124] NTOPS-0003 eye_m
+  passed | recorded 3/1124
+[4/1124] NTOPS-0004 full
+  passed | recorded 4/1124
+[5/1124] NTOPS-0005 full_like
+  passed | recorded 5/1124
+[6/1124] NTOPS-0006 new_full
+  passed | recorded 6/1124
+[7/1124] NTOPS-0007 one_hot
+  passed | recorded 7/1124
+[8/1124] NTOPS-0008 ones
+  passed | recorded 8/1124
+[9/1124] NTOPS-0009 ones_like
+  passed | recorded 9/1124
+[10/1124] NTOPS-0010 zeros
+  passed | recorded 10/1124
+[11/1124] NTOPS-0011 zeros_like
+  passed | recorded 11/1124
+[12/1124] NTOPS-0012 cumsum
+  passed | recorded 12/1124
+[13/1124] NTOPS-0013 add_layer_norm_abs
+  passed | recorded 13/1124
+[14/1124] NTOPS-0014 add_layer_norm_clamp
+  passed | recorded 14/1124
+[15/1124] NTOPS-0015 add_layer_norm_cube
+  passed | recorded 15/1124
+[16/1124] NTOPS-0016 add_layer_norm_elu
+  passed | recorded 16/1124
+[17/1124] NTOPS-0017 add_layer_norm_gelu
+  passed | recorded 17/1124
+[18/1124] NTOPS-0018 add_layer_norm_hardshrink
+  passed | recorded 18/1124
+[19/1124] NTOPS-0019 add_layer_norm_hardsigmoid
+  passed | recorded 19/1124
+[20/1124] NTOPS-0020 add_layer_norm_hardswish
+  passed | recorded 20/1124
+[21/1124] NTOPS-0021 add_layer_norm_hardtanh
+  passed | recorded 21/1124
+[22/1124] NTOPS-0022 add_layer_norm_leaky_relu
+  passed | recorded 22/1124
+[23/1124] NTOPS-0023 add_layer_norm_logsigmoid
+  passed | recorded 23/1124
+[24/1124] NTOPS-0024 add_layer_norm_neg
+  passed | recorded 24/1124
+[25/1124] NTOPS-0025 add_layer_norm_relu
+  passed | recorded 25/1124
+[26/1124] NTOPS-0026 add_layer_norm_relu6
+  passed | recorded 26/1124
+[27/1124] NTOPS-0027 add_layer_norm_sigmoid
+  passed | recorded 27/1124
+[28/1124] NTOPS-0028 add_layer_norm_silu
+  passed | recorded 28/1124
+[29/1124] NTOPS-0029 add_layer_norm_softplus
+  passed | recorded 29/1124
+[30/1124] NTOPS-0030 add_layer_norm_softshrink
+  passed | recorded 30/1124
+[31/1124] NTOPS-0031 add_layer_norm_softsign
+  passed | recorded 31/1124
+[32/1124] NTOPS-0032 add_layer_norm_square
+  passed | recorded 32/1124
+[33/1124] NTOPS-0033 add_layer_norm_tanh
+  passed | recorded 33/1124
+[34/1124] NTOPS-0034 add_layer_norm_tanhshrink
+  passed | recorded 34/1124
+[35/1124] NTOPS-0035 add_rms_norm
+  passed | recorded 35/1124
+[36/1124] NTOPS-0036 add_rms_norm_abs
+  passed | recorded 36/1124
+[37/1124] NTOPS-0037 add_rms_norm_clamp
+  passed | recorded 37/1124
+[38/1124] NTOPS-0038 add_rms_norm_cube
+  passed | recorded 38/1124
+[39/1124] NTOPS-0039 add_rms_norm_elu
+  passed | recorded 39/1124
+[40/1124] NTOPS-0040 add_rms_norm_gelu
+  passed | recorded 40/1124
+[41/1124] NTOPS-0041 add_rms_norm_hardshrink
+  passed | recorded 41/1124
+[42/1124] NTOPS-0042 add_rms_norm_hardsigmoid
+  passed | recorded 42/1124
+[43/1124] NTOPS-0043 add_rms_norm_hardswish
+  passed | recorded 43/1124
+[44/1124] NTOPS-0044 add_rms_norm_hardtanh
+  passed | recorded 44/1124
+[45/1124] NTOPS-0045 add_rms_norm_leaky_relu
+  passed | recorded 45/1124
+[46/1124] NTOPS-0046 add_rms_norm_logsigmoid
+  passed | recorded 46/1124
+[47/1124] NTOPS-0047 add_rms_norm_neg
+  passed | recorded 47/1124
+[48/1124] NTOPS-0048 add_rms_norm_relu
+  passed | recorded 48/1124
+[49/1124] NTOPS-0049 add_rms_norm_relu6
+  passed | recorded 49/1124
+[50/1124] NTOPS-0050 add_rms_norm_sigmoid
+  passed | recorded 50/1124
+[51/1124] NTOPS-0051 add_rms_norm_silu
+  passed | recorded 51/1124
+[52/1124] NTOPS-0052 add_rms_norm_softplus
+  passed | recorded 52/1124
+[53/1124] NTOPS-0053 add_rms_norm_softshrink
+  passed | recorded 53/1124
+[54/1124] NTOPS-0054 add_rms_norm_softsign
+  passed | recorded 54/1124
+[55/1124] NTOPS-0055 add_rms_norm_square
+  passed | recorded 55/1124
+[56/1124] NTOPS-0056 add_rms_norm_tanh
+  passed | recorded 56/1124
+[57/1124] NTOPS-0057 add_rms_norm_tanhshrink
+  passed | recorded 57/1124
+[58/1124] NTOPS-0058 binary_cross_entropy
+  passed | recorded 58/1124
+[59/1124] NTOPS-0059 binary_cross_entropy_with_logits
+  passed | recorded 59/1124
+[60/1124] NTOPS-0060 flash_attention
+  NTOPS-0060 still running (30s)
+  passed | recorded 60/1124
+[61/1124] NTOPS-0061 flash_attention_causal
+  NTOPS-0061 still running (30s)
+  passed | recorded 61/1124
+[62/1124] NTOPS-0062 flash_attention_kvpacked
+  NTOPS-0062 still running (30s)
+  passed | recorded 62/1124
+[63/1124] NTOPS-0063 flash_attention_kvpacked_causal
+  NTOPS-0063 still running (30s)
+  passed | recorded 63/1124
+[64/1124] NTOPS-0064 flash_attention_qkvpacked
+  NTOPS-0064 still running (30s)
+  passed | recorded 64/1124
+[65/1124] NTOPS-0065 flash_attention_qkvpacked_causal
+  NTOPS-0065 still running (30s)
+  passed | recorded 65/1124
+[66/1124] NTOPS-0066 flash_attention_scaled
+  NTOPS-0066 still running (30s)
+  passed | recorded 66/1124
+[67/1124] NTOPS-0067 flash_attention_scaled_causal
+  NTOPS-0067 still running (30s)
+  passed | recorded 67/1124
+[68/1124] NTOPS-0068 fused_add_rms_norm
+  passed | recorded 68/1124
+[69/1124] NTOPS-0069 fused_addmm_bias_abs
+  NTOPS-0069 still running (30s)
+  passed | recorded 69/1124
+[70/1124] NTOPS-0070 fused_addmm_bias_clamp
+  NTOPS-0070 still running (30s)
+  passed | recorded 70/1124
+[71/1124] NTOPS-0071 fused_addmm_bias_cube
+  NTOPS-0071 still running (30s)
+  passed | recorded 71/1124
+[72/1124] NTOPS-0072 fused_addmm_bias_elu
+  NTOPS-0072 still running (30s)
+  passed | recorded 72/1124
+[73/1124] NTOPS-0073 fused_addmm_bias_gelu
+  NTOPS-0073 still running (30s)
+  passed | recorded 73/1124
+[74/1124] NTOPS-0074 fused_addmm_bias_hardshrink
+  NTOPS-0074 still running (30s)
+  passed | recorded 74/1124
+[75/1124] NTOPS-0075 fused_addmm_bias_hardsigmoid
+  NTOPS-0075 still running (30s)
+  passed | recorded 75/1124
+[76/1124] NTOPS-0076 fused_addmm_bias_hardswish
+  NTOPS-0076 still running (30s)
+  passed | recorded 76/1124
+[77/1124] NTOPS-0077 fused_addmm_bias_hardtanh
+  NTOPS-0077 still running (30s)
+  passed | recorded 77/1124
+[78/1124] NTOPS-0078 fused_addmm_bias_leaky_relu
+  NTOPS-0078 still running (30s)
+  passed | recorded 78/1124
+[79/1124] NTOPS-0079 fused_addmm_bias_logsigmoid
+  NTOPS-0079 still running (30s)
+  passed | recorded 79/1124
+[80/1124] NTOPS-0080 fused_addmm_bias_neg
+  NTOPS-0080 still running (30s)
+  passed | recorded 80/1124
+[81/1124] NTOPS-0081 fused_addmm_bias_relu
+  NTOPS-0081 still running (30s)
+  passed | recorded 81/1124
+[82/1124] NTOPS-0082 fused_addmm_bias_relu6
+  NTOPS-0082 still running (30s)
+  passed | recorded 82/1124
+[83/1124] NTOPS-0083 fused_addmm_bias_sigmoid
+  NTOPS-0083 still running (30s)
+  passed | recorded 83/1124
+[84/1124] NTOPS-0084 fused_addmm_bias_silu
+  NTOPS-0084 still running (30s)
+  passed | recorded 84/1124
+[85/1124] NTOPS-0085 fused_addmm_bias_softplus
+  NTOPS-0085 still running (30s)
+  passed | recorded 85/1124
+[86/1124] NTOPS-0086 fused_addmm_bias_softshrink
+  NTOPS-0086 still running (30s)
+  passed | recorded 86/1124
+[87/1124] NTOPS-0087 fused_addmm_bias_softsign
+  NTOPS-0087 still running (30s)
+  passed | recorded 87/1124
+[88/1124] NTOPS-0088 fused_addmm_bias_square
+  NTOPS-0088 still running (30s)
+  passed | recorded 88/1124
+[89/1124] NTOPS-0089 fused_addmm_bias_tanh
+  NTOPS-0089 still running (30s)
+  passed | recorded 89/1124
+[90/1124] NTOPS-0090 fused_addmm_bias_tanhshrink
+  NTOPS-0090 still running (30s)
+  passed | recorded 90/1124
+[91/1124] NTOPS-0091 fused_gemm_bias_abs
+  NTOPS-0091 still running (30s)
+  passed | recorded 91/1124
+[92/1124] NTOPS-0092 fused_gemm_bias_clamp
+  NTOPS-0092 still running (30s)
+  passed | recorded 92/1124
+[93/1124] NTOPS-0093 fused_gemm_bias_cube
+  NTOPS-0093 still running (30s)
+  passed | recorded 93/1124
+[94/1124] NTOPS-0094 fused_gemm_bias_elu
+  NTOPS-0094 still running (30s)
+  passed | recorded 94/1124
+[95/1124] NTOPS-0095 fused_gemm_bias_gelu
+  NTOPS-0095 still running (30s)
+  passed | recorded 95/1124
+[96/1124] NTOPS-0096 fused_gemm_bias_hardshrink
+  NTOPS-0096 still running (30s)
+  passed | recorded 96/1124
+[97/1124] NTOPS-0097 fused_gemm_bias_hardsigmoid
+  NTOPS-0097 still running (30s)
+  passed | recorded 97/1124
+[98/1124] NTOPS-0098 fused_gemm_bias_hardswish
+  NTOPS-0098 still running (30s)
+  passed | recorded 98/1124
+[99/1124] NTOPS-0099 fused_gemm_bias_hardtanh
+  NTOPS-0099 still running (30s)
+  passed | recorded 99/1124
+[100/1124] NTOPS-0100 fused_gemm_bias_leaky_relu
+  NTOPS-0100 still running (30s)
+  passed | recorded 100/1124
+[101/1124] NTOPS-0101 fused_gemm_bias_logsigmoid
+  NTOPS-0101 still running (30s)
+  passed | recorded 101/1124
+[102/1124] NTOPS-0102 fused_gemm_bias_neg
+  NTOPS-0102 still running (30s)
+  passed | recorded 102/1124
+[103/1124] NTOPS-0103 fused_gemm_bias_relu
+  NTOPS-0103 still running (30s)
+  passed | recorded 103/1124
+[104/1124] NTOPS-0104 fused_gemm_bias_relu6
+  NTOPS-0104 still running (30s)
+  passed | recorded 104/1124
+[105/1124] NTOPS-0105 fused_gemm_bias_sigmoid
+  NTOPS-0105 still running (30s)
+  passed | recorded 105/1124
+[106/1124] NTOPS-0106 fused_gemm_bias_silu
+  NTOPS-0106 still running (30s)
+  passed | recorded 106/1124
+[107/1124] NTOPS-0107 fused_gemm_bias_softplus
+  NTOPS-0107 still running (30s)
+  passed | recorded 107/1124
+[108/1124] NTOPS-0108 fused_gemm_bias_softshrink
+  NTOPS-0108 still running (30s)
+  passed | recorded 108/1124
+[109/1124] NTOPS-0109 fused_gemm_bias_softsign
+  NTOPS-0109 still running (30s)
+  passed | recorded 109/1124
+[110/1124] NTOPS-0110 fused_gemm_bias_square
+  NTOPS-0110 still running (30s)
+  passed | recorded 110/1124
+[111/1124] NTOPS-0111 fused_gemm_bias_tanh
+  NTOPS-0111 still running (30s)
+  passed | recorded 111/1124
+[112/1124] NTOPS-0112 fused_gemm_bias_tanhshrink
+  NTOPS-0112 still running (30s)
+  passed | recorded 112/1124
+[113/1124] NTOPS-0113 gate_abs_add_mul
+  passed | recorded 113/1124
+[114/1124] NTOPS-0114 gate_abs_mul
+  passed | recorded 114/1124
+[115/1124] NTOPS-0115 gate_abs_mul_add
+  passed | recorded 115/1124
+[116/1124] NTOPS-0116 gate_clamp_add_mul
+  passed | recorded 116/1124
+[117/1124] NTOPS-0117 gate_clamp_mul
+  passed | recorded 117/1124
+[118/1124] NTOPS-0118 gate_clamp_mul_add
+  passed | recorded 118/1124
+[119/1124] NTOPS-0119 gate_cube_add_mul
+  passed | recorded 119/1124
+[120/1124] NTOPS-0120 gate_cube_mul
+  passed | recorded 120/1124
+[121/1124] NTOPS-0121 gate_cube_mul_add
+  passed | recorded 121/1124
+[122/1124] NTOPS-0122 gate_elu_add_mul
+  passed | recorded 122/1124
+[123/1124] NTOPS-0123 gate_elu_mul
+  passed | recorded 123/1124
+[124/1124] NTOPS-0124 gate_elu_mul_add
+  passed | recorded 124/1124
+[125/1124] NTOPS-0125 gate_gelu_add_mul
+  passed | recorded 125/1124
+[126/1124] NTOPS-0126 gate_gelu_mul
+  passed | recorded 126/1124
+[127/1124] NTOPS-0127 gate_gelu_mul_add
+  passed | recorded 127/1124
+[128/1124] NTOPS-0128 gate_hardshrink_add_mul
+  passed | recorded 128/1124
+[129/1124] NTOPS-0129 gate_hardshrink_mul
+  passed | recorded 129/1124
+[130/1124] NTOPS-0130 gate_hardshrink_mul_add
+  passed | recorded 130/1124
+[131/1124] NTOPS-0131 gate_hardsigmoid_add_mul
+  passed | recorded 131/1124
+[132/1124] NTOPS-0132 gate_hardsigmoid_mul
+  passed | recorded 132/1124
+[133/1124] NTOPS-0133 gate_hardsigmoid_mul_add
+  passed | recorded 133/1124
+[134/1124] NTOPS-0134 gate_hardswish_add_mul
+  passed | recorded 134/1124
+[135/1124] NTOPS-0135 gate_hardswish_mul
+  passed | recorded 135/1124
+[136/1124] NTOPS-0136 gate_hardswish_mul_add
+  passed | recorded 136/1124
+[137/1124] NTOPS-0137 gate_hardtanh_add_mul
+  passed | recorded 137/1124
+[138/1124] NTOPS-0138 gate_hardtanh_mul
+  passed | recorded 138/1124
+[139/1124] NTOPS-0139 gate_hardtanh_mul_add
+  passed | recorded 139/1124
+[140/1124] NTOPS-0140 gate_leaky_relu_add_mul
+  passed | recorded 140/1124
+[141/1124] NTOPS-0141 gate_leaky_relu_mul
+  passed | recorded 141/1124
+[142/1124] NTOPS-0142 gate_leaky_relu_mul_add
+  passed | recorded 142/1124
+[143/1124] NTOPS-0143 gate_logsigmoid_add_mul
+  passed | recorded 143/1124
+[144/1124] NTOPS-0144 gate_logsigmoid_mul
+  passed | recorded 144/1124
+[145/1124] NTOPS-0145 gate_logsigmoid_mul_add
+  passed | recorded 145/1124
+[146/1124] NTOPS-0146 gate_mish_add_mul
+  passed | recorded 146/1124
+[147/1124] NTOPS-0147 gate_mish_mul
+  passed | recorded 147/1124
+[148/1124] NTOPS-0148 gate_mish_mul_add
+  passed | recorded 148/1124
+[149/1124] NTOPS-0149 gate_neg_add_mul
+  passed | recorded 149/1124
+[150/1124] NTOPS-0150 gate_neg_mul
+  passed | recorded 150/1124
+[151/1124] NTOPS-0151 gate_neg_mul_add
+  passed | recorded 151/1124
+[152/1124] NTOPS-0152 gate_relu_add_mul
+  passed | recorded 152/1124
+[153/1124] NTOPS-0153 gate_relu_mul
+  passed | recorded 153/1124
+[154/1124] NTOPS-0154 gate_relu_mul_add
+  passed | recorded 154/1124
+[155/1124] NTOPS-0155 gate_relu6_add_mul
+  passed | recorded 155/1124
+[156/1124] NTOPS-0156 gate_relu6_mul
+  passed | recorded 156/1124
+[157/1124] NTOPS-0157 gate_relu6_mul_add
+  passed | recorded 157/1124
+[158/1124] NTOPS-0158 gate_sigmoid_add_mul
+  passed | recorded 158/1124
+[159/1124] NTOPS-0159 gate_sigmoid_mul
+  passed | recorded 159/1124
+[160/1124] NTOPS-0160 gate_sigmoid_mul_add
+  passed | recorded 160/1124
+[161/1124] NTOPS-0161 gate_silu_add_mul
+  passed | recorded 161/1124
+[162/1124] NTOPS-0162 gate_silu_mul
+  passed | recorded 162/1124
+[163/1124] NTOPS-0163 gate_silu_mul_add
+  passed | recorded 163/1124
+[164/1124] NTOPS-0164 gate_softplus_add_mul
+  passed | recorded 164/1124
+[165/1124] NTOPS-0165 gate_softplus_mul
+  passed | recorded 165/1124
+[166/1124] NTOPS-0166 gate_softplus_mul_add
+  passed | recorded 166/1124
+[167/1124] NTOPS-0167 gate_softshrink_add_mul
+  passed | recorded 167/1124
+[168/1124] NTOPS-0168 gate_softshrink_mul
+  passed | recorded 168/1124
+[169/1124] NTOPS-0169 gate_softshrink_mul_add
+  passed | recorded 169/1124
+[170/1124] NTOPS-0170 gate_softsign_add_mul
+  passed | recorded 170/1124
+[171/1124] NTOPS-0171 gate_softsign_mul
+  passed | recorded 171/1124
+[172/1124] NTOPS-0172 gate_softsign_mul_add
+  passed | recorded 172/1124
+[173/1124] NTOPS-0173 gate_square_add_mul
+  passed | recorded 173/1124
+[174/1124] NTOPS-0174 gate_square_mul
+  passed | recorded 174/1124
+[175/1124] NTOPS-0175 gate_square_mul_add
+  passed | recorded 175/1124
+[176/1124] NTOPS-0176 gate_tanh_add_mul
+  passed | recorded 176/1124
+[177/1124] NTOPS-0177 gate_tanh_mul
+  passed | recorded 177/1124
+[178/1124] NTOPS-0178 gate_tanh_mul_add
+  passed | recorded 178/1124
+[179/1124] NTOPS-0179 gate_tanhshrink_add_mul
+  passed | recorded 179/1124
+[180/1124] NTOPS-0180 gate_tanhshrink_mul
+  passed | recorded 180/1124
+[181/1124] NTOPS-0181 gate_tanhshrink_mul_add
+  passed | recorded 181/1124
+[182/1124] NTOPS-0182 gaussian_nll_loss
+  passed | recorded 182/1124
+[183/1124] NTOPS-0183 geglu
+  passed | recorded 183/1124
+[184/1124] NTOPS-0184 gelu_and_mul
+  passed | recorded 184/1124
+[185/1124] NTOPS-0185 glu
+  passed | recorded 185/1124
+[186/1124] NTOPS-0186 hinge_embedding_loss
+  passed | recorded 186/1124
+[187/1124] NTOPS-0187 huber_loss
+  passed | recorded 187/1124
+[188/1124] NTOPS-0188 kl_div
+  passed | recorded 188/1124
+[189/1124] NTOPS-0189 l1_loss
+  passed | recorded 189/1124
+[190/1124] NTOPS-0190 layer_norm_abs
+  passed | recorded 190/1124
+[191/1124] NTOPS-0191 layer_norm_clamp
+  passed | recorded 191/1124
+[192/1124] NTOPS-0192 layer_norm_cube
+  passed | recorded 192/1124
+[193/1124] NTOPS-0193 layer_norm_elu
+  passed | recorded 193/1124
+[194/1124] NTOPS-0194 layer_norm_gelu
+  passed | recorded 194/1124
+[195/1124] NTOPS-0195 layer_norm_hardshrink
+  passed | recorded 195/1124
+[196/1124] NTOPS-0196 layer_norm_hardsigmoid
+  passed | recorded 196/1124
+[197/1124] NTOPS-0197 layer_norm_hardswish
+  passed | recorded 197/1124
+[198/1124] NTOPS-0198 layer_norm_hardtanh
+  passed | recorded 198/1124
+[199/1124] NTOPS-0199 layer_norm_leaky_relu
+  passed | recorded 199/1124
+[200/1124] NTOPS-0200 layer_norm_logsigmoid
+  passed | recorded 200/1124
+[201/1124] NTOPS-0201 layer_norm_neg
+  passed | recorded 201/1124
+[202/1124] NTOPS-0202 layer_norm_relu
+  passed | recorded 202/1124
+[203/1124] NTOPS-0203 layer_norm_relu6
+  passed | recorded 203/1124
+[204/1124] NTOPS-0204 layer_norm_sigmoid
+  passed | recorded 204/1124
+[205/1124] NTOPS-0205 layer_norm_silu
+  passed | recorded 205/1124
+[206/1124] NTOPS-0206 layer_norm_softplus
+  passed | recorded 206/1124
+[207/1124] NTOPS-0207 layer_norm_softshrink
+  passed | recorded 207/1124
+[208/1124] NTOPS-0208 layer_norm_softsign
+  passed | recorded 208/1124
+[209/1124] NTOPS-0209 layer_norm_square
+  passed | recorded 209/1124
+[210/1124] NTOPS-0210 layer_norm_tanh
+  passed | recorded 210/1124
+[211/1124] NTOPS-0211 layer_norm_tanhshrink
+  passed | recorded 211/1124
+[212/1124] NTOPS-0212 margin_ranking_loss
+  passed | recorded 212/1124
+[213/1124] NTOPS-0213 mse_loss
+  passed | recorded 213/1124
+[214/1124] NTOPS-0214 multi_head_attention_forward
+  NTOPS-0214 still running (30s)
+  passed | recorded 214/1124
+[215/1124] NTOPS-0215 multilabel_soft_margin_loss
+  passed | recorded 215/1124
+[216/1124] NTOPS-0216 poisson_nll_loss
+  passed | recorded 216/1124
+[217/1124] NTOPS-0217 reglu
+  passed | recorded 217/1124
+[218/1124] NTOPS-0218 residual_abs
+  passed | recorded 218/1124
+[219/1124] NTOPS-0219 residual_bias_abs
+  passed | recorded 219/1124
+[220/1124] NTOPS-0220 residual_bias_clamp
+  passed | recorded 220/1124
+[221/1124] NTOPS-0221 residual_bias_cube
+  passed | recorded 221/1124
+[222/1124] NTOPS-0222 residual_bias_elu
+  passed | recorded 222/1124
+[223/1124] NTOPS-0223 residual_bias_gelu
+  passed | recorded 223/1124
+[224/1124] NTOPS-0224 residual_bias_hardshrink
+  passed | recorded 224/1124
+[225/1124] NTOPS-0225 residual_bias_hardsigmoid
+  passed | recorded 225/1124
+[226/1124] NTOPS-0226 residual_bias_hardswish
+  passed | recorded 226/1124
+[227/1124] NTOPS-0227 residual_bias_hardtanh
+  passed | recorded 227/1124
+[228/1124] NTOPS-0228 residual_bias_leaky_relu
+  passed | recorded 228/1124
+[229/1124] NTOPS-0229 residual_bias_logsigmoid
+  passed | recorded 229/1124
+[230/1124] NTOPS-0230 residual_bias_mish
+  passed | recorded 230/1124
+[231/1124] NTOPS-0231 residual_bias_neg
+  passed | recorded 231/1124
+[232/1124] NTOPS-0232 residual_bias_relu
+  passed | recorded 232/1124
+[233/1124] NTOPS-0233 residual_bias_relu6
+  passed | recorded 233/1124
+[234/1124] NTOPS-0234 residual_bias_sigmoid
+  passed | recorded 234/1124
+[235/1124] NTOPS-0235 residual_bias_silu
+  passed | recorded 235/1124
+[236/1124] NTOPS-0236 residual_bias_softplus
+  passed | recorded 236/1124
+[237/1124] NTOPS-0237 residual_bias_softshrink
+  passed | recorded 237/1124
+[238/1124] NTOPS-0238 residual_bias_softsign
+  passed | recorded 238/1124
+[239/1124] NTOPS-0239 residual_bias_square
+  passed | recorded 239/1124
+[240/1124] NTOPS-0240 residual_bias_tanh
+  passed | recorded 240/1124
+[241/1124] NTOPS-0241 residual_bias_tanhshrink
+  passed | recorded 241/1124
+[242/1124] NTOPS-0242 residual_clamp
+  passed | recorded 242/1124
+[243/1124] NTOPS-0243 residual_cube
+  passed | recorded 243/1124
+[244/1124] NTOPS-0244 residual_elu
+  passed | recorded 244/1124
+[245/1124] NTOPS-0245 residual_gelu
+  passed | recorded 245/1124
+[246/1124] NTOPS-0246 residual_hardshrink
+  passed | recorded 246/1124
+[247/1124] NTOPS-0247 residual_hardsigmoid
+  passed | recorded 247/1124
+[248/1124] NTOPS-0248 residual_hardswish
+  passed | recorded 248/1124
+[249/1124] NTOPS-0249 residual_hardtanh
+  passed | recorded 249/1124
+[250/1124] NTOPS-0250 residual_leaky_relu
+  passed | recorded 250/1124
+[251/1124] NTOPS-0251 residual_logsigmoid
+  passed | recorded 251/1124
+[252/1124] NTOPS-0252 residual_mish
+  passed | recorded 252/1124
+[253/1124] NTOPS-0253 residual_neg
+  passed | recorded 253/1124
+[254/1124] NTOPS-0254 residual_relu
+  passed | recorded 254/1124
+[255/1124] NTOPS-0255 residual_relu6
+  passed | recorded 255/1124
+[256/1124] NTOPS-0256 residual_sigmoid
+  passed | recorded 256/1124
+[257/1124] NTOPS-0257 residual_silu
+  passed | recorded 257/1124
+[258/1124] NTOPS-0258 residual_softplus
+  passed | recorded 258/1124
+[259/1124] NTOPS-0259 residual_softshrink
+  passed | recorded 259/1124
+[260/1124] NTOPS-0260 residual_softsign
+  passed | recorded 260/1124
+[261/1124] NTOPS-0261 residual_square
+  passed | recorded 261/1124
+[262/1124] NTOPS-0262 residual_tanh
+  passed | recorded 262/1124
+[263/1124] NTOPS-0263 residual_tanhshrink
+  passed | recorded 263/1124
+[264/1124] NTOPS-0264 rms_norm_abs
+  passed | recorded 264/1124
+[265/1124] NTOPS-0265 rms_norm_clamp
+  passed | recorded 265/1124
+[266/1124] NTOPS-0266 rms_norm_cube
+  passed | recorded 266/1124
+[267/1124] NTOPS-0267 rms_norm_elu
+  passed | recorded 267/1124
+[268/1124] NTOPS-0268 rms_norm_gelu
+  passed | recorded 268/1124
+[269/1124] NTOPS-0269 rms_norm_hardshrink
+  passed | recorded 269/1124
+[270/1124] NTOPS-0270 rms_norm_hardsigmoid
+  passed | recorded 270/1124
+[271/1124] NTOPS-0271 rms_norm_hardswish
+  passed | recorded 271/1124
+[272/1124] NTOPS-0272 rms_norm_hardtanh
+  passed | recorded 272/1124
+[273/1124] NTOPS-0273 rms_norm_leaky_relu
+  passed | recorded 273/1124
+[274/1124] NTOPS-0274 rms_norm_logsigmoid
+  passed | recorded 274/1124
+[275/1124] NTOPS-0275 rms_norm_neg
+  passed | recorded 275/1124
+[276/1124] NTOPS-0276 rms_norm_relu
+  passed | recorded 276/1124
+[277/1124] NTOPS-0277 rms_norm_relu6
+  passed | recorded 277/1124
+[278/1124] NTOPS-0278 rms_norm_sigmoid
+  passed | recorded 278/1124
+[279/1124] NTOPS-0279 rms_norm_silu
+  passed | recorded 279/1124
+[280/1124] NTOPS-0280 rms_norm_softplus
+  passed | recorded 280/1124
+[281/1124] NTOPS-0281 rms_norm_softshrink
+  passed | recorded 281/1124
+[282/1124] NTOPS-0282 rms_norm_softsign
+  passed | recorded 282/1124
+[283/1124] NTOPS-0283 rms_norm_square
+  passed | recorded 283/1124
+[284/1124] NTOPS-0284 rms_norm_tanh
+  passed | recorded 284/1124
+[285/1124] NTOPS-0285 rms_norm_tanhshrink
+  passed | recorded 285/1124
+[286/1124] NTOPS-0286 rotary_embedding
+  passed | recorded 286/1124
+[287/1124] NTOPS-0287 scaled_dot_product_attention
+  NTOPS-0287 still running (30s)
+  passed | recorded 287/1124
+[288/1124] NTOPS-0288 scaled_dot_product_attention_causal
+  NTOPS-0288 still running (30s)
+  passed | recorded 288/1124
+[289/1124] NTOPS-0289 scaled_dot_product_attention_default_scale
+  NTOPS-0289 still running (30s)
+  passed | recorded 289/1124
+[290/1124] NTOPS-0290 scaled_dot_product_attention_default_scale_causal
+  NTOPS-0290 still running (30s)
+  passed | recorded 290/1124
+[291/1124] NTOPS-0291 silu_and_mul
+  passed | recorded 291/1124
+[292/1124] NTOPS-0292 skip_layernorm
+  passed | recorded 292/1124
+[293/1124] NTOPS-0293 smooth_l1_loss
+  passed | recorded 293/1124
+[294/1124] NTOPS-0294 soft_margin_loss
+  passed | recorded 294/1124
+[295/1124] NTOPS-0295 swiglu
+  passed | recorded 295/1124
+[296/1124] NTOPS-0296 _upsample_nearest_exact1d
+  NTOPS-0296 still running (30s)
+  passed | recorded 296/1124
+[297/1124] NTOPS-0297 adaptive_avg_pool1d
+  NTOPS-0297 still running (30s)
+  passed | recorded 297/1124
+[298/1124] NTOPS-0298 adaptive_avg_pool2d
+  NTOPS-0298 still running (30s)
+  passed | recorded 298/1124
+[299/1124] NTOPS-0299 adaptive_avg_pool3d
+  passed | recorded 299/1124
+[300/1124] NTOPS-0300 adaptive_max_pool1d
+  NTOPS-0300 still running (30s)
+  passed | recorded 300/1124
+[301/1124] NTOPS-0301 adaptive_max_pool2d
+  NTOPS-0301 still running (30s)
+  passed | recorded 301/1124
+[302/1124] NTOPS-0302 adaptive_max_pool3d
+  NTOPS-0302 still running (30s)
+  NTOPS-0302 still running (60s)
+  passed | recorded 302/1124
+[303/1124] NTOPS-0303 alias_copy
+  passed | recorded 303/1124
+[304/1124] NTOPS-0304 avg_pool1d
+  NTOPS-0304 still running (30s)
+  passed | recorded 304/1124
+[305/1124] NTOPS-0305 avg_pool2d
+  NTOPS-0305 still running (30s)
+  passed | recorded 305/1124
+[306/1124] NTOPS-0306 avg_pool3d
+  NTOPS-0306 still running (30s)
+  NTOPS-0306 still running (60s)
+  passed | recorded 306/1124
+[307/1124] NTOPS-0307 channel_shuffle
+  NTOPS-0307 still running (30s)
+  passed | recorded 307/1124
+[308/1124] NTOPS-0308 contiguous
+  passed | recorded 308/1124
+[309/1124] NTOPS-0309 conv_depthwise2d
+  NTOPS-0309 still running (30s)
+  passed | recorded 309/1124
+[310/1124] NTOPS-0310 conv_tbc
+  NTOPS-0310 still running (30s)
+  passed | recorded 310/1124
+[311/1124] NTOPS-0311 conv_transpose1d
+  NTOPS-0311 still running (30s)
+  passed | recorded 311/1124
+[312/1124] NTOPS-0312 conv_transpose2d
+  NTOPS-0312 still running (30s)
+  passed | recorded 312/1124
+[313/1124] NTOPS-0313 conv_transpose3d
+  NTOPS-0313 still running (30s)
+  passed | recorded 313/1124
+[314/1124] NTOPS-0314 conv1d
+  NTOPS-0314 still running (30s)
+  passed | recorded 314/1124
+[315/1124] NTOPS-0315 conv2d
+  NTOPS-0315 still running (30s)
+  passed | recorded 315/1124
+[316/1124] NTOPS-0316 conv3d
+  NTOPS-0316 still running (30s)
+  passed | recorded 316/1124
+[317/1124] NTOPS-0317 copy
+  passed | recorded 317/1124
+[318/1124] NTOPS-0318 cudnn_convolution
+  NTOPS-0318 still running (30s)
+  passed | recorded 318/1124
+[319/1124] NTOPS-0319 embedding
+  NTOPS-0319 still running (30s)
+  passed | recorded 319/1124
+[320/1124] NTOPS-0320 embedding_bag
+  NTOPS-0320 still running (30s)
+  passed | recorded 320/1124
+[321/1124] NTOPS-0321 flatten_2d
+  passed | recorded 321/1124
+[322/1124] NTOPS-0322 flatten_3d
+  passed | recorded 322/1124
+[323/1124] NTOPS-0323 flatten_4d
+  passed | recorded 323/1124
+[324/1124] NTOPS-0324 flatten_dim1_2d
+  passed | recorded 324/1124
+[325/1124] NTOPS-0325 flatten_dim1_3d
+  passed | recorded 325/1124
+[326/1124] NTOPS-0326 flatten_dim1_4d
+  passed | recorded 326/1124
+[327/1124] NTOPS-0327 flatten_dim2_3d
+  passed | recorded 327/1124
+[328/1124] NTOPS-0328 flatten_dim2_4d
+  passed | recorded 328/1124
+[329/1124] NTOPS-0329 fold
+  NTOPS-0329 still running (30s)
+  NTOPS-0329 still running (60s)
+  passed | recorded 329/1124
+[330/1124] NTOPS-0330 fractional_max_pool2d
+  NTOPS-0330 still running (30s)
+  passed | recorded 330/1124
+[331/1124] NTOPS-0331 interpolate
+  passed | recorded 331/1124
+[332/1124] NTOPS-0332 max_pool1d
+  NTOPS-0332 still running (30s)
+  passed | recorded 332/1124
+[333/1124] NTOPS-0333 max_pool2d
+  NTOPS-0333 still running (30s)
+  passed | recorded 333/1124
+[334/1124] NTOPS-0334 max_unpool1d
+  NTOPS-0334 still running (30s)
+  passed | recorded 334/1124
+[335/1124] NTOPS-0335 max_unpool2d
+  NTOPS-0335 still running (30s)
+  NTOPS-0335 still running (60s)
+  passed | recorded 335/1124
+[336/1124] NTOPS-0336 max_unpool3d
+  NTOPS-0336 still running (30s)
+  NTOPS-0336 still running (60s)
+  NTOPS-0336 still running (90s)
+  NTOPS-0336 still running (120s)
+  passed | recorded 336/1124
+[337/1124] NTOPS-0337 native_channel_shuffle
+  NTOPS-0337 still running (30s)
+  passed | recorded 337/1124
+[338/1124] NTOPS-0338 pad
+  passed | recorded 338/1124
+[339/1124] NTOPS-0339 pad1d_left
+  passed | recorded 339/1124
+[340/1124] NTOPS-0340 pad1d_left_right
+  passed | recorded 340/1124
+[341/1124] NTOPS-0341 pad2d_border
+  passed | recorded 341/1124
+[342/1124] NTOPS-0342 pad2d_cols
+  passed | recorded 342/1124
+[343/1124] NTOPS-0343 pad2d_rows
+  passed | recorded 343/1124
+[344/1124] NTOPS-0344 pad3d_last
+  passed | recorded 344/1124
+[345/1124] NTOPS-0345 pad3d_middle
+  passed | recorded 345/1124
+[346/1124] NTOPS-0346 pad3d_outer
+  passed | recorded 346/1124
+[347/1124] NTOPS-0347 permute_3d_021
+  passed | recorded 347/1124
+[348/1124] NTOPS-0348 permute_3d_102
+  passed | recorded 348/1124
+[349/1124] NTOPS-0349 permute_3d_120
+  passed | recorded 349/1124
+[350/1124] NTOPS-0350 permute_3d_201
+  passed | recorded 350/1124
+[351/1124] NTOPS-0351 permute_3d_210
+  passed | recorded 351/1124
+[352/1124] NTOPS-0352 permute_4d_0231
+  passed | recorded 352/1124
+[353/1124] NTOPS-0353 permute_4d_0312
+  passed | recorded 353/1124
+[354/1124] NTOPS-0354 permute_4d_1032
+  passed | recorded 354/1124
+[355/1124] NTOPS-0355 permute_4d_1302
+  passed | recorded 355/1124
+[356/1124] NTOPS-0356 permute_4d_2013
+  passed | recorded 356/1124
+[357/1124] NTOPS-0357 permute_4d_2301
+  passed | recorded 357/1124
+[358/1124] NTOPS-0358 permute_4d_3012
+  passed | recorded 358/1124
+[359/1124] NTOPS-0359 permute_4d_3210
+  passed | recorded 359/1124
+[360/1124] NTOPS-0360 pixel_shuffle
+  NTOPS-0360 still running (30s)
+  passed | recorded 360/1124
+[361/1124] NTOPS-0361 pixel_unshuffle
+  NTOPS-0361 still running (30s)
+  passed | recorded 361/1124
+[362/1124] NTOPS-0362 resolve_conj
+  passed | recorded 362/1124
+[363/1124] NTOPS-0363 slice_cols_even_2d
+  passed | recorded 363/1124
+[364/1124] NTOPS-0364 slice_cols_inner_2d
+  passed | recorded 364/1124
+[365/1124] NTOPS-0365 slice_depth_inner_3d
+  passed | recorded 365/1124
+[366/1124] NTOPS-0366 slice_last_even_3d
+  passed | recorded 366/1124
+[367/1124] NTOPS-0367 slice_rows_even_2d
+  passed | recorded 367/1124
+[368/1124] NTOPS-0368 slice_rows_inner_2d
+  passed | recorded 368/1124
+[369/1124] NTOPS-0369 squeeze_dim0_2d
+  passed | recorded 369/1124
+[370/1124] NTOPS-0370 squeeze_dim1_2d
+  passed | recorded 370/1124
+[371/1124] NTOPS-0371 squeeze_dim1_3d
+  passed | recorded 371/1124
+[372/1124] NTOPS-0372 squeeze_dim2_3d
+  passed | recorded 372/1124
+[373/1124] NTOPS-0373 to
+  passed | recorded 373/1124
+[374/1124] NTOPS-0374 transpose_2d
+  passed | recorded 374/1124
+[375/1124] NTOPS-0375 unfold
+  NTOPS-0375 still running (30s)
+  passed | recorded 375/1124
+[376/1124] NTOPS-0376 unsqueeze_dim0_1d
+  passed | recorded 376/1124
+[377/1124] NTOPS-0377 unsqueeze_dim0_2d
+  passed | recorded 377/1124
+[378/1124] NTOPS-0378 unsqueeze_dim1_1d
+  passed | recorded 378/1124
+[379/1124] NTOPS-0379 unsqueeze_dim2_2d
+  passed | recorded 379/1124
+[380/1124] NTOPS-0380 upsample
+  passed | recorded 380/1124
+[381/1124] NTOPS-0381 upsample_bilinear
+  NTOPS-0381 still running (30s)
+  passed | recorded 381/1124
+[382/1124] NTOPS-0382 upsample_linear1d
+  NTOPS-0382 still running (30s)
+  passed | recorded 382/1124
+[383/1124] NTOPS-0383 upsample_nearest
+  passed | recorded 383/1124
+[384/1124] NTOPS-0384 upsample_nearest1d
+  NTOPS-0384 still running (30s)
+  passed | recorded 384/1124
+[385/1124] NTOPS-0385 upsample_nearest2d
+  NTOPS-0385 still running (30s)
+  passed | recorded 385/1124
+[386/1124] NTOPS-0386 upsample_nearest3d
+  NTOPS-0386 still running (30s)
+  passed | recorded 386/1124
+[387/1124] NTOPS-0387 addbmm
+  NTOPS-0387 still running (30s)
+  passed | recorded 387/1124
+[388/1124] NTOPS-0388 addmm
+  NTOPS-0388 still running (30s)
+  passed | recorded 388/1124
+[389/1124] NTOPS-0389 addmm_abs
+  NTOPS-0389 still running (30s)
+  passed | recorded 389/1124
+[390/1124] NTOPS-0390 addmm_cube
+  NTOPS-0390 still running (30s)
+  passed | recorded 390/1124
+[391/1124] NTOPS-0391 addmm_elu
+  NTOPS-0391 still running (30s)
+  passed | recorded 391/1124
+[392/1124] NTOPS-0392 addmm_gelu
+  NTOPS-0392 still running (30s)
+  passed | recorded 392/1124
+[393/1124] NTOPS-0393 addmm_hardshrink
+  NTOPS-0393 still running (30s)
+  passed | recorded 393/1124
+[394/1124] NTOPS-0394 addmm_hardsigmoid
+  NTOPS-0394 still running (30s)
+  passed | recorded 394/1124
+[395/1124] NTOPS-0395 addmm_hardtanh
+  NTOPS-0395 still running (30s)
+  passed | recorded 395/1124
+[396/1124] NTOPS-0396 addmm_leaky_relu
+  NTOPS-0396 still running (30s)
+  passed | recorded 396/1124
+[397/1124] NTOPS-0397 addmm_logsigmoid
+  NTOPS-0397 still running (30s)
+  passed | recorded 397/1124
+[398/1124] NTOPS-0398 addmm_neg
+  NTOPS-0398 still running (30s)
+  passed | recorded 398/1124
+[399/1124] NTOPS-0399 addmm_relu
+  NTOPS-0399 still running (30s)
+  passed | recorded 399/1124
+[400/1124] NTOPS-0400 addmm_relu6
+  NTOPS-0400 still running (30s)
+  passed | recorded 400/1124
+[401/1124] NTOPS-0401 addmm_sigmoid
+  NTOPS-0401 still running (30s)
+  passed | recorded 401/1124
+[402/1124] NTOPS-0402 addmm_silu
+  NTOPS-0402 still running (30s)
+  passed | recorded 402/1124
+[403/1124] NTOPS-0403 addmm_softshrink
+  NTOPS-0403 still running (30s)
+  passed | recorded 403/1124
+[404/1124] NTOPS-0404 addmm_square
+  NTOPS-0404 still running (30s)
+  passed | recorded 404/1124
+[405/1124] NTOPS-0405 addmm_tanh
+  NTOPS-0405 still running (30s)
+  passed | recorded 405/1124
+[406/1124] NTOPS-0406 addmm_tanhshrink
+  NTOPS-0406 still running (30s)
+  passed | recorded 406/1124
+[407/1124] NTOPS-0407 addmv
+  passed | recorded 407/1124
+[408/1124] NTOPS-0408 addr
+  NTOPS-0408 still running (30s)
+  passed | recorded 408/1124
+[409/1124] NTOPS-0409 baddbmm
+  NTOPS-0409 still running (30s)
+  passed | recorded 409/1124
+[410/1124] NTOPS-0410 bilinear
+  NTOPS-0410 still running (30s)
+  correctness_failed | recorded 410/1124
+[411/1124] NTOPS-0411 bmm
+  NTOPS-0411 still running (30s)
+  passed | recorded 411/1124
+[412/1124] NTOPS-0412 bmm_abs
+  NTOPS-0412 still running (30s)
+  passed | recorded 412/1124
+[413/1124] NTOPS-0413 bmm_cube
+  NTOPS-0413 still running (30s)
+  passed | recorded 413/1124
+[414/1124] NTOPS-0414 bmm_elu
+  NTOPS-0414 still running (30s)
+  passed | recorded 414/1124
+[415/1124] NTOPS-0415 bmm_gelu
+  NTOPS-0415 still running (30s)
+  passed | recorded 415/1124
+[416/1124] NTOPS-0416 bmm_hardshrink
+  NTOPS-0416 still running (30s)
+  passed | recorded 416/1124
+[417/1124] NTOPS-0417 bmm_hardsigmoid
+  NTOPS-0417 still running (30s)
+  passed | recorded 417/1124
+[418/1124] NTOPS-0418 bmm_hardtanh
+  NTOPS-0418 still running (30s)
+  passed | recorded 418/1124
+[419/1124] NTOPS-0419 bmm_leaky_relu
+  NTOPS-0419 still running (30s)
+  passed | recorded 419/1124
+[420/1124] NTOPS-0420 bmm_logsigmoid
+  NTOPS-0420 still running (30s)
+  passed | recorded 420/1124
+[421/1124] NTOPS-0421 bmm_neg
+  NTOPS-0421 still running (30s)
+  passed | recorded 421/1124
+[422/1124] NTOPS-0422 bmm_out
+  NTOPS-0422 still running (30s)
+  passed | recorded 422/1124
+[423/1124] NTOPS-0423 bmm_relu
+  NTOPS-0423 still running (30s)
+  passed | recorded 423/1124
+[424/1124] NTOPS-0424 bmm_relu6
+  NTOPS-0424 still running (30s)
+  passed | recorded 424/1124
+[425/1124] NTOPS-0425 bmm_sigmoid
+  NTOPS-0425 still running (30s)
+  passed | recorded 425/1124
+[426/1124] NTOPS-0426 bmm_silu
+  NTOPS-0426 still running (30s)
+  passed | recorded 426/1124
+[427/1124] NTOPS-0427 bmm_softshrink
+  NTOPS-0427 still running (30s)
+  passed | recorded 427/1124
+[428/1124] NTOPS-0428 bmm_square
+  NTOPS-0428 still running (30s)
+  passed | recorded 428/1124
+[429/1124] NTOPS-0429 bmm_tanh
+  NTOPS-0429 still running (30s)
+  passed | recorded 429/1124
+[430/1124] NTOPS-0430 bmm_tanhshrink
+  NTOPS-0430 still running (30s)
+  passed | recorded 430/1124
+[431/1124] NTOPS-0431 chain_matmul
+  NTOPS-0431 still running (30s)
+  passed | recorded 431/1124
+[432/1124] NTOPS-0432 dot
+  passed | recorded 432/1124
+[433/1124] NTOPS-0433 gemm_bias
+  NTOPS-0433 still running (30s)
+  passed | recorded 433/1124
+[434/1124] NTOPS-0434 gemm_bias_abs
+  NTOPS-0434 still running (30s)
+  passed | recorded 434/1124
+[435/1124] NTOPS-0435 gemm_bias_clamp
+  NTOPS-0435 still running (30s)
+  passed | recorded 435/1124
+[436/1124] NTOPS-0436 gemm_bias_cube
+  NTOPS-0436 still running (30s)
+  passed | recorded 436/1124
+[437/1124] NTOPS-0437 gemm_bias_elu
+  NTOPS-0437 still running (30s)
+  passed | recorded 437/1124
+[438/1124] NTOPS-0438 gemm_bias_gelu
+  NTOPS-0438 still running (30s)
+  passed | recorded 438/1124
+[439/1124] NTOPS-0439 gemm_bias_hardshrink
+  NTOPS-0439 still running (30s)
+  passed | recorded 439/1124
+[440/1124] NTOPS-0440 gemm_bias_hardsigmoid
+  NTOPS-0440 still running (30s)
+  passed | recorded 440/1124
+[441/1124] NTOPS-0441 gemm_bias_hardswish
+  NTOPS-0441 still running (30s)
+  passed | recorded 441/1124
+[442/1124] NTOPS-0442 gemm_bias_hardtanh
+  NTOPS-0442 still running (30s)
+  passed | recorded 442/1124
+[443/1124] NTOPS-0443 gemm_bias_leaky_relu
+  NTOPS-0443 still running (30s)
+  passed | recorded 443/1124
+[444/1124] NTOPS-0444 gemm_bias_logsigmoid
+  NTOPS-0444 still running (30s)
+  passed | recorded 444/1124
+[445/1124] NTOPS-0445 gemm_bias_neg
+  NTOPS-0445 still running (30s)
+  passed | recorded 445/1124
+[446/1124] NTOPS-0446 gemm_bias_relu
+  NTOPS-0446 still running (30s)
+  passed | recorded 446/1124
+[447/1124] NTOPS-0447 gemm_bias_relu6
+  NTOPS-0447 still running (30s)
+  passed | recorded 447/1124
+[448/1124] NTOPS-0448 gemm_bias_sigmoid
+  NTOPS-0448 still running (30s)
+  passed | recorded 448/1124
+[449/1124] NTOPS-0449 gemm_bias_silu
+  NTOPS-0449 still running (30s)
+  passed | recorded 449/1124
+[450/1124] NTOPS-0450 gemm_bias_softplus
+  NTOPS-0450 still running (30s)
+  passed | recorded 450/1124
+[451/1124] NTOPS-0451 gemm_bias_softshrink
+  NTOPS-0451 still running (30s)
+  passed | recorded 451/1124
+[452/1124] NTOPS-0452 gemm_bias_square
+  NTOPS-0452 still running (30s)
+  passed | recorded 452/1124
+[453/1124] NTOPS-0453 gemm_bias_tanh
+  NTOPS-0453 still running (30s)
+  passed | recorded 453/1124
+[454/1124] NTOPS-0454 gemm_bias_tanhshrink
+  NTOPS-0454 still running (30s)
+  passed | recorded 454/1124
+[455/1124] NTOPS-0455 grouped_mm
+  NTOPS-0455 still running (30s)
+  passed | recorded 455/1124
+[456/1124] NTOPS-0456 inner
+  NTOPS-0456 still running (30s)
+  passed | recorded 456/1124
+[457/1124] NTOPS-0457 linear
+  NTOPS-0457 still running (30s)
+  passed | recorded 457/1124
+[458/1124] NTOPS-0458 mm
+  passed | recorded 458/1124
+[459/1124] NTOPS-0459 mm_abs
+  NTOPS-0459 still running (30s)
+  passed | recorded 459/1124
+[460/1124] NTOPS-0460 mm_clamp
+  NTOPS-0460 still running (30s)
+  passed | recorded 460/1124
+[461/1124] NTOPS-0461 mm_cube
+  NTOPS-0461 still running (30s)
+  passed | recorded 461/1124
+[462/1124] NTOPS-0462 mm_elu
+  NTOPS-0462 still running (30s)
+  passed | recorded 462/1124
+[463/1124] NTOPS-0463 mm_gelu
+  NTOPS-0463 still running (30s)
+  passed | recorded 463/1124
+[464/1124] NTOPS-0464 mm_hardshrink
+  NTOPS-0464 still running (30s)
+  passed | recorded 464/1124
+[465/1124] NTOPS-0465 mm_hardsigmoid
+  NTOPS-0465 still running (30s)
+  passed | recorded 465/1124
+[466/1124] NTOPS-0466 mm_hardswish
+  NTOPS-0466 still running (30s)
+  passed | recorded 466/1124
+[467/1124] NTOPS-0467 mm_hardtanh
+  NTOPS-0467 still running (30s)
+  passed | recorded 467/1124
+[468/1124] NTOPS-0468 mm_leaky_relu
+  NTOPS-0468 still running (30s)
+  passed | recorded 468/1124
+[469/1124] NTOPS-0469 mm_logsigmoid
+  NTOPS-0469 still running (30s)
+  passed | recorded 469/1124
+[470/1124] NTOPS-0470 mm_neg
+  NTOPS-0470 still running (30s)
+  passed | recorded 470/1124
+[471/1124] NTOPS-0471 mm_out
+  NTOPS-0471 still running (30s)
+  passed | recorded 471/1124
+[472/1124] NTOPS-0472 mm_relu
+  NTOPS-0472 still running (30s)
+  passed | recorded 472/1124
+[473/1124] NTOPS-0473 mm_relu6
+  NTOPS-0473 still running (30s)
+  passed | recorded 473/1124
+[474/1124] NTOPS-0474 mm_sigmoid
+  NTOPS-0474 still running (30s)
+  passed | recorded 474/1124
+[475/1124] NTOPS-0475 mm_silu
+  NTOPS-0475 still running (30s)
+  passed | recorded 475/1124
+[476/1124] NTOPS-0476 mm_softplus
+  NTOPS-0476 still running (30s)
+  passed | recorded 476/1124
+[477/1124] NTOPS-0477 mm_softshrink
+  NTOPS-0477 still running (30s)
+  passed | recorded 477/1124
+[478/1124] NTOPS-0478 mm_square
+  NTOPS-0478 still running (30s)
+  passed | recorded 478/1124
+[479/1124] NTOPS-0479 mm_tanh
+  NTOPS-0479 still running (30s)
+  passed | recorded 479/1124
+[480/1124] NTOPS-0480 mm_tanhshrink
+  NTOPS-0480 still running (30s)
+  passed | recorded 480/1124
+[481/1124] NTOPS-0481 mv
+  NTOPS-0481 still running (30s)
+  passed | recorded 481/1124
+[482/1124] NTOPS-0482 outer
+  NTOPS-0482 still running (30s)
+  passed | recorded 482/1124
+[483/1124] NTOPS-0483 tensordot
+  passed | recorded 483/1124
+[484/1124] NTOPS-0484 vdot
+  passed | recorded 484/1124
+[485/1124] NTOPS-0485 batch_norm
+  passed | recorded 485/1124
+[486/1124] NTOPS-0486 group_norm
+  passed | recorded 486/1124
+[487/1124] NTOPS-0487 instance_norm
+  passed | recorded 487/1124
+[488/1124] NTOPS-0488 layer_norm
+  passed | recorded 488/1124
+[489/1124] NTOPS-0489 local_response_norm
+  NTOPS-0489 still running (30s)
+  passed | recorded 489/1124
+[490/1124] NTOPS-0490 rms_norm
+  passed | recorded 490/1124
+[491/1124] NTOPS-0491 abs
+  passed | recorded 491/1124
+[492/1124] NTOPS-0492 abs_
+  passed | recorded 492/1124
+[493/1124] NTOPS-0493 abs_out
+  passed | recorded 493/1124
+[494/1124] NTOPS-0494 absolute
+  passed | recorded 494/1124
+[495/1124] NTOPS-0495 absolute_out
+  passed | recorded 495/1124
+[496/1124] NTOPS-0496 acos
+  passed | recorded 496/1124
+[497/1124] NTOPS-0497 acos_out
+  passed | recorded 497/1124
+[498/1124] NTOPS-0498 add
+  passed | recorded 498/1124
+[499/1124] NTOPS-0499 add_
+  passed | recorded 499/1124
+[500/1124] NTOPS-0500 add_out
+  passed | recorded 500/1124
+[501/1124] NTOPS-0501 add_scalar
+  passed | recorded 501/1124
+[502/1124] NTOPS-0502 add_scalar_left
+  passed | recorded 502/1124
+[503/1124] NTOPS-0503 add_scalar_left_out
+  passed | recorded 503/1124
+[504/1124] NTOPS-0504 add_scalar_out
+  passed | recorded 504/1124
+[505/1124] NTOPS-0505 addcdiv
+  passed | recorded 505/1124
+[506/1124] NTOPS-0506 addcdiv_out
+  passed | recorded 506/1124
+[507/1124] NTOPS-0507 addcmul
+  passed | recorded 507/1124
+[508/1124] NTOPS-0508 addcmul_out
+  passed | recorded 508/1124
+[509/1124] NTOPS-0509 alpha_dropout
+  passed | recorded 509/1124
+[510/1124] NTOPS-0510 angle
+  passed | recorded 510/1124
+[511/1124] NTOPS-0511 angle_out
+  passed | recorded 511/1124
+[512/1124] NTOPS-0512 arcsinh
+  passed | recorded 512/1124
+[513/1124] NTOPS-0513 arcsinh_
+  passed | recorded 513/1124
+[514/1124] NTOPS-0514 arcsinh_out
+  passed | recorded 514/1124
+[515/1124] NTOPS-0515 arctanh_
+  passed | recorded 515/1124
+[516/1124] NTOPS-0516 asinh
+  passed | recorded 516/1124
+[517/1124] NTOPS-0517 asinh_
+  passed | recorded 517/1124
+[518/1124] NTOPS-0518 asinh_out
+  passed | recorded 518/1124
+[519/1124] NTOPS-0519 atan
+  passed | recorded 519/1124
+[520/1124] NTOPS-0520 atan_out
+  passed | recorded 520/1124
+[521/1124] NTOPS-0521 atan2
+  passed | recorded 521/1124
+[522/1124] NTOPS-0522 atan2_out
+  passed | recorded 522/1124
+[523/1124] NTOPS-0523 atan2_scalar
+  passed | recorded 523/1124
+[524/1124] NTOPS-0524 atan2_scalar_left
+  passed | recorded 524/1124
+[525/1124] NTOPS-0525 atan2_scalar_left_out
+  passed | recorded 525/1124
+[526/1124] NTOPS-0526 atan2_scalar_out
+  passed | recorded 526/1124
+[527/1124] NTOPS-0527 bitwise_and
+  passed | recorded 527/1124
+[528/1124] NTOPS-0528 bitwise_and_out
+  passed | recorded 528/1124
+[529/1124] NTOPS-0529 bitwise_and_scalar
+  passed | recorded 529/1124
+[530/1124] NTOPS-0530 bitwise_and_scalar_out
+  passed | recorded 530/1124
+[531/1124] NTOPS-0531 bitwise_and_tensor
+  passed | recorded 531/1124
+[532/1124] NTOPS-0532 bitwise_and_tensor_
+  passed | recorded 532/1124
+[533/1124] NTOPS-0533 bitwise_left_shift
+  passed | recorded 533/1124
+[534/1124] NTOPS-0534 bitwise_left_shift_out
+  passed | recorded 534/1124
+[535/1124] NTOPS-0535 bitwise_left_shift_scalar
+  passed | recorded 535/1124
+[536/1124] NTOPS-0536 bitwise_left_shift_scalar_out
+  passed | recorded 536/1124
+[537/1124] NTOPS-0537 bitwise_not
+  passed | recorded 537/1124
+[538/1124] NTOPS-0538 bitwise_not_
+  passed | recorded 538/1124
+[539/1124] NTOPS-0539 bitwise_not_out
+  passed | recorded 539/1124
+[540/1124] NTOPS-0540 bitwise_or
+  passed | recorded 540/1124
+[541/1124] NTOPS-0541 bitwise_or_out
+  passed | recorded 541/1124
+[542/1124] NTOPS-0542 bitwise_or_scalar
+  passed | recorded 542/1124
+[543/1124] NTOPS-0543 bitwise_or_scalar_out
+  passed | recorded 543/1124
+[544/1124] NTOPS-0544 bitwise_or_tensor
+  passed | recorded 544/1124
+[545/1124] NTOPS-0545 bitwise_or_tensor_
+  passed | recorded 545/1124
+[546/1124] NTOPS-0546 bitwise_right_shift
+  passed | recorded 546/1124
+[547/1124] NTOPS-0547 bitwise_right_shift_out
+  passed | recorded 547/1124
+[548/1124] NTOPS-0548 bitwise_right_shift_scalar
+  passed | recorded 548/1124
+[549/1124] NTOPS-0549 bitwise_right_shift_scalar_out
+  passed | recorded 549/1124
+[550/1124] NTOPS-0550 bitwise_xor
+  passed | recorded 550/1124
+[551/1124] NTOPS-0551 bitwise_xor_out
+  passed | recorded 551/1124
+[552/1124] NTOPS-0552 bitwise_xor_scalar
+  passed | recorded 552/1124
+[553/1124] NTOPS-0553 bitwise_xor_scalar_out
+  passed | recorded 553/1124
+[554/1124] NTOPS-0554 ceil
+  passed | recorded 554/1124
+[555/1124] NTOPS-0555 ceil_
+  passed | recorded 555/1124
+[556/1124] NTOPS-0556 ceil_out
+  passed | recorded 556/1124
+[557/1124] NTOPS-0557 celu
+  passed | recorded 557/1124
+[558/1124] NTOPS-0558 celu_
+  passed | recorded 558/1124
+[559/1124] NTOPS-0559 clamp
+  passed | recorded 559/1124
+[560/1124] NTOPS-0560 clamp_
+  passed | recorded 560/1124
+[561/1124] NTOPS-0561 clamp_max
+  passed | recorded 561/1124
+[562/1124] NTOPS-0562 clamp_max_
+  passed | recorded 562/1124
+[563/1124] NTOPS-0563 clamp_min
+  passed | recorded 563/1124
+[564/1124] NTOPS-0564 clamp_min_
+  passed | recorded 564/1124
+[565/1124] NTOPS-0565 clip
+  passed | recorded 565/1124
+[566/1124] NTOPS-0566 clip_
+  passed | recorded 566/1124
+[567/1124] NTOPS-0567 copysign
+  passed | recorded 567/1124
+[568/1124] NTOPS-0568 copysign_out
+  passed | recorded 568/1124
+[569/1124] NTOPS-0569 copysign_scalar
+  passed | recorded 569/1124
+[570/1124] NTOPS-0570 copysign_scalar_left
+  passed | recorded 570/1124
+[571/1124] NTOPS-0571 copysign_scalar_left_out
+  passed | recorded 571/1124
+[572/1124] NTOPS-0572 copysign_scalar_out
+  passed | recorded 572/1124
+[573/1124] NTOPS-0573 cos
+  passed | recorded 573/1124
+[574/1124] NTOPS-0574 cos_
+  passed | recorded 574/1124
+[575/1124] NTOPS-0575 cos_out
+  passed | recorded 575/1124
+[576/1124] NTOPS-0576 cosh
+  passed | recorded 576/1124
+[577/1124] NTOPS-0577 cosh_
+  passed | recorded 577/1124
+[578/1124] NTOPS-0578 cosh_out
+  passed | recorded 578/1124
+[579/1124] NTOPS-0579 deg2rad
+  passed | recorded 579/1124
+[580/1124] NTOPS-0580 deg2rad_out
+  passed | recorded 580/1124
+[581/1124] NTOPS-0581 div
+  passed | recorded 581/1124
+[582/1124] NTOPS-0582 div_mode
+  passed | recorded 582/1124
+[583/1124] NTOPS-0583 div_mode_
+  passed | recorded 583/1124
+[584/1124] NTOPS-0584 div_out
+  passed | recorded 584/1124
+[585/1124] NTOPS-0585 div_scalar
+  passed | recorded 585/1124
+[586/1124] NTOPS-0586 div_scalar_left
+  passed | recorded 586/1124
+[587/1124] NTOPS-0587 div_scalar_left_out
+  passed | recorded 587/1124
+[588/1124] NTOPS-0588 div_scalar_out
+  passed | recorded 588/1124
+[589/1124] NTOPS-0589 dropout
+  passed | recorded 589/1124
+[590/1124] NTOPS-0590 dropout1d
+  passed | recorded 590/1124
+[591/1124] NTOPS-0591 dropout2d
+  passed | recorded 591/1124
+[592/1124] NTOPS-0592 dropout3d
+  passed | recorded 592/1124
+[593/1124] NTOPS-0593 elu
+  passed | recorded 593/1124
+[594/1124] NTOPS-0594 elu_
+  passed | recorded 594/1124
+[595/1124] NTOPS-0595 eq
+  passed | recorded 595/1124
+[596/1124] NTOPS-0596 eq_out
+  passed | recorded 596/1124
+[597/1124] NTOPS-0597 eq_scalar
+  passed | recorded 597/1124
+[598/1124] NTOPS-0598 eq_scalar_left
+  passed | recorded 598/1124
+[599/1124] NTOPS-0599 eq_scalar_left_out
+  passed | recorded 599/1124
+[600/1124] NTOPS-0600 eq_scalar_out
+  passed | recorded 600/1124
+[601/1124] NTOPS-0601 erf
+  passed | recorded 601/1124
+[602/1124] NTOPS-0602 erf_
+  passed | recorded 602/1124
+[603/1124] NTOPS-0603 erf_out
+  passed | recorded 603/1124
+[604/1124] NTOPS-0604 exp
+  passed | recorded 604/1124
+[605/1124] NTOPS-0605 exp_
+  passed | recorded 605/1124
+[606/1124] NTOPS-0606 exp_out
+  passed | recorded 606/1124
+[607/1124] NTOPS-0607 exp2
+  passed | recorded 607/1124
+[608/1124] NTOPS-0608 exp2_
+  passed | recorded 608/1124
+[609/1124] NTOPS-0609 exp2_out
+  passed | recorded 609/1124
+[610/1124] NTOPS-0610 expm1
+  passed | recorded 610/1124
+[611/1124] NTOPS-0611 expm1_
+  passed | recorded 611/1124
+[612/1124] NTOPS-0612 expm1_out
+  passed | recorded 612/1124
+[613/1124] NTOPS-0613 feature_alpha_dropout
+  passed | recorded 613/1124
+[614/1124] NTOPS-0614 fill
+  passed | recorded 614/1124
+[615/1124] NTOPS-0615 fix
+  passed | recorded 615/1124
+[616/1124] NTOPS-0616 fix_out
+  passed | recorded 616/1124
+[617/1124] NTOPS-0617 floor
+  passed | recorded 617/1124
+[618/1124] NTOPS-0618 floor_
+  passed | recorded 618/1124
+[619/1124] NTOPS-0619 floor_divide
+  passed | recorded 619/1124
+[620/1124] NTOPS-0620 floor_divide_
+  passed | recorded 620/1124
+[621/1124] NTOPS-0621 floor_divide_out
+  passed | recorded 621/1124
+[622/1124] NTOPS-0622 floor_divide_scalar
+  passed | recorded 622/1124
+[623/1124] NTOPS-0623 floor_divide_scalar_out
+  passed | recorded 623/1124
+[624/1124] NTOPS-0624 floor_out
+  passed | recorded 624/1124
+[625/1124] NTOPS-0625 fmin
+  passed | recorded 625/1124
+[626/1124] NTOPS-0626 fmin_out
+  passed | recorded 626/1124
+[627/1124] NTOPS-0627 fmin_scalar
+  passed | recorded 627/1124
+[628/1124] NTOPS-0628 fmin_scalar_out
+  passed | recorded 628/1124
+[629/1124] NTOPS-0629 fmod
+  passed | recorded 629/1124
+[630/1124] NTOPS-0630 fmod_out
+  passed | recorded 630/1124
+[631/1124] NTOPS-0631 fmod_scalar
+  passed | recorded 631/1124
+[632/1124] NTOPS-0632 fmod_scalar_out
+  passed | recorded 632/1124
+[633/1124] NTOPS-0633 frac
+  passed | recorded 633/1124
+[634/1124] NTOPS-0634 frac_out
+  passed | recorded 634/1124
+[635/1124] NTOPS-0635 functional_celu
+  passed | recorded 635/1124
+[636/1124] NTOPS-0636 functional_celu_out
+  passed | recorded 636/1124
+[637/1124] NTOPS-0637 functional_elu
+  passed | recorded 637/1124
+[638/1124] NTOPS-0638 functional_elu_out
+  passed | recorded 638/1124
+[639/1124] NTOPS-0639 functional_gelu
+  passed | recorded 639/1124
+[640/1124] NTOPS-0640 functional_gelu_out
+  passed | recorded 640/1124
+[641/1124] NTOPS-0641 functional_hardshrink
+  passed | recorded 641/1124
+[642/1124] NTOPS-0642 functional_hardshrink_out
+  passed | recorded 642/1124
+[643/1124] NTOPS-0643 functional_hardsigmoid
+  passed | recorded 643/1124
+[644/1124] NTOPS-0644 functional_hardsigmoid_out
+  passed | recorded 644/1124
+[645/1124] NTOPS-0645 functional_hardswish
+  passed | recorded 645/1124
+[646/1124] NTOPS-0646 functional_hardswish_out
+  passed | recorded 646/1124
+[647/1124] NTOPS-0647 functional_hardtanh
+  passed | recorded 647/1124
+[648/1124] NTOPS-0648 functional_hardtanh_out
+  passed | recorded 648/1124
+[649/1124] NTOPS-0649 functional_leaky_relu
+  passed | recorded 649/1124
+[650/1124] NTOPS-0650 functional_leaky_relu_out
+  passed | recorded 650/1124
+[651/1124] NTOPS-0651 functional_logsigmoid
+  passed | recorded 651/1124
+[652/1124] NTOPS-0652 functional_logsigmoid_out
+  passed | recorded 652/1124
+[653/1124] NTOPS-0653 functional_mish
+  passed | recorded 653/1124
+[654/1124] NTOPS-0654 functional_mish_out
+  passed | recorded 654/1124
+[655/1124] NTOPS-0655 functional_relu
+  passed | recorded 655/1124
+[656/1124] NTOPS-0656 functional_relu_out
+  passed | recorded 656/1124
+[657/1124] NTOPS-0657 functional_relu6
+  passed | recorded 657/1124
+[658/1124] NTOPS-0658 functional_relu6_out
+  passed | recorded 658/1124
+[659/1124] NTOPS-0659 functional_sigmoid
+  passed | recorded 659/1124
+[660/1124] NTOPS-0660 functional_sigmoid_out
+  passed | recorded 660/1124
+[661/1124] NTOPS-0661 functional_silu
+  passed | recorded 661/1124
+[662/1124] NTOPS-0662 functional_silu_out
+  passed | recorded 662/1124
+[663/1124] NTOPS-0663 functional_softplus
+  passed | recorded 663/1124
+[664/1124] NTOPS-0664 functional_softplus_out
+  passed | recorded 664/1124
+[665/1124] NTOPS-0665 functional_softshrink
+  passed | recorded 665/1124
+[666/1124] NTOPS-0666 functional_softshrink_out
+  passed | recorded 666/1124
+[667/1124] NTOPS-0667 functional_softsign
+  passed | recorded 667/1124
+[668/1124] NTOPS-0668 functional_softsign_out
+  passed | recorded 668/1124
+[669/1124] NTOPS-0669 functional_tanhshrink
+  passed | recorded 669/1124
+[670/1124] NTOPS-0670 functional_tanhshrink_out
+  passed | recorded 670/1124
+[671/1124] NTOPS-0671 functional_threshold
+  passed | recorded 671/1124
+[672/1124] NTOPS-0672 functional_threshold_out
+  passed | recorded 672/1124
+[673/1124] NTOPS-0673 ge
+  passed | recorded 673/1124
+[674/1124] NTOPS-0674 ge_out
+  passed | recorded 674/1124
+[675/1124] NTOPS-0675 ge_scalar
+  passed | recorded 675/1124
+[676/1124] NTOPS-0676 ge_scalar_left
+  passed | recorded 676/1124
+[677/1124] NTOPS-0677 ge_scalar_left_out
+  passed | recorded 677/1124
+[678/1124] NTOPS-0678 ge_scalar_out
+  passed | recorded 678/1124
+[679/1124] NTOPS-0679 gelu
+  passed | recorded 679/1124
+[680/1124] NTOPS-0680 gelu_
+  passed | recorded 680/1124
+[681/1124] NTOPS-0681 gelu_out
+  passed | recorded 681/1124
+[682/1124] NTOPS-0682 greater
+  passed | recorded 682/1124
+[683/1124] NTOPS-0683 greater_equal
+  passed | recorded 683/1124
+[684/1124] NTOPS-0684 greater_equal_out
+  passed | recorded 684/1124
+[685/1124] NTOPS-0685 greater_equal_scalar
+  passed | recorded 685/1124
+[686/1124] NTOPS-0686 greater_equal_scalar_left
+  passed | recorded 686/1124
+[687/1124] NTOPS-0687 greater_equal_scalar_left_out
+  passed | recorded 687/1124
+[688/1124] NTOPS-0688 greater_equal_scalar_out
+  passed | recorded 688/1124
+[689/1124] NTOPS-0689 greater_out
+  passed | recorded 689/1124
+[690/1124] NTOPS-0690 greater_scalar
+  passed | recorded 690/1124
+[691/1124] NTOPS-0691 greater_scalar_left
+  passed | recorded 691/1124
+[692/1124] NTOPS-0692 greater_scalar_left_out
+  passed | recorded 692/1124
+[693/1124] NTOPS-0693 greater_scalar_out
+  passed | recorded 693/1124
+[694/1124] NTOPS-0694 gt
+  passed | recorded 694/1124
+[695/1124] NTOPS-0695 gt_out
+  passed | recorded 695/1124
+[696/1124] NTOPS-0696 gt_scalar
+  passed | recorded 696/1124
+[697/1124] NTOPS-0697 gt_scalar_left
+  passed | recorded 697/1124
+[698/1124] NTOPS-0698 gt_scalar_left_out
+  passed | recorded 698/1124
+[699/1124] NTOPS-0699 gt_scalar_out
+  passed | recorded 699/1124
+[700/1124] NTOPS-0700 hardshrink
+  passed | recorded 700/1124
+[701/1124] NTOPS-0701 hardshrink_out
+  passed | recorded 701/1124
+[702/1124] NTOPS-0702 hardsigmoid
+  passed | recorded 702/1124
+[703/1124] NTOPS-0703 hardsigmoid_out
+  passed | recorded 703/1124
+[704/1124] NTOPS-0704 hardswish
+  passed | recorded 704/1124
+[705/1124] NTOPS-0705 hardswish_
+  passed | recorded 705/1124
+[706/1124] NTOPS-0706 hardswish_out
+  passed | recorded 706/1124
+[707/1124] NTOPS-0707 hardtanh
+  passed | recorded 707/1124
+[708/1124] NTOPS-0708 hardtanh_
+  passed | recorded 708/1124
+[709/1124] NTOPS-0709 hardtanh_out
+  passed | recorded 709/1124
+[710/1124] NTOPS-0710 hypot
+  passed | recorded 710/1124
+[711/1124] NTOPS-0711 hypot_out
+  passed | recorded 711/1124
+[712/1124] NTOPS-0712 hypot_scalar
+  passed | recorded 712/1124
+[713/1124] NTOPS-0713 hypot_scalar_left
+  passed | recorded 713/1124
+[714/1124] NTOPS-0714 hypot_scalar_left_out
+  passed | recorded 714/1124
+[715/1124] NTOPS-0715 hypot_scalar_out
+  passed | recorded 715/1124
+[716/1124] NTOPS-0716 isclose
+  passed | recorded 716/1124
+[717/1124] NTOPS-0717 isfinite
+  passed | recorded 717/1124
+[718/1124] NTOPS-0718 isinf
+  passed | recorded 718/1124
+[719/1124] NTOPS-0719 isnan
+  passed | recorded 719/1124
+[720/1124] NTOPS-0720 isneginf
+  passed | recorded 720/1124
+[721/1124] NTOPS-0721 le
+  passed | recorded 721/1124
+[722/1124] NTOPS-0722 le_out
+  passed | recorded 722/1124
+[723/1124] NTOPS-0723 le_scalar
+  passed | recorded 723/1124
+[724/1124] NTOPS-0724 le_scalar_left
+  passed | recorded 724/1124
+[725/1124] NTOPS-0725 le_scalar_left_out
+  passed | recorded 725/1124
+[726/1124] NTOPS-0726 le_scalar_out
+  passed | recorded 726/1124
+[727/1124] NTOPS-0727 leaky_relu
+  passed | recorded 727/1124
+[728/1124] NTOPS-0728 leaky_relu_
+  passed | recorded 728/1124
+[729/1124] NTOPS-0729 leaky_relu_out
+  passed | recorded 729/1124
+[730/1124] NTOPS-0730 lerp
+  passed | recorded 730/1124
+[731/1124] NTOPS-0731 lerp_out
+  passed | recorded 731/1124
+[732/1124] NTOPS-0732 less
+  passed | recorded 732/1124
+[733/1124] NTOPS-0733 less_equal
+  passed | recorded 733/1124
+[734/1124] NTOPS-0734 less_equal_out
+  passed | recorded 734/1124
+[735/1124] NTOPS-0735 less_equal_scalar
+  passed | recorded 735/1124
+[736/1124] NTOPS-0736 less_equal_scalar_left
+  passed | recorded 736/1124
+[737/1124] NTOPS-0737 less_equal_scalar_left_out
+  passed | recorded 737/1124
+[738/1124] NTOPS-0738 less_equal_scalar_out
+  passed | recorded 738/1124
+[739/1124] NTOPS-0739 less_out
+  passed | recorded 739/1124
+[740/1124] NTOPS-0740 less_scalar
+  passed | recorded 740/1124
+[741/1124] NTOPS-0741 less_scalar_left
+  passed | recorded 741/1124
+[742/1124] NTOPS-0742 less_scalar_left_out
+  passed | recorded 742/1124
+[743/1124] NTOPS-0743 less_scalar_out
+  passed | recorded 743/1124
+[744/1124] NTOPS-0744 log
+  passed | recorded 744/1124
+[745/1124] NTOPS-0745 log_out
+  passed | recorded 745/1124
+[746/1124] NTOPS-0746 log_sigmoid_out
+  passed | recorded 746/1124
+[747/1124] NTOPS-0747 log10
+  passed | recorded 747/1124
+[748/1124] NTOPS-0748 log10_
+  passed | recorded 748/1124
+[749/1124] NTOPS-0749 log10_out
+  passed | recorded 749/1124
+[750/1124] NTOPS-0750 log1p
+  passed | recorded 750/1124
+[751/1124] NTOPS-0751 log1p_
+  passed | recorded 751/1124
+[752/1124] NTOPS-0752 log1p_out
+  passed | recorded 752/1124
+[753/1124] NTOPS-0753 log2
+  passed | recorded 753/1124
+[754/1124] NTOPS-0754 log2_out
+  passed | recorded 754/1124
+[755/1124] NTOPS-0755 logaddexp
+  passed | recorded 755/1124
+[756/1124] NTOPS-0756 logaddexp_out
+  passed | recorded 756/1124
+[757/1124] NTOPS-0757 logaddexp_scalar
+  passed | recorded 757/1124
+[758/1124] NTOPS-0758 logaddexp_scalar_left
+  passed | recorded 758/1124
+[759/1124] NTOPS-0759 logaddexp_scalar_left_out
+  passed | recorded 759/1124
+[760/1124] NTOPS-0760 logaddexp_scalar_out
+  passed | recorded 760/1124
+[761/1124] NTOPS-0761 logical_and
+  passed | recorded 761/1124
+[762/1124] NTOPS-0762 logical_and_
+  passed | recorded 762/1124
+[763/1124] NTOPS-0763 logical_and_out
+  passed | recorded 763/1124
+[764/1124] NTOPS-0764 logical_and_scalar
+  passed | recorded 764/1124
+[765/1124] NTOPS-0765 logical_and_scalar_out
+  passed | recorded 765/1124
+[766/1124] NTOPS-0766 logical_not
+  passed | recorded 766/1124
+[767/1124] NTOPS-0767 logical_not_out
+  passed | recorded 767/1124
+[768/1124] NTOPS-0768 logical_or
+  passed | recorded 768/1124
+[769/1124] NTOPS-0769 logical_or_
+  passed | recorded 769/1124
+[770/1124] NTOPS-0770 logical_or_out
+  passed | recorded 770/1124
+[771/1124] NTOPS-0771 logical_or_scalar
+  passed | recorded 771/1124
+[772/1124] NTOPS-0772 logical_or_scalar_out
+  passed | recorded 772/1124
+[773/1124] NTOPS-0773 logical_xor
+  passed | recorded 773/1124
+[774/1124] NTOPS-0774 logical_xor_out
+  passed | recorded 774/1124
+[775/1124] NTOPS-0775 logical_xor_scalar
+  passed | recorded 775/1124
+[776/1124] NTOPS-0776 logical_xor_scalar_out
+  interrupted | recorded 776/1124
+Interrupted safely. Run the same command with --resume to continue.
+Plan verified: 1124 cases; selected 1124. Both baseline worktrees clean.
+GPU: MetaX C500; PyTorch 2.10.0+metax3.8.4.1; Triton 3.6.0
+[776/1124] NTOPS-0776 logical_xor_scalar_out
+  passed | recorded 776/1124
+[777/1124] NTOPS-0777 logit
+  interrupted | recorded 777/1124
+Interrupted safely. Run the same command with --resume to continue.
+Plan verified: 1124 cases; selected 1124. Both baseline worktrees clean.
+GPU: MetaX C500; PyTorch 2.10.0+metax3.8.4.1; Triton 3.6.0
+[777/1124] NTOPS-0777 logit
+  passed | recorded 777/1124
+[778/1124] NTOPS-0778 logit_
+  passed | recorded 778/1124
+[779/1124] NTOPS-0779 logit_out
+  passed | recorded 779/1124
+[780/1124] NTOPS-0780 logsigmoid
+  passed | recorded 780/1124
+[781/1124] NTOPS-0781 lt
+  passed | recorded 781/1124
+[782/1124] NTOPS-0782 lt_out
+  passed | recorded 782/1124
+[783/1124] NTOPS-0783 lt_scalar
+  passed | recorded 783/1124
+[784/1124] NTOPS-0784 lt_scalar_left
+  passed | recorded 784/1124
+[785/1124] NTOPS-0785 lt_scalar_left_out
+  passed | recorded 785/1124
+[786/1124] NTOPS-0786 lt_scalar_out
+  passed | recorded 786/1124
+[787/1124] NTOPS-0787 maximum
+  passed | recorded 787/1124
+[788/1124] NTOPS-0788 maximum_out
+  passed | recorded 788/1124
+[789/1124] NTOPS-0789 maximum_scalar
+  passed | recorded 789/1124
+[790/1124] NTOPS-0790 maximum_scalar_left
+  passed | recorded 790/1124
+[791/1124] NTOPS-0791 maximum_scalar_left_out
+  passed | recorded 791/1124
+[792/1124] NTOPS-0792 maximum_scalar_out
+  passed | recorded 792/1124
+[793/1124] NTOPS-0793 minimum
+  passed | recorded 793/1124
+[794/1124] NTOPS-0794 minimum_out
+  passed | recorded 794/1124
+[795/1124] NTOPS-0795 minimum_scalar
+  passed | recorded 795/1124
+[796/1124] NTOPS-0796 minimum_scalar_left
+  passed | recorded 796/1124
+[797/1124] NTOPS-0797 minimum_scalar_left_out
+  passed | recorded 797/1124
+[798/1124] NTOPS-0798 minimum_scalar_out
+  passed | recorded 798/1124
+[799/1124] NTOPS-0799 mish
+  passed | recorded 799/1124
+[800/1124] NTOPS-0800 mish_out
+  passed | recorded 800/1124
+[801/1124] NTOPS-0801 mul
+  passed | recorded 801/1124
+[802/1124] NTOPS-0802 mul_
+  passed | recorded 802/1124
+[803/1124] NTOPS-0803 mul_out
+  passed | recorded 803/1124
+[804/1124] NTOPS-0804 mul_scalar
+  passed | recorded 804/1124
+[805/1124] NTOPS-0805 mul_scalar_left
+  passed | recorded 805/1124
+[806/1124] NTOPS-0806 mul_scalar_left_out
+  passed | recorded 806/1124
+[807/1124] NTOPS-0807 mul_scalar_out
+  passed | recorded 807/1124
+[808/1124] NTOPS-0808 nan_to_num
+  passed | recorded 808/1124
+[809/1124] NTOPS-0809 nan_to_num_out
+  passed | recorded 809/1124
+[810/1124] NTOPS-0810 ne
+  passed | recorded 810/1124
+[811/1124] NTOPS-0811 ne_out
+  passed | recorded 811/1124
+[812/1124] NTOPS-0812 ne_scalar
+  passed | recorded 812/1124
+[813/1124] NTOPS-0813 ne_scalar_left
+  passed | recorded 813/1124
+[814/1124] NTOPS-0814 ne_scalar_left_out
+  passed | recorded 814/1124
+[815/1124] NTOPS-0815 ne_scalar_out
+  passed | recorded 815/1124
+[816/1124] NTOPS-0816 neg
+  passed | recorded 816/1124
+[817/1124] NTOPS-0817 neg_
+  passed | recorded 817/1124
+[818/1124] NTOPS-0818 neg_out
+  passed | recorded 818/1124
+[819/1124] NTOPS-0819 negative
+  passed | recorded 819/1124
+[820/1124] NTOPS-0820 negative_out
+  passed | recorded 820/1124
+[821/1124] NTOPS-0821 not_equal
+  passed | recorded 821/1124
+[822/1124] NTOPS-0822 not_equal_out
+  passed | recorded 822/1124
+[823/1124] NTOPS-0823 not_equal_scalar
+  passed | recorded 823/1124
+[824/1124] NTOPS-0824 not_equal_scalar_left
+  passed | recorded 824/1124
+[825/1124] NTOPS-0825 not_equal_scalar_left_out
+  passed | recorded 825/1124
+[826/1124] NTOPS-0826 not_equal_scalar_out
+  passed | recorded 826/1124
+[827/1124] NTOPS-0827 positive
+  passed | recorded 827/1124
+[828/1124] NTOPS-0828 positive_out
+  passed | recorded 828/1124
+[829/1124] NTOPS-0829 pow
+  passed | recorded 829/1124
+[830/1124] NTOPS-0830 pow_out
+  passed | recorded 830/1124
+[831/1124] NTOPS-0831 pow_scalar
+  passed | recorded 831/1124
+[832/1124] NTOPS-0832 pow_scalar_left
+  passed | recorded 832/1124
+[833/1124] NTOPS-0833 pow_scalar_left_out
+  passed | recorded 833/1124
+[834/1124] NTOPS-0834 pow_scalar_out
+  passed | recorded 834/1124
+[835/1124] NTOPS-0835 prelu
+  passed | recorded 835/1124
+[836/1124] NTOPS-0836 rad2deg
+  passed | recorded 836/1124
+[837/1124] NTOPS-0837 rad2deg_out
+  passed | recorded 837/1124
+[838/1124] NTOPS-0838 reciprocal
+  passed | recorded 838/1124
+[839/1124] NTOPS-0839 reciprocal_
+  passed | recorded 839/1124
+[840/1124] NTOPS-0840 reciprocal_out
+  passed | recorded 840/1124
+[841/1124] NTOPS-0841 relu
+  passed | recorded 841/1124
+[842/1124] NTOPS-0842 relu_
+  passed | recorded 842/1124
+[843/1124] NTOPS-0843 relu_out
+  passed | recorded 843/1124
+[844/1124] NTOPS-0844 relu6
+  passed | recorded 844/1124
+[845/1124] NTOPS-0845 relu6_out
+  passed | recorded 845/1124
+[846/1124] NTOPS-0846 remainder
+  passed | recorded 846/1124
+[847/1124] NTOPS-0847 remainder_
+  passed | recorded 847/1124
+[848/1124] NTOPS-0848 remainder_out
+  passed | recorded 848/1124
+[849/1124] NTOPS-0849 remainder_scalar
+  passed | recorded 849/1124
+[850/1124] NTOPS-0850 remainder_scalar_out
+  passed | recorded 850/1124
+[851/1124] NTOPS-0851 resolve_neg
+  passed | recorded 851/1124
+[852/1124] NTOPS-0852 round
+  passed | recorded 852/1124
+[853/1124] NTOPS-0853 round_out
+  passed | recorded 853/1124
+[854/1124] NTOPS-0854 rrelu
+  passed | recorded 854/1124
+[855/1124] NTOPS-0855 rrelu_
+  passed | recorded 855/1124
+[856/1124] NTOPS-0856 rsqrt
+  passed | recorded 856/1124
+[857/1124] NTOPS-0857 rsqrt_
+  passed | recorded 857/1124
+[858/1124] NTOPS-0858 rsqrt_out
+  passed | recorded 858/1124
+[859/1124] NTOPS-0859 rsub
+  passed | recorded 859/1124
+[860/1124] NTOPS-0860 selu
+  passed | recorded 860/1124
+[861/1124] NTOPS-0861 selu_
+  passed | recorded 861/1124
+[862/1124] NTOPS-0862 selu_out
+  passed | recorded 862/1124
+[863/1124] NTOPS-0863 sgn
+  passed | recorded 863/1124
+[864/1124] NTOPS-0864 sgn_
+  passed | recorded 864/1124
+[865/1124] NTOPS-0865 sgn_out
+  passed | recorded 865/1124
+[866/1124] NTOPS-0866 sigmoid
+  passed | recorded 866/1124
+[867/1124] NTOPS-0867 sigmoid_
+  passed | recorded 867/1124
+[868/1124] NTOPS-0868 sigmoid_out
+  passed | recorded 868/1124
+[869/1124] NTOPS-0869 sign
+  passed | recorded 869/1124
+[870/1124] NTOPS-0870 sign_out
+  passed | recorded 870/1124
+[871/1124] NTOPS-0871 signbit
+  passed | recorded 871/1124
+[872/1124] NTOPS-0872 signbit_out
+  passed | recorded 872/1124
+[873/1124] NTOPS-0873 silu
+  passed | recorded 873/1124
+[874/1124] NTOPS-0874 silu_
+  passed | recorded 874/1124
+[875/1124] NTOPS-0875 silu_out
+  passed | recorded 875/1124
+[876/1124] NTOPS-0876 sin
+  passed | recorded 876/1124
+[877/1124] NTOPS-0877 sin_
+  passed | recorded 877/1124
+[878/1124] NTOPS-0878 sin_out
+  passed | recorded 878/1124
+[879/1124] NTOPS-0879 sinh
+  passed | recorded 879/1124
+[880/1124] NTOPS-0880 sinh_
+  passed | recorded 880/1124
+[881/1124] NTOPS-0881 sinh_out
+  passed | recorded 881/1124
+[882/1124] NTOPS-0882 softplus
+  passed | recorded 882/1124
+[883/1124] NTOPS-0883 softplus_out
+  passed | recorded 883/1124
+[884/1124] NTOPS-0884 softshrink
+  passed | recorded 884/1124
+[885/1124] NTOPS-0885 softshrink_out
+  passed | recorded 885/1124
+[886/1124] NTOPS-0886 softsign
+  passed | recorded 886/1124
+[887/1124] NTOPS-0887 softsign_out
+  passed | recorded 887/1124
+[888/1124] NTOPS-0888 special_entr
+  passed | recorded 888/1124
+[889/1124] NTOPS-0889 special_entr_out
+  passed | recorded 889/1124
+[890/1124] NTOPS-0890 special_erf
+  passed | recorded 890/1124
+[891/1124] NTOPS-0891 special_erf_out
+  passed | recorded 891/1124
+[892/1124] NTOPS-0892 special_expit
+  passed | recorded 892/1124
+[893/1124] NTOPS-0893 special_expit_out
+  passed | recorded 893/1124
+[894/1124] NTOPS-0894 special_logit
+  passed | recorded 894/1124
+[895/1124] NTOPS-0895 special_logit_out
+  passed | recorded 895/1124
+[896/1124] NTOPS-0896 special_ndtr
+  passed | recorded 896/1124
+[897/1124] NTOPS-0897 special_ndtr_out
+  passed | recorded 897/1124
+[898/1124] NTOPS-0898 special_sinc
+  passed | recorded 898/1124
+[899/1124] NTOPS-0899 special_sinc_out
+  passed | recorded 899/1124
+[900/1124] NTOPS-0900 special_xlog1py
+  passed | recorded 900/1124
+[901/1124] NTOPS-0901 special_xlog1py_out
+  passed | recorded 901/1124
+[902/1124] NTOPS-0902 special_xlogy
+  passed | recorded 902/1124
+[903/1124] NTOPS-0903 special_xlogy_out
+  passed | recorded 903/1124
+[904/1124] NTOPS-0904 sqrt
+  passed | recorded 904/1124
+[905/1124] NTOPS-0905 sqrt_
+  passed | recorded 905/1124
+[906/1124] NTOPS-0906 sqrt_out
+  passed | recorded 906/1124
+[907/1124] NTOPS-0907 square
+  passed | recorded 907/1124
+[908/1124] NTOPS-0908 square_
+  passed | recorded 908/1124
+[909/1124] NTOPS-0909 square_out
+  passed | recorded 909/1124
+[910/1124] NTOPS-0910 sub
+  passed | recorded 910/1124
+[911/1124] NTOPS-0911 sub_
+  passed | recorded 911/1124
+[912/1124] NTOPS-0912 sub_out
+  passed | recorded 912/1124
+[913/1124] NTOPS-0913 sub_scalar
+  passed | recorded 913/1124
+[914/1124] NTOPS-0914 sub_scalar_left
+  passed | recorded 914/1124
+[915/1124] NTOPS-0915 sub_scalar_left_out
+  passed | recorded 915/1124
+[916/1124] NTOPS-0916 sub_scalar_out
+  passed | recorded 916/1124
+[917/1124] NTOPS-0917 tan
+  passed | recorded 917/1124
+[918/1124] NTOPS-0918 tan_
+  passed | recorded 918/1124
+[919/1124] NTOPS-0919 tan_out
+  passed | recorded 919/1124
+[920/1124] NTOPS-0920 tanh
+  passed | recorded 920/1124
+[921/1124] NTOPS-0921 tanh_
+  passed | recorded 921/1124
+[922/1124] NTOPS-0922 tanh_out
+  passed | recorded 922/1124
+[923/1124] NTOPS-0923 tanhshrink
+  passed | recorded 923/1124
+[924/1124] NTOPS-0924 tanhshrink_out
+  passed | recorded 924/1124
+[925/1124] NTOPS-0925 threshold
+  passed | recorded 925/1124
+[926/1124] NTOPS-0926 threshold_
+  passed | recorded 926/1124
+[927/1124] NTOPS-0927 threshold_out
+  passed | recorded 927/1124
+[928/1124] NTOPS-0928 true_divide
+  passed | recorded 928/1124
+[929/1124] NTOPS-0929 true_divide_
+  passed | recorded 929/1124
+[930/1124] NTOPS-0930 true_divide_out
+  passed | recorded 930/1124
+[931/1124] NTOPS-0931 true_divide_scalar
+  passed | recorded 931/1124
+[932/1124] NTOPS-0932 true_divide_scalar_left
+  passed | recorded 932/1124
+[933/1124] NTOPS-0933 true_divide_scalar_left_out
+  passed | recorded 933/1124
+[934/1124] NTOPS-0934 true_divide_scalar_out
+  passed | recorded 934/1124
+[935/1124] NTOPS-0935 trunc
+  passed | recorded 935/1124
+[936/1124] NTOPS-0936 trunc_divide
+  passed | recorded 936/1124
+[937/1124] NTOPS-0937 trunc_divide_
+  passed | recorded 937/1124
+[938/1124] NTOPS-0938 trunc_divide_out
+  passed | recorded 938/1124
+[939/1124] NTOPS-0939 trunc_divide_scalar
+  passed | recorded 939/1124
+[940/1124] NTOPS-0940 trunc_divide_scalar_out
+  passed | recorded 940/1124
+[941/1124] NTOPS-0941 trunc_out
+  passed | recorded 941/1124
+[942/1124] NTOPS-0942 where_scalar_other
+  passed | recorded 942/1124
+[943/1124] NTOPS-0943 where_scalar_self
+  passed | recorded 943/1124
+[944/1124] NTOPS-0944 where_self
+  passed | recorded 944/1124
+[945/1124] NTOPS-0945 where_self_out
+  passed | recorded 945/1124
+[946/1124] NTOPS-0946 zero
+  passed | recorded 946/1124
+[947/1124] NTOPS-0947 zero_
+  passed | recorded 947/1124
+[948/1124] NTOPS-0948 _safe_softmax
+  passed | recorded 948/1124
+[949/1124] NTOPS-0949 all_dim
+  passed | recorded 949/1124
+[950/1124] NTOPS-0950 all_dims
+  passed | recorded 950/1124
+[951/1124] NTOPS-0951 amax
+  NTOPS-0951 still running (30s)
+  passed | recorded 951/1124
+[952/1124] NTOPS-0952 amax_width16
+  passed | recorded 952/1124
+[953/1124] NTOPS-0953 amax_width32
+  passed | recorded 953/1124
+[954/1124] NTOPS-0954 amax_width64
+  passed | recorded 954/1124
+[955/1124] NTOPS-0955 amax_width8
+  passed | recorded 955/1124
+[956/1124] NTOPS-0956 amin_width16
+  passed | recorded 956/1124
+[957/1124] NTOPS-0957 amin_width32
+  passed | recorded 957/1124
+[958/1124] NTOPS-0958 amin_width64
+  passed | recorded 958/1124
+[959/1124] NTOPS-0959 amin_width8
+  passed | recorded 959/1124
+[960/1124] NTOPS-0960 aminmax
+  passed | recorded 960/1124
+[961/1124] NTOPS-0961 any
+  NTOPS-0961 still running (30s)
+  passed | recorded 961/1124
+[962/1124] NTOPS-0962 any_dim
+  passed | recorded 962/1124
+[963/1124] NTOPS-0963 any_dims
+  passed | recorded 963/1124
+[964/1124] NTOPS-0964 center_width16
+  passed | recorded 964/1124
+[965/1124] NTOPS-0965 center_width32
+  passed | recorded 965/1124
+[966/1124] NTOPS-0966 center_width64
+  passed | recorded 966/1124
+[967/1124] NTOPS-0967 center_width8
+  passed | recorded 967/1124
+[968/1124] NTOPS-0968 cosine_embedding_loss
+  passed | recorded 968/1124
+[969/1124] NTOPS-0969 cosine_similarity
+  passed | recorded 969/1124
+[970/1124] NTOPS-0970 cross_entropy
+  NTOPS-0970 still running (30s)
+  passed | recorded 970/1124
+[971/1124] NTOPS-0971 gumbel_softmax
+  passed | recorded 971/1124
+[972/1124] NTOPS-0972 l1_l2_ratio_width16
+  passed | recorded 972/1124
+[973/1124] NTOPS-0973 l1_l2_ratio_width32
+  passed | recorded 973/1124
+[974/1124] NTOPS-0974 l1_l2_ratio_width64
+  passed | recorded 974/1124
+[975/1124] NTOPS-0975 l1_l2_ratio_width8
+  passed | recorded 975/1124
+[976/1124] NTOPS-0976 l1_norm_width16
+  passed | recorded 976/1124
+[977/1124] NTOPS-0977 l1_norm_width32
+  passed | recorded 977/1124
+[978/1124] NTOPS-0978 l1_norm_width64
+  passed | recorded 978/1124
+[979/1124] NTOPS-0979 l1_norm_width8
+  passed | recorded 979/1124
+[980/1124] NTOPS-0980 l2_norm_eps_width16
+  passed | recorded 980/1124
+[981/1124] NTOPS-0981 l2_norm_eps_width32
+  passed | recorded 981/1124
+[982/1124] NTOPS-0982 l2_norm_eps_width64
+  passed | recorded 982/1124
+[983/1124] NTOPS-0983 l2_norm_eps_width8
+  passed | recorded 983/1124
+[984/1124] NTOPS-0984 l2_norm_width16
+  passed | recorded 984/1124
+[985/1124] NTOPS-0985 l2_norm_width32
+  passed | recorded 985/1124
+[986/1124] NTOPS-0986 l2_norm_width64
+  passed | recorded 986/1124
+[987/1124] NTOPS-0987 l2_norm_width8
+  passed | recorded 987/1124
+[988/1124] NTOPS-0988 log_mean_exp_width16
+  passed | recorded 988/1124
+[989/1124] NTOPS-0989 log_mean_exp_width32
+  passed | recorded 989/1124
+[990/1124] NTOPS-0990 log_mean_exp_width64
+  passed | recorded 990/1124
+[991/1124] NTOPS-0991 log_mean_exp_width8
+  passed | recorded 991/1124
+[992/1124] NTOPS-0992 log_softmax
+  passed | recorded 992/1124
+[993/1124] NTOPS-0993 log_softmax_width16
+  passed | recorded 993/1124
+[994/1124] NTOPS-0994 log_softmax_width32
+  passed | recorded 994/1124
+[995/1124] NTOPS-0995 log_softmax_width64
+  passed | recorded 995/1124
+[996/1124] NTOPS-0996 log_softmax_width8
+  passed | recorded 996/1124
+[997/1124] NTOPS-0997 logsumexp
+  passed | recorded 997/1124
+[998/1124] NTOPS-0998 logsumexp_width16
+  passed | recorded 998/1124
+[999/1124] NTOPS-0999 logsumexp_width32
+  passed | recorded 999/1124
+[1000/1124] NTOPS-1000 logsumexp_width64
+  passed | recorded 1000/1124
+[1001/1124] NTOPS-1001 logsumexp_width8
+  passed | recorded 1001/1124
+[1002/1124] NTOPS-1002 max
+  passed | recorded 1002/1124
+[1003/1124] NTOPS-1003 max_abs_width16
+  passed | recorded 1003/1124
+[1004/1124] NTOPS-1004 max_abs_width32
+  passed | recorded 1004/1124
+[1005/1124] NTOPS-1005 max_abs_width64
+  passed | recorded 1005/1124
+[1006/1124] NTOPS-1006 max_abs_width8
+  passed | recorded 1006/1124
+[1007/1124] NTOPS-1007 max_dim
+  passed | recorded 1007/1124
+[1008/1124] NTOPS-1008 max_keepdim_width16
+  passed | recorded 1008/1124
+[1009/1124] NTOPS-1009 max_keepdim_width32
+  passed | recorded 1009/1124
+[1010/1124] NTOPS-1010 max_keepdim_width64
+  passed | recorded 1010/1124
+[1011/1124] NTOPS-1011 max_keepdim_width8
+  passed | recorded 1011/1124
+[1012/1124] NTOPS-1012 max_width16
+  passed | recorded 1012/1124
+[1013/1124] NTOPS-1013 max_width32
+  passed | recorded 1013/1124
+[1014/1124] NTOPS-1014 max_width64
+  passed | recorded 1014/1124
+[1015/1124] NTOPS-1015 max_width8
+  passed | recorded 1015/1124
+[1016/1124] NTOPS-1016 mean
+  passed | recorded 1016/1124
+[1017/1124] NTOPS-1017 mean_abs_width16
+  passed | recorded 1017/1124
+[1018/1124] NTOPS-1018 mean_abs_width32
+  passed | recorded 1018/1124
+[1019/1124] NTOPS-1019 mean_abs_width64
+  passed | recorded 1019/1124
+[1020/1124] NTOPS-1020 mean_abs_width8
+  passed | recorded 1020/1124
+[1021/1124] NTOPS-1021 mean_dim
+  passed | recorded 1021/1124
+[1022/1124] NTOPS-1022 mean_dim_comm
+  passed | recorded 1022/1124
+[1023/1124] NTOPS-1023 mean_keepdim_width16
+  passed | recorded 1023/1124
+[1024/1124] NTOPS-1024 mean_keepdim_width32
+  passed | recorded 1024/1124
+[1025/1124] NTOPS-1025 mean_keepdim_width64
+  passed | recorded 1025/1124
+[1026/1124] NTOPS-1026 mean_keepdim_width8
+  passed | recorded 1026/1124
+[1027/1124] NTOPS-1027 mean_relu_width16
+  passed | recorded 1027/1124
+[1028/1124] NTOPS-1028 mean_relu_width32
+  passed | recorded 1028/1124
+[1029/1124] NTOPS-1029 mean_relu_width64
+  passed | recorded 1029/1124
+[1030/1124] NTOPS-1030 mean_relu_width8
+  passed | recorded 1030/1124
+[1031/1124] NTOPS-1031 mean_sigmoid_width16
+  passed | recorded 1031/1124
+[1032/1124] NTOPS-1032 mean_sigmoid_width32
+  passed | recorded 1032/1124
+[1033/1124] NTOPS-1033 mean_sigmoid_width64
+  passed | recorded 1033/1124
+[1034/1124] NTOPS-1034 mean_sigmoid_width8
+  passed | recorded 1034/1124
+[1035/1124] NTOPS-1035 mean_square_width16
+  passed | recorded 1035/1124
+[1036/1124] NTOPS-1036 mean_square_width32
+  passed | recorded 1036/1124
+[1037/1124] NTOPS-1037 mean_square_width64
+  passed | recorded 1037/1124
+[1038/1124] NTOPS-1038 mean_square_width8
+  passed | recorded 1038/1124
+[1039/1124] NTOPS-1039 mean_width16
+  passed | recorded 1039/1124
+[1040/1124] NTOPS-1040 mean_width32
+  passed | recorded 1040/1124
+[1041/1124] NTOPS-1041 mean_width64
+  passed | recorded 1041/1124
+[1042/1124] NTOPS-1042 mean_width8
+  passed | recorded 1042/1124
+[1043/1124] NTOPS-1043 min
+  passed | recorded 1043/1124
+[1044/1124] NTOPS-1044 min_dim
+  passed | recorded 1044/1124
+[1045/1124] NTOPS-1045 min_keepdim_width16
+  passed | recorded 1045/1124
+[1046/1124] NTOPS-1046 min_keepdim_width32
+  passed | recorded 1046/1124
+[1047/1124] NTOPS-1047 min_keepdim_width64
+  passed | recorded 1047/1124
+[1048/1124] NTOPS-1048 min_keepdim_width8
+  passed | recorded 1048/1124
+[1049/1124] NTOPS-1049 min_width16
+  passed | recorded 1049/1124
+[1050/1124] NTOPS-1050 min_width32
+  passed | recorded 1050/1124
+[1051/1124] NTOPS-1051 min_width64
+  passed | recorded 1051/1124
+[1052/1124] NTOPS-1052 min_width8
+  passed | recorded 1052/1124
+[1053/1124] NTOPS-1053 multi_margin_loss
+  passed | recorded 1053/1124
+[1054/1124] NTOPS-1054 multilabel_margin_loss
+  NTOPS-1054 still running (30s)
+  passed | recorded 1054/1124
+[1055/1124] NTOPS-1055 nll_loss
+  passed | recorded 1055/1124
+[1056/1124] NTOPS-1056 normalize
+  passed | recorded 1056/1124
+[1057/1124] NTOPS-1057 normalize_l2_width16
+  passed | recorded 1057/1124
+[1058/1124] NTOPS-1058 normalize_l2_width32
+  passed | recorded 1058/1124
+[1059/1124] NTOPS-1059 normalize_l2_width64
+  passed | recorded 1059/1124
+[1060/1124] NTOPS-1060 normalize_l2_width8
+  passed | recorded 1060/1124
+[1061/1124] NTOPS-1061 normalize_rms_width16
+  passed | recorded 1061/1124
+[1062/1124] NTOPS-1062 normalize_rms_width32
+  passed | recorded 1062/1124
+[1063/1124] NTOPS-1063 normalize_rms_width64
+  passed | recorded 1063/1124
+[1064/1124] NTOPS-1064 normalize_rms_width8
+  passed | recorded 1064/1124
+[1065/1124] NTOPS-1065 pairwise_distance
+  passed | recorded 1065/1124
+[1066/1124] NTOPS-1066 pdist
+  passed | recorded 1066/1124
+[1067/1124] NTOPS-1067 range_width16
+  passed | recorded 1067/1124
+[1068/1124] NTOPS-1068 range_width32
+  passed | recorded 1068/1124
+[1069/1124] NTOPS-1069 range_width64
+  passed | recorded 1069/1124
+[1070/1124] NTOPS-1070 range_width8
+  passed | recorded 1070/1124
+[1071/1124] NTOPS-1071 rms_width16
+  passed | recorded 1071/1124
+[1072/1124] NTOPS-1072 rms_width32
+  passed | recorded 1072/1124
+[1073/1124] NTOPS-1073 rms_width64
+  passed | recorded 1073/1124
+[1074/1124] NTOPS-1074 rms_width8
+  passed | recorded 1074/1124
+[1075/1124] NTOPS-1075 scaled_softmax
+  passed | recorded 1075/1124
+[1076/1124] NTOPS-1076 softmax
+  passed | recorded 1076/1124
+[1077/1124] NTOPS-1077 softmax_entropy_width16
+  passed | recorded 1077/1124
+[1078/1124] NTOPS-1078 softmax_entropy_width32
+  passed | recorded 1078/1124
+[1079/1124] NTOPS-1079 softmax_entropy_width64
+  passed | recorded 1079/1124
+[1080/1124] NTOPS-1080 softmax_entropy_width8
+  passed | recorded 1080/1124
+[1081/1124] NTOPS-1081 softmax_width16
+  passed | recorded 1081/1124
+[1082/1124] NTOPS-1082 softmax_width32
+  passed | recorded 1082/1124
+[1083/1124] NTOPS-1083 softmax_width64
+  passed | recorded 1083/1124
+[1084/1124] NTOPS-1084 softmax_width8
+  passed | recorded 1084/1124
+[1085/1124] NTOPS-1085 softmin
+  passed | recorded 1085/1124
+[1086/1124] NTOPS-1086 std
+  passed | recorded 1086/1124
+[1087/1124] NTOPS-1087 std_width16
+  passed | recorded 1087/1124
+[1088/1124] NTOPS-1088 std_width32
+  passed | recorded 1088/1124
+[1089/1124] NTOPS-1089 std_width64
+  passed | recorded 1089/1124
+[1090/1124] NTOPS-1090 std_width8
+  passed | recorded 1090/1124
+[1091/1124] NTOPS-1091 sum
+  passed | recorded 1091/1124
+[1092/1124] NTOPS-1092 sum_abs_width16
+  passed | recorded 1092/1124
+[1093/1124] NTOPS-1093 sum_abs_width32
+  passed | recorded 1093/1124
+[1094/1124] NTOPS-1094 sum_abs_width64
+  passed | recorded 1094/1124
+[1095/1124] NTOPS-1095 sum_abs_width8
+  passed | recorded 1095/1124
+[1096/1124] NTOPS-1096 sum_exp_width16
+  passed | recorded 1096/1124
+[1097/1124] NTOPS-1097 sum_exp_width32
+  passed | recorded 1097/1124
+[1098/1124] NTOPS-1098 sum_exp_width64
+  passed | recorded 1098/1124
+[1099/1124] NTOPS-1099 sum_exp_width8
+  passed | recorded 1099/1124
+[1100/1124] NTOPS-1100 sum_keepdim_width16
+  passed | recorded 1100/1124
+[1101/1124] NTOPS-1101 sum_keepdim_width32
+  passed | recorded 1101/1124
+[1102/1124] NTOPS-1102 sum_keepdim_width64
+  passed | recorded 1102/1124
+[1103/1124] NTOPS-1103 sum_keepdim_width8
+  passed | recorded 1103/1124
+[1104/1124] NTOPS-1104 sum_sigmoid_width16
+  passed | recorded 1104/1124
+[1105/1124] NTOPS-1105 sum_sigmoid_width32
+  passed | recorded 1105/1124
+[1106/1124] NTOPS-1106 sum_sigmoid_width64
+  passed | recorded 1106/1124
+[1107/1124] NTOPS-1107 sum_sigmoid_width8
+  passed | recorded 1107/1124
+[1108/1124] NTOPS-1108 sum_square_width16
+  passed | recorded 1108/1124
+[1109/1124] NTOPS-1109 sum_square_width32
+  passed | recorded 1109/1124
+[1110/1124] NTOPS-1110 sum_square_width64
+  passed | recorded 1110/1124
+[1111/1124] NTOPS-1111 sum_square_width8
+  passed | recorded 1111/1124
+[1112/1124] NTOPS-1112 sum_width16
+  passed | recorded 1112/1124
+[1113/1124] NTOPS-1113 sum_width32
+  passed | recorded 1113/1124
+[1114/1124] NTOPS-1114 sum_width64
+  passed | recorded 1114/1124
+[1115/1124] NTOPS-1115 sum_width8
+  passed | recorded 1115/1124
+[1116/1124] NTOPS-1116 triplet_margin_loss
+  passed | recorded 1116/1124
+[1117/1124] NTOPS-1117 triplet_margin_with_distance_loss
+  passed | recorded 1117/1124
+[1118/1124] NTOPS-1118 var
+  passed | recorded 1118/1124
+[1119/1124] NTOPS-1119 var_mean
+  passed | recorded 1119/1124
+[1120/1124] NTOPS-1120 variance_width16
+  passed | recorded 1120/1124
+[1121/1124] NTOPS-1121 variance_width32
+  passed | recorded 1121/1124
+[1122/1124] NTOPS-1122 variance_width64
+  passed | recorded 1122/1124
+[1123/1124] NTOPS-1123 variance_width8
+  passed | recorded 1123/1124
+[1124/1124] NTOPS-1124 vector_norm
+  NTOPS-1124 still running (30s)
+  passed | recorded 1124/1124
+{
+  "updated_at": "2026-12-31T15:36:14.917112+00:00",
+  "scope": "linked-spec correctness; no latency measurements",
+  "planned": 1124,
+  "recorded": 1124,
+  "remaining": 0,
+  "status_counts": {
+    "correctness_failed": 2,
+    "passed": 1122
+  },
+  "numeric_check_passed": 1122,
+  "configuration_matched": 1122,
+  "memory_scope": "PyTorch allocator peaks, not total device memory consumption"
+}

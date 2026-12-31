@@ -1,0 +1,2 @@
+Worker pid=79293 process_group=79293
+gate_gelu_mul_add status= implemented_ninetoothed passed= True max_abs_error= 2.384185791015625e-07

@@ -1,0 +1,3 @@
+Worker pid=107597 process_group=107597
+l2_norm_width64 dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07
+l2_norm_width64 dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

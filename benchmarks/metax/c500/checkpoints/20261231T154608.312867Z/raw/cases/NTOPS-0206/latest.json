@@ -1,0 +1,334 @@
+{
+  "case_id": "NTOPS-0206",
+  "operator": "layer_norm_softplus",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (2048, 32)；#2 (32,)；#3 (32,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/layer_norm_softplus.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/layer_norm_softplus.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.layer_norm_softplus",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/layer_norm_softplus.py",
+  "source_row": 212,
+  "source_cells": {
+    "B": "NTOPS-0206",
+    "C": "fused/general",
+    "D": "layer_norm_softplus",
+    "E": "六平台",
+    "F": "#1 (2048, 32)；#2 (32,)；#3 (32,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/layer_norm_softplus.py"
+  },
+  "expected_input_shapes": [
+    [
+      2048,
+      32
+    ],
+    [
+      32
+    ],
+    [
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 262400,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T07:56:14.376952+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              2048,
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 262144,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 128,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              32
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 128,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              2048,
+              32
+            ],
+            [
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "actual": [
+            [
+              2048,
+              32
+            ],
+            [
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    },
+    {
+      "status": "mismatch",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              2048,
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 524288,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 256,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              64
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 256,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              2048,
+              32
+            ],
+            [
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "actual": [
+            [
+              2048,
+              64
+            ],
+            [
+              64
+            ],
+            [
+              64
+            ]
+          ],
+          "status": "mismatch",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          2048,
+          32
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          2048,
+          32
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          2048,
+          64
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          2048,
+          64
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 118725,
+  "process_group": 118725,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/fused/general/layer_norm_softplus.py",
+  "spec_sha256": "c55b072a3847dc80e7e8ad331fedd62daef5ae2be0883337a9152ee472846400",
+  "check_parameters": {
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "additional_spec_cases": 1,
+  "peak_allocated_bytes": 3671040,
+  "peak_reserved_bytes": 4194304,
+  "host_peak_rss_bytes": 9403199488,
+  "wall_seconds": 18.175796683877707,
+  "finished_at": "2026-12-31T07:56:32.552822+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0206/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 28.469865046441555,
+  "timeout_seconds": 300
+}

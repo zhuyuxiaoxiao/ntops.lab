@@ -1,0 +1,2 @@
+Worker pid=88318 process_group=88318
+gate_logsigmoid_add_mul status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07
