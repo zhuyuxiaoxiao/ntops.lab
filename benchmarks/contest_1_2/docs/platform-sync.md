@@ -27,6 +27,20 @@ ntops.lab   baseline 17b1dbd602fbbc84f35a5d37849becf6d8d72532
 
 ## 本地 NVIDIA 电脑：首次推送
 
+本机 SSH 配置已提供 `github-zhuyuxiaoxiao`，选择该账号的独立密钥。
+本地两个 `personal` 地址使用这个别名，例如
+`git@github-zhuyuxiaoxiao:zhuyuxiaoxiao/ninetoothed.git`。
+若提示权限拒绝且账号是其他用户，先检查 SSH 身份；`git user.name` 只控制
+提交作者，不决定 SSH 登录身份。可在本机执行：
+
+```bash
+ssh -T git@github-zhuyuxiaoxiao
+```
+
+欢迎信息应显示 `Hi zhuyuxiaoxiao!`。该检查成功时 GitHub 仍可能返回退出码 1，
+以欢迎信息判断。这个 SSH 别名仅适用于已配置它的本机；云端仍按下面的实际
+账号配置认证。
+
 下面仅在本地电脑执行。当前初始 Ascend/MetaX 引用只包含对应 baseline；
 Ascend 的云端改动必须由云端另行提交。NVIDIA 的 ntops.lab 分支包含本目录资料。
 
