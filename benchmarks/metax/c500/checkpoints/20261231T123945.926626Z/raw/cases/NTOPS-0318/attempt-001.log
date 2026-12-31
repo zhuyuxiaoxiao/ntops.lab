@@ -1,0 +1,2 @@
+Worker pid=174295 process_group=174295
+cudnn_convolution status= implemented_ninetoothed passed= True max_abs_error= 0.0

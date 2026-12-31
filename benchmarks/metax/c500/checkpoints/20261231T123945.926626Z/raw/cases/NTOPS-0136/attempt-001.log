@@ -1,0 +1,2 @@
+Worker pid=84374 process_group=84374
+gate_hardswish_mul_add status= implemented_ninetoothed passed= True max_abs_error= 2.384185791015625e-07

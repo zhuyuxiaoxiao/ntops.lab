@@ -1,0 +1,2 @@
+Worker pid=64023 process_group=64023
+fused_gemm_bias_relu status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

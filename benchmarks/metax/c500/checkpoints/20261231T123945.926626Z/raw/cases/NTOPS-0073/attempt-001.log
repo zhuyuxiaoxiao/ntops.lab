@@ -1,0 +1,2 @@
+Worker pid=42341 process_group=42341
+fused_addmm_bias_gelu status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

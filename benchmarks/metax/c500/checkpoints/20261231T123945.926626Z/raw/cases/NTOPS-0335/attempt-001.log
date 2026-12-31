@@ -1,0 +1,3 @@
+Worker pid=184548 process_group=184548
+max_unpool2d size= (16, 16) status= implemented_ninetoothed passed= True max_abs_error= 0.0
+max_unpool2d size= (14, 20) status= implemented_ninetoothed passed= True max_abs_error= 0.0

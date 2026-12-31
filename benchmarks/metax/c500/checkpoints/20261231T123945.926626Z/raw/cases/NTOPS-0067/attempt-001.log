@@ -1,0 +1,2 @@
+Worker pid=38723 process_group=38723
+flash_attention_scaled_causal status= implemented_ninetoothed passed= True max_abs_error= 0.000244140625

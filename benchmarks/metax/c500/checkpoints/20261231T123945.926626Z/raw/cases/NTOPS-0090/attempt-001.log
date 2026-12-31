@@ -1,0 +1,2 @@
+Worker pid=54639 process_group=54639
+fused_addmm_bias_tanhshrink status= implemented_ninetoothed passed= True max_abs_error= 0.0029296875

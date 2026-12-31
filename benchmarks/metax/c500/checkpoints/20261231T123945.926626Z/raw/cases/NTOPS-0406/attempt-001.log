@@ -1,0 +1,2 @@
+Worker pid=226864 process_group=226864
+addmm_tanhshrink status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

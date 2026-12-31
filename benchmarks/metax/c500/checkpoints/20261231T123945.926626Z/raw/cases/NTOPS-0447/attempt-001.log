@@ -1,0 +1,2 @@
+Worker pid=256037 process_group=256037
+gemm_bias_relu6 status= implemented_ninetoothed passed= True max_abs_error= 0.001953125

@@ -1,0 +1,3 @@
+Worker pid=32345 process_group=32345
+add_rms_norm_logsigmoid hidden= 32 status= implemented_ninetoothed passed= True max_abs_error= 3.5762786865234375e-07
+add_rms_norm_logsigmoid hidden= 64 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

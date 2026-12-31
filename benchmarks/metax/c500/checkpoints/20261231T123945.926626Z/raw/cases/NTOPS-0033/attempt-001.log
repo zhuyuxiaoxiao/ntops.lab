@@ -1,0 +1,3 @@
+Worker pid=29214 process_group=29214
+add_layer_norm_tanh hidden= 32 status= implemented_ninetoothed passed= True max_abs_error= 2.384185791015625e-07
+add_layer_norm_tanh hidden= 64 status= implemented_ninetoothed passed= True max_abs_error= 2.980232238769531e-07

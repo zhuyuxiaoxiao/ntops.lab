@@ -1,0 +1,3 @@
+Worker pid=21663 process_group=21663
+one_hot num_classes= 16 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+one_hot num_classes= 23 status= implemented_ninetoothed passed= True max_abs_error= 0.0

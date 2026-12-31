@@ -1,0 +1,2 @@
+Worker pid=37797 process_group=37797
+flash_attention_qkvpacked status= implemented_ninetoothed passed= True max_abs_error= 6.103515625e-05

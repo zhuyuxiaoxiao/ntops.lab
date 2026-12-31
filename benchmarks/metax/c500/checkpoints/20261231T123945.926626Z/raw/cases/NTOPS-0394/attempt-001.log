@@ -1,0 +1,2 @@
+Worker pid=218213 process_group=218213
+addmm_hardsigmoid status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

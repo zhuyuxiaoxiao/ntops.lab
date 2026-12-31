@@ -1,0 +1,3 @@
+Worker pid=285634 process_group=285634
+group_norm dim= 64 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07
+group_norm dim= 32 status= implemented_ninetoothed passed= True max_abs_error= 4.76837158203125e-07

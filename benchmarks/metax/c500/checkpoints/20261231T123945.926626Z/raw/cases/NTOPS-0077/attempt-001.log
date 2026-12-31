@@ -1,0 +1,2 @@
+Worker pid=45252 process_group=45252
+fused_addmm_bias_hardtanh status= implemented_ninetoothed passed= True max_abs_error= 0.0009765625

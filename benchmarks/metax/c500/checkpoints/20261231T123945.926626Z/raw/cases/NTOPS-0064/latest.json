@@ -1,0 +1,168 @@
+{
+  "case_id": "NTOPS-0064",
+  "operator": "flash_attention_qkvpacked",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "(1, 2, 128, 3, 64)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/flash_attention_qkvpacked.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/flash_attention_qkvpacked.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.flash_attention_qkvpacked",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/flash_attention_qkvpacked.py",
+  "source_row": 70,
+  "source_cells": {
+    "B": "NTOPS-0064",
+    "C": "fused/general",
+    "D": "flash_attention_qkvpacked",
+    "E": "六平台",
+    "F": "(1, 2, 128, 3, 64)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/flash_attention_qkvpacked.py"
+  },
+  "expected_input_shapes": [
+    [
+      1,
+      2,
+      128,
+      3,
+      64
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 98304,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T06:44:50.317688+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1,
+              2,
+              128,
+              3,
+              64
+            ],
+            "dtype": "float16",
+            "stride": [
+              49152,
+              24576,
+              192,
+              64,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 98304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1,
+              2,
+              128,
+              3,
+              64
+            ]
+          ],
+          "actual": [
+            [
+              1,
+              2,
+              128,
+              3,
+              64
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16"
+          ],
+          "actual": [
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1,
+          2,
+          128,
+          64
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1,
+          2,
+          128,
+          64
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 37797,
+  "process_group": 37797,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/fused/general/flash_attention_qkvpacked.py",
+  "spec_sha256": "e2ce96bdcd06b06599785286b56e67dfece82f319addcc3a7859d762ba03d6fe",
+  "check_parameters": {
+    "atol": 0.025,
+    "rtol": 0.025
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 1895424,
+  "peak_reserved_bytes": 25165824,
+  "host_peak_rss_bytes": 9451819008,
+  "wall_seconds": 22.22075624205172,
+  "finished_at": "2026-12-31T06:45:12.538526+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0064/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 32.567660802043974,
+  "timeout_seconds": 300
+}

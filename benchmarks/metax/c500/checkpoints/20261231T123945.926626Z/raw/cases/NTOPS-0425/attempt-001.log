@@ -1,0 +1,2 @@
+Worker pid=240543 process_group=240543
+bmm_sigmoid status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

@@ -1,0 +1,169 @@
+{
+  "case_id": "NTOPS-0159",
+  "operator": "gate_sigmoid_mul",
+  "category": "fused/general",
+  "platform": "六平台",
+  "input_shapes": "#1 (1048576,)；#2 (1048576,)",
+  "dtypes": "float32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/gate_sigmoid_mul.py",
+  "spec_file": "src/ntops_lab/testing/specs/fused/general/gate_sigmoid_mul.py",
+  "spec_module": "ntops_lab.testing.specs.fused.general.gate_sigmoid_mul",
+  "kernel_file": "src/ntops_lab/kernels/fused/general/gate_sigmoid_mul.py",
+  "source_row": 165,
+  "source_cells": {
+    "B": "NTOPS-0159",
+    "C": "fused/general",
+    "D": "gate_sigmoid_mul",
+    "E": "六平台",
+    "F": "#1 (1048576,)；#2 (1048576,)",
+    "G": "float32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/fused/general/gate_sigmoid_mul.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ],
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float32",
+    "float32"
+  ],
+  "declared_input_tensor_bytes": 8388608,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T07:34:16.981075+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "float32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float32",
+            "float32"
+          ],
+          "actual": [
+            "float32",
+            "float32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.float32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 97377,
+  "process_group": 97377,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/fused/general/gate_sigmoid_mul.py",
+  "spec_sha256": "40095142f198d5c7d9377e6383a4ea4e8c8cd62f1d9f1cccb0135e33fce1cab4",
+  "check_parameters": {
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 33554432,
+  "peak_reserved_bytes": 48234496,
+  "host_peak_rss_bytes": 9386266624,
+  "wall_seconds": 17.829991231672466,
+  "finished_at": "2026-12-31T07:34:34.811129+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0159/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 27.467942603863776,
+  "timeout_seconds": 300
+}

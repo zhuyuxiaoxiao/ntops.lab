@@ -1,0 +1,239 @@
+{
+  "case_id": "NTOPS-0007",
+  "operator": "one_hot",
+  "category": "creation",
+  "platform": "六平台",
+  "input_shapes": "(8192,)",
+  "dtypes": "int64",
+  "parameters": "连续；num_classes=16",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/creation/one_hot.py",
+  "spec_file": "src/ntops_lab/testing/specs/creation/one_hot.py",
+  "spec_module": "ntops_lab.testing.specs.creation.one_hot",
+  "kernel_file": "src/ntops_lab/kernels/creation/one_hot.py",
+  "source_row": 13,
+  "source_cells": {
+    "B": "NTOPS-0007",
+    "C": "creation",
+    "D": "one_hot",
+    "E": "六平台",
+    "F": "(8192,)",
+    "G": "int64",
+    "H": "连续；num_classes=16",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/creation/one_hot.py"
+  },
+  "expected_input_shapes": [
+    [
+      8192
+    ]
+  ],
+  "expected_input_dtypes": [
+    "int64"
+  ],
+  "declared_input_tensor_bytes": 65536,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T06:17:20.162536+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              8192
+            ],
+            "dtype": "int64",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 65536,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              8192
+            ]
+          ],
+          "actual": [
+            [
+              8192
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "int64"
+          ],
+          "actual": [
+            "int64"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "make_inputs.num_classes",
+          "expected": 16,
+          "actual": 16,
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    },
+    {
+      "status": "mismatch",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              8192
+            ],
+            "dtype": "int64",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 65536,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              8192
+            ]
+          ],
+          "actual": [
+            [
+              8192
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "int64"
+          ],
+          "actual": [
+            "int64"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true
+          ],
+          "actual": [
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "make_inputs.num_classes",
+          "expected": 16,
+          "actual": 23,
+          "status": "mismatch",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          8192,
+          16
+        ],
+        "dtype": "torch.int64"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          8192,
+          16
+        ],
+        "dtype": "torch.int64"
+      }
+    },
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          8192,
+          23
+        ],
+        "dtype": "torch.int64"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          8192,
+          23
+        ],
+        "dtype": "torch.int64"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 21663,
+  "process_group": 21663,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/creation/one_hot.py",
+  "spec_sha256": "7a4c1648468e385c8ed44cdde8aa1d54d646543b073d1f63416954aa7a00d803",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 1,
+  "peak_allocated_bytes": 4128768,
+  "peak_reserved_bytes": 25165824,
+  "host_peak_rss_bytes": 9381597184,
+  "wall_seconds": 16.681567894294858,
+  "finished_at": "2026-12-31T06:17:36.844160+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0007/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 26.76642781496048,
+  "timeout_seconds": 300
+}

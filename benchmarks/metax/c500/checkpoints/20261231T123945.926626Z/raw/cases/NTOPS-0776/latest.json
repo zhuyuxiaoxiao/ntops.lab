@@ -1,0 +1,40 @@
+{
+  "case_id": "NTOPS-0776",
+  "operator": "logical_xor_scalar_out",
+  "category": "pointwise",
+  "platform": "六平台",
+  "input_shapes": "(1048576,)",
+  "dtypes": "int32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/logical_xor_scalar_out.py",
+  "spec_file": "src/ntops_lab/testing/specs/pointwise/logical_xor_scalar_out.py",
+  "spec_module": "ntops_lab.testing.specs.pointwise.logical_xor_scalar_out",
+  "kernel_file": "src/ntops_lab/kernels/pointwise/logical_xor_scalar_out.py",
+  "source_row": 782,
+  "source_cells": {
+    "B": "NTOPS-0776",
+    "C": "pointwise",
+    "D": "logical_xor_scalar_out",
+    "E": "六平台",
+    "F": "(1048576,)",
+    "G": "int32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/logical_xor_scalar_out.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "int32"
+  ],
+  "declared_input_tensor_bytes": 4194304,
+  "status": "interrupted",
+  "error_type": "interrupted",
+  "error": "Worker interrupted; per-case limit 300s",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0776/attempt-001.log",
+  "exit_code": -15,
+  "process_wall_seconds": 7.002045847475529,
+  "timeout_seconds": 300
+}

@@ -1,0 +1,2 @@
+Worker pid=36379 process_group=36379
+flash_attention status= implemented_ninetoothed passed= True max_abs_error= 6.103515625e-05

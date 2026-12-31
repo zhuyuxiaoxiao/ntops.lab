@@ -1,0 +1,2 @@
+Worker pid=69074 process_group=69074
+fused_gemm_bias_square status= implemented_ninetoothed passed= True max_abs_error= 0.0001220703125

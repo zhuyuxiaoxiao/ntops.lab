@@ -1,0 +1,169 @@
+{
+  "case_id": "NTOPS-0528",
+  "operator": "bitwise_and_out",
+  "category": "pointwise",
+  "platform": "六平台",
+  "input_shapes": "#1 (1048576,)；#2 (1048576,)",
+  "dtypes": "int32",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/bitwise_and_out.py",
+  "spec_file": "src/ntops_lab/testing/specs/pointwise/bitwise_and_out.py",
+  "spec_module": "ntops_lab.testing.specs.pointwise.bitwise_and_out",
+  "kernel_file": "src/ntops_lab/kernels/pointwise/bitwise_and_out.py",
+  "source_row": 534,
+  "source_cells": {
+    "B": "NTOPS-0528",
+    "C": "pointwise",
+    "D": "bitwise_and_out",
+    "E": "六平台",
+    "F": "#1 (1048576,)；#2 (1048576,)",
+    "G": "int32",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/pointwise/bitwise_and_out.py"
+  },
+  "expected_input_shapes": [
+    [
+      1048576
+    ],
+    [
+      1048576
+    ]
+  ],
+  "expected_input_dtypes": [
+    "int32",
+    "int32"
+  ],
+  "declared_input_tensor_bytes": 8388608,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T10:46:12.293787+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "int32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              1048576
+            ],
+            "dtype": "int32",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 4194304,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "actual": [
+            [
+              1048576
+            ],
+            [
+              1048576
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "int32",
+            "int32"
+          ],
+          "actual": [
+            "int32",
+            "int32"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.int32"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          1048576
+        ],
+        "dtype": "torch.int32"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 309898,
+  "process_group": 309898,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/pointwise/bitwise_and_out.py",
+  "spec_sha256": "bec263ba972b63315bcfb7158719437d130d9e73b480020bbcc4bbe5588ee49d",
+  "check_parameters": {
+    "atol": 0.001,
+    "rtol": 0.001
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 17827328,
+  "peak_reserved_bytes": 25165824,
+  "host_peak_rss_bytes": 9384128512,
+  "wall_seconds": 17.55609509907663,
+  "finished_at": "2026-12-31T10:46:29.849943+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0528/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 27.116913712583482,
+  "timeout_seconds": 300
+}

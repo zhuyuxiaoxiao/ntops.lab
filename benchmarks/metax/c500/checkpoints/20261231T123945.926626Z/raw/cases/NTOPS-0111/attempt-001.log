@@ -1,0 +1,2 @@
+Worker pid=69792 process_group=69792
+fused_gemm_bias_tanh status= implemented_ninetoothed passed= True max_abs_error= 0.00048828125

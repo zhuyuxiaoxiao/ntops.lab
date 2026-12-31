@@ -1,0 +1,208 @@
+{
+  "case_id": "NTOPS-0440",
+  "operator": "gemm_bias_hardsigmoid",
+  "category": "linear",
+  "platform": "六平台",
+  "input_shapes": "#1 (32, 32)；#2 (32, 32)；#3 (32,)",
+  "dtypes": "float16",
+  "parameters": "连续",
+  "validation_url": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/gemm_bias_hardsigmoid.py",
+  "spec_file": "src/ntops_lab/testing/specs/linear/gemm_bias_hardsigmoid.py",
+  "spec_module": "ntops_lab.testing.specs.linear.gemm_bias_hardsigmoid",
+  "kernel_file": "src/ntops_lab/kernels/linear/gemm_bias_hardsigmoid.py",
+  "source_row": 446,
+  "source_cells": {
+    "B": "NTOPS-0440",
+    "C": "linear",
+    "D": "gemm_bias_hardsigmoid",
+    "E": "六平台",
+    "F": "#1 (32, 32)；#2 (32, 32)；#3 (32,)",
+    "G": "float16",
+    "H": "连续",
+    "I": "https://github.com/InfiniTensor/ntops.lab/blob/17b1dbd602fbbc84f35a5d37849becf6d8d72532/src/ntops_lab/testing/specs/linear/gemm_bias_hardsigmoid.py"
+  },
+  "expected_input_shapes": [
+    [
+      32,
+      32
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      32
+    ]
+  ],
+  "expected_input_dtypes": [
+    "float16",
+    "float16",
+    "float16"
+  ],
+  "declared_input_tensor_bytes": 4160,
+  "status": "passed",
+  "stage": "completed",
+  "started_at": "2026-12-31T10:00:33.592827+00:00",
+  "spec_check_passed": true,
+  "configuration_status": "matched",
+  "input_observations": [
+    {
+      "status": "matched",
+      "actual_inputs": {
+        "type": "tuple",
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              32,
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              32,
+              1
+            ],
+            "contiguous": true,
+            "bytes": 2048,
+            "device": "cuda:0"
+          },
+          {
+            "type": "tensor",
+            "shape": [
+              32
+            ],
+            "dtype": "float16",
+            "stride": [
+              1
+            ],
+            "contiguous": true,
+            "bytes": 64,
+            "device": "cuda:0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "field": "input_shapes",
+          "expected": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "actual": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ],
+            [
+              32
+            ]
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_dtypes",
+          "expected": [
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "actual": [
+            "float16",
+            "float16",
+            "float16"
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        },
+        {
+          "field": "input_contiguous",
+          "expected": [
+            true,
+            true,
+            true
+          ],
+          "actual": [
+            true,
+            true,
+            true
+          ],
+          "status": "matched",
+          "method": "runtime_metadata"
+        }
+      ],
+      "unverified_fields": []
+    }
+  ],
+  "creation_observations": [],
+  "output_observations": [
+    {
+      "kind": "actual",
+      "signature": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    },
+    {
+      "kind": "expected",
+      "signature": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      }
+    }
+  ],
+  "correctness_basis": "spreadsheet-linked baseline spec.check()",
+  "timing_scope": "process/check wall time only; not operator latency",
+  "worker_pid": 250989,
+  "process_group": 250989,
+  "spec_path": "/root/ntops-c500/ntops.lab/src/ntops_lab/testing/specs/linear/gemm_bias_hardsigmoid.py",
+  "spec_sha256": "2619420b74ead7dd5272db9fa95815d6ae4f94253044b5e56dbdd85d92c1608b",
+  "check_parameters": {
+    "atol": 0.1,
+    "rtol": 0.1
+  },
+  "additional_spec_cases": 0,
+  "peak_allocated_bytes": 67127808,
+  "peak_reserved_bytes": 71303168,
+  "host_peak_rss_bytes": 9994661888,
+  "wall_seconds": 24.377793055959046,
+  "finished_at": "2026-12-31T10:00:57.971402+00:00",
+  "log_file": "/root/ntops-c500/results/c500-baseline/cases/NTOPS-0440/attempt-001.log",
+  "exit_code": 0,
+  "process_wall_seconds": 34.6201504888013,
+  "timeout_seconds": 300
+}

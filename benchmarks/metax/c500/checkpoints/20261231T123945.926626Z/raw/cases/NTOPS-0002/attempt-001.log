@@ -1,0 +1,3 @@
+Worker pid=19556 process_group=19556
+eye n= 512 m= None status= implemented_ninetoothed passed= True max_abs_error= 0.0
+eye n= 257 m= 129 status= implemented_ninetoothed passed= True max_abs_error= 0.0

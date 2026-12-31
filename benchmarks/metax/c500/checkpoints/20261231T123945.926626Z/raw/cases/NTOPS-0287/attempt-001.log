@@ -1,0 +1,2 @@
+Worker pid=155283 process_group=155283
+scaled_dot_product_attention status= implemented_ninetoothed passed= True max_abs_error= 6.103515625e-05

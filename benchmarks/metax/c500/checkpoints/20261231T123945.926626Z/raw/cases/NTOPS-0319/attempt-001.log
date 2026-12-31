@@ -1,0 +1,3 @@
+Worker pid=174479 process_group=174479
+embedding vocab= 64 dim= 16 status= implemented_ninetoothed passed= True max_abs_error= 0.0
+embedding vocab= 96 dim= 24 status= implemented_ninetoothed passed= True max_abs_error= 0.0
